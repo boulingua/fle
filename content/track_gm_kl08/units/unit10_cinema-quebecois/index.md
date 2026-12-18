@@ -61,7 +61,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl08/units/unit10_cinema-quebecois_exam
   format: existing-assessment
-  duration_minutes: 2
+  duration_minutes:
   points: 30
   skills:
   - listening

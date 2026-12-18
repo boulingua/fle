@@ -60,7 +60,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl09/units/unit12_preparation-mittlere-reife_exam
   format: existing-assessment
-  duration_minutes: 15
+  duration_minutes:
   points: 30
   skills:
   - reading

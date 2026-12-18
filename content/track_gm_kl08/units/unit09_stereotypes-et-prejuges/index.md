@@ -61,7 +61,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl08/units/unit09_stereotypes-et-prejuges_exam
   format: existing-assessment
-  duration_minutes: 3
+  duration_minutes:
   points: 30
   skills:
   - speaking_interaction

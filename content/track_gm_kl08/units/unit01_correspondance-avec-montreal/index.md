@@ -61,7 +61,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl08/units/unit01_correspondance-avec-montreal_exam
   format: existing-assessment
-  duration_minutes:
+  duration_minutes: 45
   points: 30
   skills:
   - reading

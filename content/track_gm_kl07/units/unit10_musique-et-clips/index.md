@@ -59,7 +59,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl07/units/unit10_musique-et-clips_exam
   format: existing-assessment
-  duration_minutes: 3
+  duration_minutes:
   points: 30
   skills:
   - listening

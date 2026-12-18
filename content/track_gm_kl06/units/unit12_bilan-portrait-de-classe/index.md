@@ -60,7 +60,7 @@ anchor_aliases:
 exam:
   page: track_gm_kl06/units/unit12_bilan-portrait-de-classe_exam
   format: existing-assessment
-  duration_minutes: 2
+  duration_minutes:
   points: 30
   skills:
   - reading

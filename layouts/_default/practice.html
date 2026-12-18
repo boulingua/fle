@@ -1,0 +1,15 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+  <div style="width:100%;min-width:0">
+  {{ if eq .Params.page_type "exam" }}
+  <aside class="container practice-notice" aria-label="Entraînement en accès libre" data-pagefind-ignore="all">
+    <strong>Entraînement en accès libre</strong>
+    <p>Faites les exercices avant de consulter le corrigé. Les réponses sont publiques. Avant toute évaluation, vérifiez les supports, la durée et les critères de correction. Ces exercices ne certifient pas un niveau du CECR.</p>
+  </aside>
+  {{ end }}
+  {{/* Exclude answer text even from search result excerpts. */}}
+  {{ $page := partial "page.html" . }}
+  {{ replace $page `data-role="key"` `data-role="key" data-pagefind-ignore="all"` | safeHTML }}
+  {{ partial "posts/math.html" . }}
+  </div>
+{{ end }}

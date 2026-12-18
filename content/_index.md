@@ -10,28 +10,23 @@ FLE · CLASSES 6 À 13
 </div>
 
 <div class="lead">
-Curriculum FLE complet pour l'enseignement secondaire :
-**156 unités** sur deux filières, alignées sur un référentiel
-(« Bildungsplan ») régional. Une voix d'enseignante, pas une
-voix d'éditeur de manuel.
+**156 unités de français**, de la classe 6 à la classe 13, réparties
+entre les filières G+M et E. Les correspondances avec le référentiel
+régional sont proposées à titre indicatif et restent à vérifier.
 </div>
 
-## Ce que ce site est
+## Comment s’entraîner
 
-Un site sœur de **EFL** et de **DaF**. Mêmes principes : une
-seule source `.qmd` qui rend en article HTML *et* en jeu de
-diapositives Reveal.js ; une grille à cinq étapes par unité ;
-un exemple d'épreuve par unité (devoir surveillé
-(« Klassenarbeit ») ou épreuve finale (« Abitur »)) en PDF
-indépendant ; une fiche d'exercices placeholder pour l'instant.
+Choisissez une unité. Après les cinq étapes, faites les exercices sans
+consulter le corrigé. Relevez une réussite, puis reprenez une réponse en
+expliquant ce que vous avez changé.
 
-## Pour qui
+## Pour les équipes enseignantes
 
-- **Enseignant·e·s** des deux filières (G+M et E) qui cherchent
-  un matériel prêt à l'emploi, conforme au référentiel régional.
-- **Élèves** des classes 6 à 13 qui veulent réviser ou
-  approfondir.
-- **Formateur·rices** qui peuvent réutiliser sous CC-BY 4.0.
+Les sujets et leurs corrigés sont publics. Vérifiez le niveau, la durée,
+les supports et le barème pour votre classe. Pour une évaluation notée,
+préparez un sujet inédit et comparez la notation de quelques copies entre
+collègues avant de corriger l’ensemble.
 
 ## Les deux filières
 
@@ -66,12 +61,11 @@ Huit cours, 96 unités. Visée : baccalauréat équivalent
 Variante préparation-épreuve : *Tâche → Modèle → Stratégie →
 Tentative → Retour*.
 
-## Une seule source, deux formats
+## Supports
 
-Chaque unité existe en **HTML** (à lire / projeter en classe) et
-en **diapositives Reveal.js** (à présenter). Le PDF d'épreuve est
-généré à partir d'une seule source de vérité ; aucune
-redondance.
+L’unité se lit en ligne. Les diapositives et les fiches existent en PDF.
+Distribuez la version destinée aux élèves et gardez la fiche de correction
+pour le retour en classe. Le sujet d’entraînement s’ouvre sur une page séparée.
 
 ## Préparation aux épreuves
 
@@ -82,10 +76,8 @@ redondance.
 
 ## Référentiel
 
-L'alignement sur le référentiel régional est documenté dans
-[`_resources/bildungsplan_bw_franzoesisch.yml`](https://github.com/boulingua/fle/blob/main/_resources/bildungsplan_bw_franzoesisch.yml),
-verbatim depuis les pages officielles. Aucune compétence n'est
-inventée.
+Le référentiel régional est présenté dans
+[`_resources/bildungsplan_bw_franzoesisch.yml`](https://github.com/boulingua/fle/blob/main/_resources/bildungsplan_bw_franzoesisch.yml). Les correspondances proposées restent à vérifier pour chaque tâche.
 
 ## Sites sœurs
 
@@ -107,4 +99,4 @@ inventée.
 
 ---
 
-*© S. Le Boulanger · MIT (code) / CC-BY 4.0 (contenu)*
+*© S. Le Boulanger · MIT (code) / CC BY-SA 4.0 (contenu)*

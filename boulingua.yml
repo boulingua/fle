@@ -57,3 +57,4 @@ templates:
   - _default/material-discovery.html
   - _default/materials-list.html
   - _partials/list.html
+  - _default/practice.html

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Validate static/network/graph.json against the Materials Network schema.
+"""Validate public/network/graph.json against the Materials Network schema.
 
-Defense-in-depth on top of `_scripts/build_graph.py` — that script is the
+Defense-in-depth on top of `kit/scripts/build_network.py` — that script is the
 producer; this script is the consumer-side gate. If someone edits the JSON
 by hand or a future builder regresses, this catches it.
 
@@ -13,11 +13,10 @@ Hard fails (exit 1):
   4. Any edge referencing a `source` or `target` that isn't a known node
      (= dangling edge)
   5. Any node carrying a `topic` that isn't declared in `data/topics.yml`
-  6. Article node count != count of unit pages on disk (content/track_*/
-     units/*.md)
+  6. Article nodes differ from the 20-course catalogue and its source units.
 
 Soft warnings (printed, not blocking):
-  - Article nodes whose `url` doesn't 404-locally — there's no page on disk
+  - Article URLs missing from the rendered site
 """
 from __future__ import annotations
 
@@ -29,9 +28,9 @@ from pathlib import Path
 import yaml
 
 REPO = Path(__file__).resolve().parent.parent
-GRAPH = REPO / "static" / "network" / "graph.json"
+GRAPH = REPO / "public" / "network" / "graph.json"
 TOPICS = REPO / "data" / "topics.yml"
-CONTENT_UNITS_GLOB = "content/track_*/units/*.md"
+CONTENT_UNITS_GLOB = "content/*/units/*/index.md"
 
 
 def fail(msg: str) -> None:
@@ -40,7 +39,7 @@ def fail(msg: str) -> None:
 
 def main() -> int:
     if not GRAPH.exists():
-        fail(f"missing {GRAPH.relative_to(REPO)} — run _scripts/build_graph.py first")
+        fail(f"missing {GRAPH.relative_to(REPO)} — run kit build first")
         return 1
     with GRAPH.open(encoding="utf-8") as fh:
         data = json.load(fh)
@@ -97,31 +96,49 @@ def main() -> int:
                 fail(f"node {n.get('id')} carries unregistered topic {tid!r}")
                 fails += 1
 
-    # 6. Article count parity vs disk. Exam pages (*_exam.md) are assessment,
-    # not discovery units — build_graph.py only admits material-bearing units
-    # (those with a presentation/worksheet), so exclude exams here to match.
+    # Match the complete source catalogue to the built graph and its URLs.
+    sections = {f"kurs_{level}" for level in ("a1", "a2", "b1", "b2", "c1")}
+    for track, last in [("gm", 10), ("e", 13)]:
+        grades = list(range(5, last + 1))
+        sections.update(f"track_{track}_kl{grade:02}" for grade in grades)
+        overview = REPO / "content" / f"filiere-{track}" / "_index.md"
+        meta = yaml.safe_load(overview.read_text(encoding="utf-8").split("---\n", 2)[1])
+        if meta["classes"] != grades:
+            fail(f"{overview}: expected grades {grades}")
+            fails += 1
+    expected = Counter((course, nr) for course in sections for nr in range(1, 13))
     article_nodes = [n for n in nodes if n.get("type") == "article"]
-    on_disk = [p for p in REPO.glob(CONTENT_UNITS_GLOB) if not p.name.endswith("_exam.md")]
-    if len(article_nodes) != len(on_disk):
-        fail(f"article-node count ({len(article_nodes)}) != "
-             f"unit-page count on disk ({len(on_disk)})")
+    urls = {}
+    seen_exams = set()
+    for path in REPO.glob(CONTENT_UNITS_GLOB):
+        meta = yaml.safe_load(path.read_text(encoding="utf-8").split("---\n", 2)[1])
+        if meta["page_type"] != "unit":
+            continue
+        course = path.relative_to(REPO / "content").parts[0]
+        key = course, meta["unit_nr"]
+        exam = REPO / "content" / meta["exam"]["page"] / "index.md"
+        if exam in seen_exams or not exam.is_file():
+            fail(f"{path}: duplicate or missing exam {exam}")
+            fails += 1
+        seen_exams.add(exam)
+        if key in urls:
+            fail(f"duplicate course and unit number {key}")
+            fails += 1
+        urls[key] = f"/fle/{course}/units/{meta['slug']}/"
+    actual = Counter((n["course"], n["unit_nr"]) for n in article_nodes)
+    if actual != expected or actual != Counter(urls.keys()):
+        fail("expected 12 units per course in the sources and the discovery graph")
         fails += 1
 
-    # Soft warnings: article node points at an article URL with no
-    # corresponding rendered HTML in public/. Only meaningful after a
-    # Hugo build, so we just check whether `content/<...>/<slug>.md`
-    # exists — Hugo's slug override may differ but the source must be
-    # there.
     warns = 0
-    for n in article_nodes:
-        url = (n.get("url") or "").strip("/")
-        if not url:
-            continue
-        # url shape: /track_e_kl06/units/<slug>/  -> source under content/
-        source_glob = REPO / "content" / url
-        if not source_glob.exists() and not (source_glob.parent.parent / "units").is_dir():
-            print(f"  warn: article node {n.get('id')} -> {url} has no source dir",
-                  file=sys.stderr)
+    for node in article_nodes:
+        key = node["course"], node["unit_nr"]
+        url = node["url"]
+        if urls.get(key) != url:
+            fail(f"{key}: expected {urls.get(key)}, found {url}")
+            fails += 1
+        if not (REPO / "public" / url.removeprefix("/fle/") / "index.html").is_file():
+            print(f"  warn: article node {node['id']} -> {url} has no page", file=sys.stderr)
             warns += 1
 
     print(f"Validated {len(nodes)} nodes, {len(edges)} edges, "

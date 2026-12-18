@@ -14,7 +14,7 @@ PARCOURS G+M · CLASSE 8 · COURS PROTOTYPE
 
 Douze Unités sur le niveau **M** (mittel) en classe 8. Cours
 **prototype** de la site FLE — la voix, la structure et la
-didactique de toutes les 156 Unités s'y mesurent.
+didactique de toutes les 240 unités s'y mesurent.
 
 ## Cap visé
 
@@ -132,6 +132,6 @@ couvertes au moins **deux fois** sur l'année.
 ## Voir aussi
 
 - [Plan hebdomadaire](/track_gm_kl08/uebersicht/)
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)

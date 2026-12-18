@@ -68,14 +68,14 @@ Si vous réutilisez ce curriculum, merci de le citer.
 
 ### APA (7e éd.)
 
-> Le Boulanger, S. (2026). *FLE — Curriculum bilingue pour
-> l'enseignement secondaire, classes 6 à 13* [Cours en ligne].
+> Le Boulanger, S. (2026). *FLE — Français langue étrangère,
+> niveaux A1 à C1 et classes 5 à 13* [Cours en ligne].
 > Boulingua. https://boulingua.github.io/fle/
 
 ### Chicago (auteur–date)
 
-> Le Boulanger, S. 2026. « FLE — Curriculum bilingue pour
-> l'enseignement secondaire, classes 6 à 13. » Boulingua.
+> Le Boulanger, S. 2026. « FLE — Français langue étrangère,
+> niveaux A1 à C1 et classes 5 à 13. » Boulingua.
 > https://boulingua.github.io/fle/.
 
 ### BibTeX
@@ -83,19 +83,18 @@ Si vous réutilisez ce curriculum, merci de le citer.
 ```bibtex
 @misc{leboulanger2026fle,
   author       = {Le Boulanger, S.},
-  title        = {{FLE} --- Curriculum bilingue pour l'enseignement
-                  secondaire, classes 6 {\`a} 13},
+  title        = {{FLE} --- Français langue étrangère, niveaux A1 à C1 et classes 5 {\`a} 13},
   year         = {2026},
   howpublished = {\url{https://boulingua.github.io/fle/}},
-  note         = {Boulingua. Code sous licence MIT ; contenu sous
-                  licence CC-BY 4.0.}
+  note         = {Boulingua. Code sous licence MIT et contenu sous
+                  licence CC BY-SA 4.0.}
 }
 ```
 
 ### Licence
 
 - **MIT** pour le code (`LICENSE`).
-- **CC-BY 4.0** pour le contenu (`LICENSE-content`).
+- **CC BY-SA 4.0** pour le contenu (`LICENSE-CONTENT.md`).
 
 Toute réutilisation du contenu doit conserver la mention de
-l'auteure et la licence CC-BY 4.0.
+l'auteure et la licence CC BY-SA 4.0.

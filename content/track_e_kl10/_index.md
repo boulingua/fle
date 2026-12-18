@@ -115,6 +115,6 @@ barème de notes (« Notenschlüssel ») : *1 ≥ 27 · 2 ≥ 23 · 3 ≥ 18 · 
 
 ## Voir aussi
 
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)

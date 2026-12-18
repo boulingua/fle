@@ -122,5 +122,5 @@ barème de notes (« Notenschlüssel ») typique : *1 ≥ 27 · 2 ≥ 23 · 3 �
 ## Voir aussi
 
 - [Plan hebdomadaire](/track_gm_kl06/uebersicht/)
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)

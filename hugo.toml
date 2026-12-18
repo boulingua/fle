@@ -31,9 +31,9 @@ enableRobotsTXT = true
   # Hide the theme's floating colour-scheme toggle; the navbar hosts the single #dark-mode-toggle.
   hideColorSchemeToggle = true
   author = "S. Le Boulanger"
-  description = "Curriculum FLE bilingue pour l'enseignement secondaire, classes 6 à 13, aligné sur un référentiel régional."
+  description = "Français langue étrangère, 240 unités du niveau A1 au niveau C1 et dans les deux filières scolaires des classes 5 à 13."
   keywords = "FLE,français langue étrangère,enseignement secondaire,Bildungsplan,OER,CECRL,curriculum"
-  info = ["FLE · Classes 6 à 13", "Curriculum bilingue OER", "S. Le Boulanger"]
+  info = ["FLE · A1 à C1 · Classes 5 à 13", "20 cours ouverts", "S. Le Boulanger"]
   dateFormat = "2006-01-02"
   hideFooter = false
   hideCredits = true
@@ -54,7 +54,7 @@ enableRobotsTXT = true
   url = "https://github.com/boulingua/fle"
 
 # ── Top navbar ─────────────────────────────────────────────
-# Five left-aligned items, plus Mentions légales right-aligned (params.align
+# Six left-aligned items, plus Mentions légales right-aligned (params.align
 # = "end") and the GitHub icon further right (rendered as a fixed item by
 # layouts/_partials/header.html). The Coder theme renders only top-level
 # menu entries — sub-items remain in the config for footer / sitemap use
@@ -77,18 +77,24 @@ enableRobotsTXT = true
   weight = 3
   url = "/materiel/"
 
+[[menu.main]]
+  identifier = "cecrl"
+  name = "A1–C1"
+  weight = 4
+  url = "/cecrl/"
+
 # Filière G+M dropdown
 [[menu.main]]
   identifier = "track-gm"
   name = "Filière G+M"
-  weight = 4
+  weight = 5
   url = "/filiere-gm/"
 
 # Filière E dropdown
 [[menu.main]]
   identifier = "track-e"
   name = "Filière E"
-  weight = 5
+  weight = 6
   url = "/filiere-e/"
 
 # Right-side legal dropdown — params.align = "end" pushes it to the

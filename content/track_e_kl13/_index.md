@@ -112,13 +112,13 @@ Module : Expression écrite. Lettre d'au revoir.
 
 ## Voir aussi
 
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)
 
 ## ⚓ Fin du parcours E (lycée)
 
-**8 ans · 96 Unités · de la 6e à la 13e.** Bonne chance
+**9 cours · 108 unités · de la classe 5 à la classe 13.** Bonne chance
 pour votre épreuve finale — et au-delà, pour votre vie en français.
 
 *« On ne quitte jamais vraiment une langue qu'on a aimée. »*

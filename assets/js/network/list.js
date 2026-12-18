@@ -26,7 +26,9 @@ function typeLabel(type) {
 }
 
 function courseLabel(courseId) {
-  const m = /^track-(e|gm)-kl(\d+)$/.exec(courseId || '');
+  const level = /^kurs[-_]([abc][12])$/.exec(courseId);
+  if (level) return "CECRL · " + level[1].toUpperCase();
+  const m = /^track[-_](e|gm)[-_]kl(\d+)$/.exec(courseId || '');
   if (!m) return courseId || '';
   return `${m[1] === 'gm' ? 'G+M' : 'E'} · Classe ${parseInt(m[2], 10)}`;
 }

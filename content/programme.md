@@ -7,17 +7,29 @@ aliases:
 ---
 
 <div class="hero-kicker">
-FLE · 156 UNITÉS · 13 COURS
+FLE · 240 UNITÉS · 20 COURS
 </div>
 
 {{< callout type="tip" >}}
-**Programme complet.** Les 156 unités (13 cours × 12 unités) sont en place,
+**Programme complet.** Les 240 unités (20 cours × 12 unités) sont en place,
 chacune accompagnée de son épreuve d'exemple.
 {{< /callout >}}
 
 ## Cours
 
-### Filière G+M — collège (« Realschule ») (cl. 6–10) — **60 unités**
+### [Cours par niveau du CECRL](/cecrl/) — **60 unités**
+
+| Niveau | Cours de douze unités | Priorité |
+| --- | --- | --- |
+| A1 | [Premiers échanges](/kurs_a1/) | Présenter une personne, demander un prix et organiser une sortie à partir de messages très courts. |
+| A2 | [Des projets au quotidien](/kurs_a2/) | Raconter un incident, trouver une solution pratique et préciser une demande à un interlocuteur. |
+| B1 | [Récits et décisions](/kurs_b1/) | Relier les étapes d’un récit, expliquer une décision et répondre aux besoins d’un groupe. |
+| B2 | [Des arguments à l’épreuve](/kurs_b2/) | Comparer des sources, examiner une objection et proposer une réponse argumentée adaptée au destinataire. |
+| C1 | [Nuances et regards critiques](/kurs_c1/) | Lire les implicites, distinguer les voix et écrire une synthèse critique en maîtrisant les nuances de registre. |
+
+### Filière G+M — collège (« Realschule ») (cl. 5–10) — **72 unités**
+
+- [Classe 5](/track_gm_kl05/) — découverte guidée, parcours G et M
 
 - [Classe 6](/track_gm_kl06/) — A1, premiers contacts
 - [Classe 7](/track_gm_kl07/) — A1+, passé composé
@@ -25,7 +37,9 @@ chacune accompagnée de son épreuve d'exemple.
 - [Classe 9](/track_gm_kl09/) — A2+, stage d'orientation (« BORS »), argumentation
 - [Classe 10](/track_gm_kl10/) — B1, fin du diplôme intermédiaire (« Mittlerer Bildungsabschluss »)
 
-### Filière E — lycée (« Gymnasium ») (cl. 6–13) — **96 unités**
+### Filière E — lycée (« Gymnasium ») (cl. 5–13) — **108 unités**
+
+- [Classe 5](/track_e_kl05/) — découverte et défis créatifs
 
 - [Classe 6](/track_e_kl06/) — A1+
 - [Classe 7](/track_e_kl07/) — A2, PC + imparfait
@@ -38,41 +52,21 @@ chacune accompagnée de son épreuve d'exemple.
 
 ## Structure de chaque cours
 
-12 unités de ~3 semaines chacune, alignées sur l'année scolaire.
+Les 12 unités de chaque cours se prêtent à une progression annuelle ou à un travail à rythme libre.
 Modèle pédagogique en cinq étapes (*Activer · Apporter ·
 S'entraîner · Produire · Réfléchir*).
 
 ## Ce que contient une unité
 
-Chaque unité est publiée comme une page autonome, accompagnée d'une page
-d'épreuve qui lui fait pendant. À la page s'ajoutent des matériels
-téléchargeables — un jeu de diapositives et une fiche imprimable — ainsi que
-les fichiers audio du vocabulaire et des dialogues. Le tout est versionné
-avec la page : ce qui est affiché et ce qui est téléchargé ne peuvent pas
-diverger.
+Une page de cours présente la situation, les exercices, le travail de production et le bilan. Les diapositives, la fiche élève et le corrigé enseignant peuvent être téléchargés séparément. Les unités avec enregistrement proposent aussi des fichiers audio. Les nouveaux cours par niveau et les deux classes 5 s’appuient sur des supports écrits et des lectures à voix haute.
 
 ## Comment lire la progression
 
-Les deux filières ne sont pas deux vitesses d'un même parcours. La filière
-G+M conduit au diplôme intermédiaire en cinq ans et s'arrête à un B1 solide ;
-la filière E dispose de huit ans et va jusqu'au niveau requis par l'épreuve
-finale. Les premières classes se ressemblent donc beaucoup, et l'écart se
-creuse à partir de la classe 9, où la filière E introduit le texte
-littéraire et l'argumentation construite.
-
-Les niveaux du CECRL indiqués en regard de chaque classe désignent le niveau
-visé en fin d'année, non le niveau supposé acquis au départ. Un même
-descripteur peut être travaillé sur deux années consécutives : c'est la
-règle plutôt que l'exception pour la médiation et pour l'interaction, qui
-demandent du temps.
+La classe 5 est une découverte facultative dans les deux filières. La progression du référentiel scolaire régional débute en classe 6. Les correspondances proposées avec le CECRL sont indicatives. Les cinq parcours autonomes ont leurs propres situations et leurs propres tâches. On peut les suivre indépendamment de la classe fréquentée.
 
 ## Place des devoirs surveillés
 
-Chaque unité comporte une épreuve d'exemple au format du devoir surveillé
-(« Klassenarbeit ») en vigueur dans le Land. Le format est repris — durée,
-répartition des exercices, types de tâches — mais tous les supports sont
-originaux : aucun sujet d'examen passé n'est reproduit. Chaque épreuve porte
-sa propre échelle de notation, calculée sur son total de points.
+Les sujets d’entraînement et leurs corrigés sont publics. Pour chaque tâche, distinguez les informations essentielles, les moyens de langue et la qualité de la production. Vérifiez la durée et les critères avant tout usage en classe. Pour une évaluation notée, préparez un sujet inédit.
 
 ## Sources
 

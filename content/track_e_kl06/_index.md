@@ -117,6 +117,6 @@ Devoir surveillé au format E (lycée), ~30 points par
 
 ## Voir aussi
 
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)

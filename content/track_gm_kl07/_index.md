@@ -122,6 +122,6 @@ couvertes au moins **une fois** sur l'année.
 
 ## Voir aussi
 
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)

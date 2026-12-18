@@ -60,7 +60,7 @@ que l'attribution voyage avec le document réutilisé.
 ## Licence
 
 - **MIT** pour le code (`LICENSE`).
-- **CC-BY 4.0** pour le contenu (`LICENSE-content`).
+- **CC BY-SA 4.0** pour le contenu (`LICENSE-CONTENT.md`).
 
 Les citations des référentiels (« Bildungspläne ») officiels
 restent propriété de leurs ayants droit respectifs et sont

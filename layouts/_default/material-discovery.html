@@ -74,7 +74,7 @@
       {{- if (or .Params.presentation .Params.worksheet) -}}
         {{- $course := "(autres)" -}}
         {{- range $seg := split .RelPermalink "/" -}}
-          {{- if hasPrefix $seg "track_" -}}{{- $course = $seg -}}{{- end -}}
+          {{- if or (hasPrefix $seg "track_") (hasPrefix $seg "kurs_") -}}{{- $course = $seg -}}{{- end -}}
         {{- end -}}
         {{- $entry := dict
             "title" .Title

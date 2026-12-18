@@ -5,19 +5,28 @@
 Open teaching materials by **S. Le Boulanger**, part of
 [Boulingua](https://boulingua.github.io/website/).
 
-156 units and 156 examination pages across 13 courses: G+M in grades 6–10 and E in grades 6–13.
+The [French course catalogue](https://boulingua.github.io/fle/programme/) has **20 courses, 240 units and 240 practice papers**.
+
+| Pathway | Courses | Units |
+| --- | ---: | ---: |
+| [CEFR A1–C1](https://boulingua.github.io/fle/cecrl/) | 5 | 60 |
+| [G+M, grades 5–10](https://boulingua.github.io/fle/filiere-gm/) | 6 | 72 |
+| [E, grades 5–13](https://boulingua.github.io/fle/filiere-e/) | 9 | 108 |
+
+Each course has twelve distinct units. The two optional grade 5 introductions lead into the existing grade 6 courses. The standalone CEFR courses and grade 5 units use original reading passages and oral activities with written prompts. Recordings are available where listed.
+
+The [boulinguaLab R package](https://github.com/boulingua/boulinguaLab) provides downloadable course databases and digital worksheets in Shiny. The printed worksheets use [Boulingua illustrations](https://github.com/boulingua/illustrations), credited to S. Le Boulanger under CC BY-SA 4.0.
 
 The site uses Hugo and the shared `kit` module. Units are Markdown leaf bundles
 under `content/`; downloadable materials and recordings are committed under
-`static/materials/`. There are 468 unit PDF downloads (deck, learner worksheet and teacher worksheet). Compilation and
+`static/materials/`. There are 720 unit PDF downloads (deck, learner worksheet and teacher worksheet). Compilation and
 file counts do not establish educational review or curriculum conformance.
 
-## Try the current development version
+## Build and preview the site
 
 Prerequisites: Hugo **extended 0.159.2**, Go **1.26.1**, Python **3.12** and Node
 **22**. Keep the matching `kit`, `curriculum` and `.github` checkouts beside this
-repository. The refinement branch is a coordinated release candidate;
-its changes have not yet been published as a compatible release set.
+repository. Use the revisions listed in `release-pins.json`.
 
 From this repository:
 
@@ -28,7 +37,8 @@ pip install -r ../kit/requirements.txt
 npm ci --prefix ../kit
 go work init ../kit
 export HUGO_MODULE_WORKSPACE="$PWD/go.work"
-python ../kit/bin/kit build .
+python ../kit/bin/kit build . --base-url https://boulingua.github.io/fle/
+python scripts/validate_network_data.py
 mkdir -p build/preview
 ln -s "$PWD/public" build/preview/fle
 python -m http.server 1317 --bind 127.0.0.1 --directory build/preview
@@ -48,9 +58,8 @@ python ../kit/bin/kit check . --ci \
 ```
 
 On Linux, use `playwright install --with-deps chromium` to install required
-browser libraries. These checks currently report historical audio provenance
-and missing pronunciation-review evidence as release blockers; they must not
-be bypassed to publish.
+browser libraries. The catalogue check compares all 240 unit links with the
+rendered material network and verifies one separate practice paper per unit.
 
 ## Use and maintain
 
@@ -70,8 +79,7 @@ historical evidence where they disagree with this build path.
 
 ## Licence and citation
 
-Original teaching content: **CC BY-SA 4.0**, attributed to **S. Le Boulanger**.
-Code: **MIT**. See the licence files and `NOTICE.md` for third-party terms.
+Original teaching content by **S. Le Boulanger** is licensed under **CC BY-SA 4.0**. The code uses the **MIT** licence. See the licence files and `NOTICE.md` for third-party terms.
 
 Le Boulanger, S. (2026). *Français langue étrangère*. Boulingua.
 <https://boulingua.github.io/fle/>

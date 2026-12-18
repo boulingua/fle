@@ -16,7 +16,7 @@
   {{- $byClass := dict -}}
   {{- $sc := newScratch -}}
   {{- range .Site.RegularPages -}}
-    {{- if and (eq (.Params.track | default "") $track) (.Params.unit_nr) -}}
+    {{- if and (eq .Params.page_type "unit") (eq (.Params.track | default "") $track) (.Params.unit_nr) -}}
       {{- $k := printf "%d" (.Params.klassenstufe) -}}
       {{- $sc.Add (printf "class_%s" $k) (slice (dict
             "unit_nr" .Params.unit_nr

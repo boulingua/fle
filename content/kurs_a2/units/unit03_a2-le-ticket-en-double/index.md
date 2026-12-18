@@ -1,0 +1,161 @@
+---
+page_type: unit
+title: Unité 3 — Le ticket en double
+slug: a2-le-ticket-en-double
+subtitle: Français · A2 · Des projets au quotidien
+niveau: A2
+cefr_level: A2
+unit_nr: 3
+author: S. Le Boulanger
+curriculum:
+  framework: boulingua-curriculum
+  level: A2
+  implements:
+  - A2.REC.overall-reading-comprehension.01
+  - A2.PROD.overall-written-production.01
+  - A2.LING.grammatical-accuracy.01
+  - A2.LING.general-linguistic-range.01
+  implements_basis: proposed
+  level_basis: proposed
+assessment_review: pending
+tags:
+- cecrl
+- niveau-a2
+skills_focus:
+- reading
+- writing
+cartoon: '143'
+presentation:
+  file: /fle/materials/presentations/unit03_a2-le-ticket-en-double.pdf
+  thumbnail: /fle/materials/presentations/unit03_a2-le-ticket-en-double.png
+worksheet:
+  file: /fle/materials/worksheets/unit03_a2-le-ticket-en-double.pdf
+  thumbnail: /fle/materials/worksheets/unit03_a2-le-ticket-en-double.png
+worksheet_teacher:
+  file: /fle/materials/worksheets/unit03_a2-le-ticket-en-double-teacher.pdf
+  thumbnail: /fle/materials/worksheets/unit03_a2-le-ticket-en-double-teacher.png
+steps:
+- activate
+- input
+- practise
+- apply
+- reflect
+exam:
+  page: kurs_a2/units/unit03_a2-le-ticket-en-double_exam
+  format: written
+  duration_minutes: 30
+  points: 30
+  skills:
+  - reading
+  - writing
+---
+
+## Objectifs
+
+- Comprendre le document « Le ticket en double » et expliquer ta réponse.
+- Passer de la lecture à une production personnelle. Prépare un dialogue au comptoir. Explique l’erreur, présente le ticket et demande poliment une solution.
+
+## 1. Activer {#activate}
+
+Lis le titre. Dans le dessin « Vérifier le ticket de caisse » de la fiche, repère un détail qui te fait penser au thème. Sans la fiche, pars du titre seul. Propose deux mots avant de lire la suite.
+
+**Le titre caché.** Cache le titre du document. Lis seulement les deux premiers groupes de mots et annonce le lieu que tu imagines. Propose un autre lieu possible. Quand tu découvres le titre, garde une hypothèse et explique ton choix en montrant un mot précis.
+
+## 2. Apporter {#input}
+
+> Hier, j’ai acheté un paquet de café à six euros et deux pains à deux euros chacun. À la maison, j’ai vu sur le ticket trois pains au lieu de deux. Le magasin ouvre demain à huit heures. Je vais y retourner.
+
+**Mots et expressions**
+
+*un ticket, un paquet, au lieu de, chacun, retourner*
+
+**Point de langue**
+
+« Y » évite de répéter le nom d’un lieu déjà connu.
+
+**Garder ou écarter.** Prépare deux listes. À gauche, inscris ce qu’une autre personne doit absolument savoir pour agir. À droite, garde un détail qui aide à imaginer la scène. Enlève provisoirement ce détail et vérifie si une décision changerait. Si oui, déplace-le dans la première liste.
+
+### Du repérage au récit
+
+Reconstitue la scène sur trois cartes. La première indique la situation de départ. La deuxième présente un changement, une difficulté ou un choix. La troisième garde le résultat ou une question encore ouverte. Si la dernière information manque dans le texte, commence ta carte par « Peut-être » afin de signaler que tu proposes une suite.
+
+Recopie l’expression « un ticket » à côté de la carte où tu pourrais l’utiliser. Fais de même avec « un paquet ». Sur une autre feuille, donne un exemple qui n’a rien à voir avec « Le ticket en double ». L’exemple doit permettre à quelqu’un de deviner le sens de l’un des deux mots. Si le mot ne convient pas à la nouvelle situation, choisis un autre contexte.
+
+### Préparer une médiation
+
+Une personne a lu le début de la scène mais a dû partir avant la fin. Tu disposes de trente secondes pour lui donner les renseignements nécessaires. Commence par lui demander ce qu’elle sait. Enchaîne avec le fait qui lui manque. Termine en vérifiant que tous les deux vous avez compris la même chose.
+
+Utilise une formule de vérification telle que « Si je comprends bien… » ou « C’est bien ce que tu veux dire ? ». Si tu travailles en autonomie, prépare une note de trois lignes puis lis-la quelques minutes plus tard. Essaie de comprendre la situation sans revenir au texte initial. Ajoute seulement le détail qui te manque.
+
+**Le témoin distrait.** Une personne raconte la scène en glissant une erreur volontaire. Le partenaire l’interrompt avec une formule courtoise et rétablit le détail exact. Rejouez la scène en changeant les rôles. Pour travailler seul, écris la version fausse sur une carte. Au verso, recopie une phrase qui suffit à la corriger.
+
+## 3. S’entraîner {#practise}
+
+**Exercice 1 · Lire.** Quelle somme a été facturée en trop ? Relève les mots qui guident ta réponse.
+
+**Exercice 2 · Manipuler la langue.** Évite la répétition. Je connais ce magasin. Je retourne dans ce magasin demain.
+
+**Exercice 3 · Faire comprendre.** Un ami ne connaît pas l’expression « au lieu de ». Retrouve son contexte. Fais comprendre la scène avec des mots plus simples ou un exemple, sans répéter cette expression.
+
+**Exercice 4 · Le texte mélangé.** Cache le document de départ. Replace ces fragments dans l’ordre de la première lecture. Note seulement les lettres et souligne un indice qui t’a aidé. Si deux ordres te semblent possibles, explique lequel tu préfères avant de vérifier.
+
+**A.** Je vais y retourner.
+
+**B.** À la maison, j’ai vu sur le ticket trois pains au lieu de deux.
+
+**C.** Hier, j’ai acheté un paquet de café à six euros et deux pains à deux euros chacun.
+
+**D.** Le magasin ouvre demain à huit heures.
+
+**Exercice 5 · Une autre version.** Reprends le fragment A. Modifie un seul renseignement et recopie ta nouvelle phrase. Réponds à nouveau à la question « Quelle somme a été facturée en trop ? » en tenant compte de ton changement. Si la réponse reste identique, précise quel autre détail il faudrait modifier pour la faire évoluer.
+
+{{< details summary="Solutions" >}}
+
+1. Deux euros, le prix du troisième pain.
+2. Je connais ce magasin. J’y retourne demain.
+3. La reformulation doit rester fidèle à la situation. Accepter un synonyme ou un court exemple joué à deux. Vérifier ce point de repère · Deux euros, le prix du troisième pain.
+
+4. Ordre du document · C → B → D → A. Accepter un autre enchaînement cohérent si l’apprenant précise ce qui distingue sa version de la source.
+5. Fragment à examiner · « Je vais y retourner. » Vérifier la cohérence du changement avec les autres fragments et avec la réponse donnée à l’exercice 1.
+
+{{< /details >}}
+
+## 4. Produire {#apply}
+
+Prépare un dialogue au comptoir. Explique l’erreur, présente le ticket et demande poliment une solution.
+
+Relie les événements et précise leur ordre. Pour la version écrite, vise 40 à 60 mots. Utilise au moins deux expressions du répertoire.
+
+Lis ton texte à voix haute. Où faudrait-il une pause ? Insère un connecteur à cet endroit, puis teste si l’ordre des idées reste clair.
+
+**Un essai en deux formats.** Présente ton idée dans une seule phrase, puis développe-la à la longueur demandée. Relis uniquement le début et la fin. Si ces deux passages racontent deux idées incompatibles, corrige le passage qui a changé de direction.
+
+### Avant de rendre le travail
+
+**Compréhension.** Relis la question sans regarder ta première réponse. Couvre le passage et donne la réponse de mémoire. Compare-la à ta version écrite. Si elles diffèrent, cherche un mot du document qui permet de choisir. Tu peux garder deux formulations différentes si elles donnent le même renseignement.
+
+**Langue.** Dans l’exercice de transformation, souligne ce que tu as changé. Vérifie ensuite le mot qui précède et celui qui suit. Un changement de personne, de nombre ou de temps peut demander une deuxième modification. Lis ta phrase à voix haute, puis regarde les lettres qui ne s’entendent pas.
+
+**Retour sur le texte.** Reprends le dernier mot du répertoire, « retourner ». Écris une question qui invite quelqu’un à employer ce mot. Garde la question sur une carte pour demain. Au début de la prochaine séance, réponds sans ouvrir ton cahier, puis compare ta réponse avec la scène de départ.
+
+## 5. Réfléchir {#reflect}
+
+- [ ] Je sais répondre à la question « Quelle somme a été facturée en trop ? »
+- [ ] Je peux expliquer ma transformation dans l’exercice 2.
+- [ ] J’ai relu ma production du point de vue de son destinataire.
+
+Garde une phrase réussie. Réécris-la en changeant un détail pour vérifier que tu maîtrises sa construction.
+
+## Évaluation {#exam}
+
+[Accéder à l’entraînement de l’unité](/fle/kurs_a2/units/a2-le-ticket-en-double-exam/) · 30 minutes · 30 points. Une nouvelle information modifie le document de départ.
+
+## Notes pour l’enseignant {#teacher-notes}
+
+Distribuer le texte en deux temps. Après la première phrase, recueillir deux hypothèses et faire souligner ce qui les confirme ou les invalide. Pour la mise en commun, masquer le répertoire et faire retrouver « retourner » en contexte. Faire comparer deux propositions pour l’exercice 2 en distinguant correction grammaticale et fidélité au sens.
+
+Pour l’exercice 3, demander à un pair de retrouver l’expression de départ à partir de la seule reformulation.
+
+## Sources
+
+Scène, consignes et corrigé originaux pour Boulingua. Les situations sont fictives. Illustration de la fiche · [« Vérifier le ticket de caisse », planche 143](https://github.com/boulingua/illustrations/blob/main/plates/143.svg) · S. Le Boulanger · CC BY-SA 4.0.

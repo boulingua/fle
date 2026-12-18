@@ -115,6 +115,6 @@ barème de notes (« Notenschlüssel ») 15 Points : *15 ≥ 95 % · 10 ≥ 65 %
 
 ## Voir aussi
 
-- [Programme complet (156 Unités)](/programme/)
+- [Programme complet (240 unités)](/programme/)
 - [Référentiel](/bildungsplan/)
 - [Accueil](/)

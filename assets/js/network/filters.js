@@ -18,7 +18,7 @@
 const FACETS = [
   { key: 'type',   urlKey: 'type',   labelFr: 'Type' },
   { key: 'topic',  urlKey: 'topic',  labelFr: 'Sujet' },
-  { key: 'course', urlKey: 'course', labelFr: 'Filière & classe' },
+  { key: 'course', urlKey: 'course', labelFr: 'Cours et niveaux' },
   { key: 'tags',   urlKey: 'tags',   labelFr: 'Étiquettes' },
 ];
 
@@ -28,6 +28,8 @@ function topicLabel(facetEntry) {
 
 function courseLabel(facetEntry) {
   // "track-e-kl06" → "E · Classe 6"; "track-gm-kl09" → "G+M · Classe 9"
+  const level = /^kurs[-_]([abc][12])$/.exec(facetEntry.id);
+  if (level) return "CECRL · " + level[1].toUpperCase();
   const m = /^track[-_](e|gm)[-_]kl(\d+)$/.exec(facetEntry.id);
   if (!m) return facetEntry.label || facetEntry.id;
   const filiere = m[1] === 'gm' ? 'G+M' : 'E';

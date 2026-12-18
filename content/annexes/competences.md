@@ -19,7 +19,7 @@ qui se passe réellement dans une unité.
 **Ce que c'est.** Comprendre un document sonore : annonce, dialogue,
 reportage court, message enregistré.
 
-**Dans les unités.** Chaque unité comporte au moins un document audio, avec
+**Dans les unités.** Les unités avec enregistrement proposent
 une première écoute globale et une seconde écoute ciblée. Les fichiers sont
 téléchargeables afin que l'écoute puisse se faire hors connexion.
 
@@ -87,7 +87,7 @@ destinataire, non l'exhaustivité.
 
 ## Progression par niveau
 
-- **A1 (classes 6–7).** Énoncés isolés, situations prévisibles, appui
+- **A1 (classes 5–7).** Énoncés isolés, situations prévisibles, appui
   constant sur le document.
 - **A2 (classes 7–9).** Enchaînement de phrases simples, récit au passé,
   échanges courants.

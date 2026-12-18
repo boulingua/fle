@@ -8,8 +8,8 @@
 # This course is IN-PROGRESS and will stay so while any page carries
 # implements_basis: proposed. The structure of those claims is verified — every
 # id resolves at the page's own level, no two share a scale, and the breadth
-# rule holds — but the judgement behind them is a machine ranking, not a
-# reading of the unit. Confirming a tranche means changing that field, and the
+# rule holds — but the judgement behind them has not yet received
+# independent pedagogical review. Confirming a tranche means changing that field, and the
 # count below is what tells you how much is left.
 
 framework: boulingua-curriculum
@@ -18,18 +18,19 @@ language: fr
 declared_conformance: full
 conformance_status: in-progress
 
-levels_claimed: [A1, A2, B1, B2]
+levels_claimed: [A1, A2, B1, B2, C1]
 
 # Pages by level, measured from the content rather than declared here.
 pages:
-  A1: 96
-  A2: 96
-  B1: 72
-  B2: 48
+  A1: 168
+  A2: 120
+  B1: 96
+  B2: 72
+  C1: 24
 
 implements:
-  distinct_descriptors: 261
-  proposed: 312
+  distinct_descriptors: 270
+  proposed: 480
   asserted: 0
 
 realizations:
@@ -3158,6 +3159,1350 @@ realizations:
     page: track_gm_kl10/units/unit12_bilan-fin-de-mittlere-reife_exam
   - implements_id: B1.MED.acting-as-an-intermediary-in-informal-situations.02
     page: track_gm_kl10/units/unit12_bilan-fin-de-mittlere-reife_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit01_a1-le-badge-de-farah_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit02_a1-au-rayon-des-fruits_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit03_a1-un-creneau-pour-le-cours_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit04_a1-la-cle-avec-le-ruban_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit05_a1-deux-places-au-guichet_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit06_a1-le-train-de-midi_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit07_a1-la-soupe-du-jardin_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit08_a1-le-pull-a-echanger_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit09_a1-un-appel-en-absence_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit10_a1-une-partie-apres-le-travail_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit11_a1-un-week-end-a-la-mer_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: kurs_a1/units/unit12_a1-un-diner-dans-la-cour_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit01_a2-une-correspondance-a-bale_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit02_a2-le-carnet-de-voyage_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit03_a2-le-ticket-en-double_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit04_a2-ou-deposer-la-lampe_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit05_a2-les-gants-de-dimanche_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit06_a2-une-etagere-a-porter_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit07_a2-lannonce-du-cinema_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit08_a2-un-velo-a-partager_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit09_a2-une-photo-au-dos-bleu_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit10_a2-le-rendez-vous-a-distance_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit11_a2-le-rendez-vous-au-pont_exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal_exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal_exam
+  - implements_id: A2.LING.grammatical-accuracy.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal_exam
+  - implements_id: A2.LING.general-linguistic-range.01
+    page: kurs_a2/units/unit12_a2-un-ete-au-bord-du-canal_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit01_b1-le-premier-bus-du-matin_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit02_b1-une-journee-pour-choisir_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit03_b1-des-semis-sur-le-balcon_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit04_b1-la-voix-du-quartier_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit05_b1-reparer-ou-remplacer_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit06_b1-un-message-trop-bref_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit07_b1-une-visite-a-plusieurs-voix_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit08_b1-le-stage-du-samedi_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit09_b1-la-derniere-page-manque_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit10_b1-partager-la-place-centrale_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit11_b1-devant-la-camera-du-club_exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre_exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre_exam
+  - implements_id: B1.LING.grammatical-accuracy.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre_exam
+  - implements_id: B1.LING.general-linguistic-range.01
+    page: kurs_b1/units/unit12_b1-un-projet-a-defendre_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit01_b2-le-titre-qui-depasse-les-chiffres_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit02_b2-une-cour-pour-quels-usages_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit03_b2-comparer-deux-enquetes_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit04_b2-le-bureau-entre-deux-ecrans_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit05_b2-les-slogans-de-la-rive_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit06_b2-un-graphique-sans-saison_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit07_b2-le-sous-titre-trop-poli_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit08_b2-le-stage-qui-a-pese_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit09_b2-le-casier-a-telephones_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit10_b2-qui-gagne-du-temps_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit11_b2-le-cartel-de-la-sculpture_exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte_exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte_exam
+  - implements_id: B2.LING.grammatical-accuracy.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte_exam
+  - implements_id: B2.LING.general-linguistic-range.01
+    page: kurs_b2/units/unit12_b2-la-seance-ouverte_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit01_c1-la-carte-et-le-blanc_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit02_c1-a-qui-appartient-le-souvenir_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit03_c1-la-promesse-du-guichet-unique_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit04_c1-expliquer-sans-figer-le-modele_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit05_c1-la-citation-en-premiere-page_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit06_c1-rendre-visible-le-traducteur_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit07_c1-la-tonne-introuvable_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit08_c1-deux-temoins-et-une-horloge_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit09_c1-la-ponctuation-des-jardins_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit10_c1-lautomate-et-lexception_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit11_c1-la-rue-en-deux-recits_exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute_exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute_exam
+  - implements_id: C1.LING.grammatical-accuracy.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute_exam
+  - implements_id: C1.LING.general-linguistic-range.01
+    page: kurs_c1/units/unit12_c1-peut-on-deleguer-le-doute_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit01_e5-le-mot-de-bienvenue_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit02_e5-les-langues-du-globe_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit03_e5-la-photo-mysterieuse_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit04_e5-avant-de-partir_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit05_e5-les-maisons-jumelles_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit06_e5-le-menu-des-aventuriers_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit07_e5-le-billet-de-lamitie_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit08_e5-en-haut-du-bus_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit09_e5-une-nuit-sous-la-tente_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit10_e5-une-piste-sonore_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit11_e5-la-piece-sans-paroles_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_e_kl05/units/unit12_e5-la-une-des-explorateurs_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit01_gm5-un-bonjour-en-mouvement_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit02_gm5-le-cartable-a-pois_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit03_gm5-mon-voisin-de-table_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit04_gm5-minou-sous-la-chaise_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit05_gm5-a-chacun-son-gouter_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit06_gm5-les-bougies-de-malo_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit07_gm5-la-pluie-a-la-recre_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit08_gm5-la-chambre-a-partager_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit09_gm5-un-jeu-a-deux_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit10_gm5-le-tresor-du-preau_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit11_gm5-la-plante-de-la-classe_exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle_exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle_exam
+  - implements_id: A1.LING.grammatical-accuracy.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle_exam
+  - implements_id: A1.LING.general-linguistic-range.01
+    page: track_gm_kl05/units/unit12_gm5-le-petit-spectacle_exam
 
 gaps: []
 # Not yet computed. A gap is an in-scope catalogue cell this course does not

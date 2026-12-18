@@ -45,7 +45,7 @@ Travaillez individuellement, sauf lorsqu’une tâche indique un échange oral. 
 > pendant une heure. J'aime aussi beaucoup la **lecture** : en ce moment,
 > je lis un roman d'aventures et je le trouve passionnant.
 >
-> Tristan, lui, **joue de la** guitare et **fait de l'**escalade. Il ne
+> Tristan, lui, **joue de la** guitare et **fait de l’escalade**. Il ne
 > **fait** presque **jamais** de natation, parce qu'il n'aime pas l'eau
 > froide ! On se retrouve souvent au club de judo, et parfois on va
 > ensemble au cinéma.

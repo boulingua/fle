@@ -101,7 +101,9 @@ Racontez ensuite l'histoire oralement pendant environ deux minutes, sans la lire
 
 **T 1.** 1 Chat Filou 1, trois jours 1. 2 Pluie 1, colle des affiches 1. 3 Jardin du voisin/sous la barrière 1, trempé/coincé 1. 4 Dégagent doucement 1; ferme la fenêtre 1.
 
-**T 2.** 1 habitions; 2 a sonné; 3 jouait; 4 avons retrouvé; 5 pleuvait; 6 a ouvert; 7 avais; 8 ai vu (1 chacun).1 habitude/cadre 1; 2 événement ponctuel 1. Les anciennes huit phrases comportaient dix formes sans la répartition annoncée.
+**T 2.** 1 habitions; 2 a sonné; 3 jouait; 4 avons retrouvé; 5 pleuvait; 6 a ouvert; 7 avais; 8 ai vu (1 chacun).
+
+1 habitude/cadre 1; 2 événement ponctuel 1. Les anciennes huit phrases comportaient dix formes sans la répartition annoncée.
 
 **T 3.** Contenu/structure 4; alternance des temps 4; connecteurs/vocabulaire 2; correction générale 2. Un quota artificiel de cinq formes de chaque temps n'est pas nécessaire si leur emploi est juste.
 

@@ -111,7 +111,7 @@ Lire deux fois ce support. Ne pas lire les titres de section ni les remarques é
 > Chez les Lemaire, le repas du dimanche est un moment important. Vers midi, chacun a une tâche : Anouk met la table, Théo aide à la cuisine, et les parents préparent le plat principal. On sert d'abord une entrée, puis le plat avec un accompagnement, et enfin un dessert.
 >
 > — Qu'est-ce qu'on boit ? demande Théo.
-> — Il y a **du** jus de pomme et **de l'**eau, répond sa mère.
+> — Il y a **du** jus de pomme et **de l’eau**, répond sa mère.
 > — Et pour Anouk, qui ne mange pas **de** viande, il reste **de la** quiche et **des** légumes.
 > — Parfait, dit Anouk. Et comme dessert ?
 > — **De la** tarte aux pommes, faite maison !

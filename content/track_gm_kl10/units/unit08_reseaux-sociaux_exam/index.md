@@ -84,7 +84,17 @@ Préparez puis jouez en binôme un dialogue d'au moins huit répliques sur « Le
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**T 1.** 1 Stories des amies 1, tout le monde heureux sauf elle 1. 2 Les journées ennuyeuses ne sont pas montrées; comparer sa vie à une vitrine (2).3 Deux parmi devoirs, tasse de thé, légende « lundi normal » (1 chacun).4 Image choisie/exposée 1, pas vie complète 1. 5 Partager plutôt qu'impressionner 2; moins de défilement 1 et réactions des amies proches / photo ordinaire 1.
+**T 1.**
+
+1) Stories des amies 1, tout le monde heureux sauf elle 1.
+
+2) Les journées ennuyeuses ne sont pas montrées; comparer sa vie à une vitrine (2).
+
+3) Deux parmi devoirs, tasse de thé, légende « lundi normal » (1 chacun).
+
+4) Image choisie/exposée 1, pas vie complète 1.
+
+5) Partager plutôt qu'impressionner 2; moins de défilement 1 et réactions des amies proches / photo ordinaire 1.
 
 **T 2.** Réseau social C; publication B; filtre D; algorithme E; comparaison F; déconnexion A.
 

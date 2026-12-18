@@ -94,9 +94,21 @@ Rédigez un discours d'environ 250 mots sur « Un engagement qui me tient à cœ
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**T 1.**a Souvenir d'octobre 2018/huit ans sans français 2. b Apprendre une langue change le regard sur le monde 2. c Amitiés 1, livres 1, avenir 1. d Langue supplémentaire comparée à un monde / ouverture 1. Aucun Bondoux, Camus ou stage au Monde n'est nommé.
+**T 1.** a) Souvenir d'octobre 2018/huit ans sans français 2.
 
-**T 2.** 1 Métaphore : école/jardin, grandir.2 Question rhétorique : sollicite l'adhésion plutôt qu'une réponse informative.3 Anaphore : répétition de « Marchons ». Pour chacun, identification 1 et justification 1.
+b) Apprendre une langue change le regard sur le monde 2.
+
+c) Amitiés 1, livres 1, avenir 1.
+
+d) Langue supplémentaire comparée à un monde / ouverture 1. Aucun Bondoux, Camus ou stage au Monde n'est nommé.
+
+**T 2.**
+
+1) Métaphore : école/jardin, grandir.
+
+2) Question rhétorique : sollicite l'adhésion plutôt qu'une réponse informative.
+
+3) Anaphore : répétition de « Marchons ». Pour chacun, identification 1 et justification 1.
 
 **T 3.** Structure 4; figures pertinentes 3; contenu/cohérence 5; langue 4. L'effet oral ne peut être certifié par le texte : le prolongement observé est distinct.
 

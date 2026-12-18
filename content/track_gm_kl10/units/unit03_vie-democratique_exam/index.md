@@ -104,7 +104,17 @@ Présentez oralement l'Assemblée nationale pendant deux à trois minutes : memb
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**T 1.** 1 Citoyens majeurs 1; droit, pas obligation 1. 2 Députés de l'Assemblée 1; choisir ses représentants 1. 3 Deux parmi s'informer, débattre, signer une pétition, association (1 chacun).4 Démocratie aussi quotidienne 1 et exemple pertinent 1. 5 Assemblée 577/Sénat 348 (1); direct/indirect (1); cinq/sixans (1); comparaison clairement formulée (1).
+**T 1.**
+
+1) Citoyens majeurs 1; droit, pas obligation 1.
+
+2) Députés de l'Assemblée 1; choisir ses représentants 1.
+
+3) Deux parmi s'informer, débattre, signer une pétition, association (1 chacun).
+
+4) Démocratie aussi quotidienne 1 et exemple pertinent 1.
+
+5) Assemblée 577/Sénat 348 (1); direct/indirect (1); cinq/six ans (1); comparaison clairement formulée (1).
 
 **T 2.** 1 élection; 2 loi; 3 citoyen; 4 démocratie. Pour chacun : mot 1, explication cohérente 1.
 

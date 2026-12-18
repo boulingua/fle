@@ -69,9 +69,29 @@ Durée indicative : 45 minutes, selon les phases précisées ci-dessous.
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**Tâche 1.**1 Journée de l'Europe 1, à l'école 1.2 Court discours en allemand 1, transmission de l'essentiel en français 1.3 Pas de mot à mot 1, invités 1.4 Nervosité initiale 1, plaisir à la fin 1.
+**Tâche 1.**
 
-**Tâche 2.**1 Je viendrai peut-être plus tard / éventuellement, je viendrai plus tard (selon le contexte).2 Nous mangeons dans cet établissement/restaurant.3 La réunion des enseignants commence à huit heures.4 Elle est très sensible et facilement blessée.5 La direction de l'école nous invite.1 point chacun; 1 pour une justification pertinente. *Sensible* ne signifie pas ici « raisonnable »; *éventuellement* n'est pas toujours un faux ami de *eventuell*.
+1) Journée de l'Europe 1, à l'école 1.
+
+2) Court discours en allemand 1, transmission de l'essentiel en français 1.
+
+3) Pas de mot à mot 1, invités 1.
+
+4) Nervosité initiale 1, plaisir à la fin 1.
+
+**Tâche 2.**
+
+1) Je viendrai peut-être plus tard / éventuellement, je viendrai plus tard (selon le contexte).
+
+2) Nous mangeons dans cet établissement/restaurant.
+
+3) La réunion des enseignants commence à huit heures.
+
+4) Elle est très sensible et facilement blessée.
+
+5) La direction de l'école nous invite.
+
+1 point chacun; 1 pour une justification pertinente. *Sensible* ne signifie pas ici « raisonnable »; *éventuellement* n'est pas toujours un faux ami de *eventuell*.
 
 **Tâche 3.** Exemple : « Eine deutsch-französische Schülerin hat für einen Essay über Mehrsprachigkeit einen Preis von 5000 Euro gewonnen. Nach den Ferien möchte sie in Bordeaux weiterstudieren. Welche Einrichtung es ist und wann genau sie anfängt, steht nicht in der Mitteilung. » Autres formulations fidèles acceptées. Ne pas inventer le nom de la lauréate, une université, un financeur ou une citation. Fidélité 6 : profil 1, prix/montant 2, sujet 1, projet Bordeaux/rentrée 2. Adaptation 5 : destinataire/registre 2, sélection et concision 2, attribution de l'incertitude 1. Langue 5 : compréhension et constructions.
 

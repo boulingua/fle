@@ -92,7 +92,15 @@ Rédigez un avis personnel d'environ 180 mots : résumé en deux phrases, deux �
 
 **T 1.** 1 Dans un car 1, champs qui défilent 1. 2 Nouvelle classe 1, personne ne connaît son prénom ou son carnet 1. 3 Dessins et histoires 1, la nuit 1. 4 Nour écrit 1, le garçon déteste écrire mais aime écouter 1. 5 Réponse fermée / carnet serré 1, puis ouvre / raconte 1.
 
-**T 2.** 1 Troisième personne (« elle/Nour »)2; la première personne du dialogue n'est pas celle du narrateur principal.2 Écriture/rencontre/partage/solitude ou autre thème étayé 2. 3 Courant avec paroles dialoguées, justification 2. 4 « comme des pages qu'on tourne trop vite » : comparaison 1, lien entre voyage et lecture, ou effet de vitesse 1. Le récit ne donne pas l'âge de Nour.
+**T 2.**
+
+1) Troisième personne (« elle/Nour ») 2; la première personne du dialogue n'est pas celle du narrateur principal.
+
+2) Écriture/rencontre/partage/solitude ou autre thème étayé 2.
+
+3) Courant avec paroles dialoguées, justification 2.
+
+4) « comme des pages qu'on tourne trop vite » : comparaison 1, lien entre voyage et lecture, ou effet de vitesse 1. Le récit ne donne pas l'âge de Nour.
 
 **T 3.** Résumé fidèle 3; observations et raisons 4; structure/connecteurs 2; langue 3. Pas d'extrait de Bondoux, ni Gloria/Koumaïl dans la source.
 

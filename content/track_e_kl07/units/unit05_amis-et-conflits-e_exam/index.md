@@ -41,9 +41,9 @@ Sujet d’entraînement réconcilié avec les supports rédigés pour l’unité
 >
 > Je t'écris parce que je n'aime pas rester fâchée avec toi. Hier, j'étais déçue, mais je **te** comprends : ta sœur avait besoin de toi.
 >
-> Toi aussi, tu **m'**as souvent aidée quand ça n'allait pas. Une amitié, ça vaut plus qu'un après-midi au cinéma.
+> Toi aussi, tu **m’as** souvent aidée quand ça n'allait pas. Une amitié, ça vaut plus qu'un après-midi au cinéma.
 >
-> Alors oui, on se voit demain. Le café, c'est moi qui **t'**invite cette fois !
+> Alors oui, on se voit demain. Le café, c'est moi qui **t’invite** cette fois !
 >
 > À demain, Léa
 

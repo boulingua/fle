@@ -77,7 +77,17 @@ Pour chaque événement, utilisez une ligne distincte. Relisez votre texte : vot
 
 **Tâche 1.** lundi; mardi; mercredi; jeudi; vendredi; samedi; dimanche; janvier; mars; mai; août; décembre.
 
-**Tâche 2.** 1 Il est huit heures quinze.2 Il est douze heures trente.3 Il est quatorze heures quarante-cinq.4 Il est dix-sept heures.5 Il est vingt-trois heures trente. Les formes informelles peuvent être travaillées à part; elles ne répondent pas à cette consigne formelle.
+**Tâche 2.**
+
+1) Il est huit heures quinze.
+
+2) Il est douze heures trente.
+
+3) Il est quatorze heures quarante-cinq.
+
+4) Il est dix-sept heures.
+
+5) Il est vingt-trois heures trente. Les formes informelles peuvent être travaillées à part; elles ne répondent pas à cette consigne formelle.
 
 **Tâche 3.** Réponses personnelles. Aucun jour de semaine réel n’est à vérifier pour les événements inventés.
 

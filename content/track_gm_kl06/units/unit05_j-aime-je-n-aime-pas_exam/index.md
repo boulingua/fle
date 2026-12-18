@@ -86,7 +86,19 @@ Lisez le blog de Camille et répondez (2 points chacune).
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**Tâche 1.** 1 Je n’aime pas les bonbons.2 Tu ne manges pas de frites.3 Elle ne joue pas au foot.4 Nous n’écoutons pas la radio.5 Vous n’allez pas au cinéma.6 Ils n’habitent pas à Paris.
+**Tâche 1.**
+
+1) Je n’aime pas les bonbons.
+
+2) Tu ne manges pas de frites.
+
+3) Elle ne joue pas au foot.
+
+4) Nous n’écoutons pas la radio.
+
+5) Vous n’allez pas au cinéma.
+
+6) Ils n’habitent pas à Paris.
 
 **Tâche 2.** 1 La danse; 2 cuisiner/préparer des crêpes; 3 les jeux vidéo; 4 ranger sa chambre. Le texte n’énonce pas quatre goûts positifs et quatre goûts négatifs.
 

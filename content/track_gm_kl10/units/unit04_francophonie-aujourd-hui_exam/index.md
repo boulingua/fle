@@ -97,7 +97,17 @@ Présentez oralement un espace francophone en trois minutes : localisation, usag
 
 {{< details title="Solutions et indications pour la correction" role="key" >}}
 
-**T 1.** 1 Deux lieux parmi Belgique, Suisse, Québec, Sénégal, Madagascar, Polynésie française (1 chacun).2 Langue officielle 1, langue d'enseignement 1. 3 Études 1, travail 1. 4 Afrique 1, milieu du XXIe siècle 1; c'est une estimation attribuée, pas une observation du futur.5 Non 1, exemple géographique du texte 1.
+**T 1.**
+
+1) Deux lieux parmi Belgique, Suisse, Québec, Sénégal, Madagascar, Polynésie française (1 chacun).
+
+2) Langue officielle 1, langue d'enseignement 1.
+
+3) Études 1, travail 1.
+
+4) Afrique 1, milieu du XXIe siècle 1; c'est une estimation attribuée, pas une observation du futur.
+
+5) Non 1, exemple géographique du texte 1.
 
 **T 2.** Europe : France/Belgique/Suisse; Afrique : Sénégal/Madagascar; Amérique du Nord : Québec (0,5 chacun). Locuteur B; langue maternelle C; officielle D; véhiculaire E; paraphraser A (1 chacun).
 

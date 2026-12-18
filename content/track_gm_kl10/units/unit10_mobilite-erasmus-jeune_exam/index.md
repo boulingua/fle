@@ -85,7 +85,9 @@ Rédigez une lettre de motivation de 120 à 150 mots pour une des offres fictive
 
 **T 1.** 1 Fribourg 1, Allemagne 1. 2 Trois semaines 1, famille d'accueil 1. 3 OFAJ 1, allemand 1. 4 Sortir de sa zone de confort 1, devenir plus indépendante 1. 5 Comprendre mal 1, oser à peine parler 1. 6 Commencer tôt le dossier 1, soigner la lettre de motivation 1. Le récit n'indique ni Montréal ni 6 mois ni ancêtre allemand.
 
-**T 2.** 1 A; 2 B; 3 C.1 point pour le choix de l’offre, 1 justification par sa caractéristique pertinente. Les conditions d'un vrai programme doivent être vérifiées auprès de l'organisme, pas déduites de ces offres fictives.
+**T 2.** 1 A; 2 B; 3 C.
+
+1 point pour le choix de l’offre, 1 justification par sa caractéristique pertinente. Les conditions d'un vrai programme doivent être vérifiées auprès de l'organisme, pas déduites de ces offres fictives.
 
 **T 3.** Structure 3; motivations/contenu 4; langue 3; lexique de la mobilité 2. N'exigez aucun DELF non obtenu.
 

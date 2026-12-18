@@ -114,14 +114,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit02_ma-famille-e.pdf": {
-    "pdf_sha256": "f22201b7c0e40360baf047d765081f252ee67993abdf7c23d0854395f11b57b0",
-    "png_sha256": "4bef7bfe2a7ef81213ba4417c0c3d204e2f41c729e9acb1292eb12ba3b9efeb8",
+    "pdf_sha256": "425f818581033a5ceeff45c65ab07993922a2545b010daae55cdd2c1a3e418f8",
+    "png_sha256": "6c55602ce8955a4868c9996f7208f2809538ea861e095ab4bcd88bb8a5e5bc67",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit02_ma-famille.pdf": {
-    "pdf_sha256": "d57ea4e5c5eddad27ebd3c3da523249c1a643fc17ed0e855bc39a95b2b2822c6",
-    "png_sha256": "949a5616ee678d56d494561f8af7def55aa46c12ba49648b0e386a8f9b9b3c89",
+    "pdf_sha256": "2374884ae2227af824d4ced66fb0b2839f932bc831e6d09f4c132edf266849c3",
+    "png_sha256": "148fdcfb716bf37ca1d6820e756e2749fac45644e43ce4b2bd4e25b08bfc9bbd",
     "standard": "1000px",
     "width": 1000
   },
@@ -480,14 +480,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit07_engagement-citoyen-e.pdf": {
-    "pdf_sha256": "c45ae0ff0eee3ddf7835b70fa9bed260cc2d11d2ac1f268ad26b761c290d5fa7",
-    "png_sha256": "35e6ac299447fba3f357fabdb6764210860dcfb7ee477f933b7c3409b738cd6f",
+    "pdf_sha256": "c940ee528c0e73476811fa11201ec8fd61f64d4b0bb6123ded87ea9aa7812516",
+    "png_sha256": "a161573a550394f6c796698f265c1dac500ec43384b2a001e14b8599eb080cf6",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit07_engagement-citoyen.pdf": {
-    "pdf_sha256": "45d6b65b57b33692aa378b2a54e0b723f951eef312f6c231b12714c943608246",
-    "png_sha256": "91fa4b5a91e089484ec2dea3aba4b2e52420831d5dd7426d6b30e88a5dbc0ff3",
+    "pdf_sha256": "76d2cc6221c8ef581de9331047aa44f512120f339e79a3eec08ae6be4ea99c46",
+    "png_sha256": "4e45c243c0f5baa74e49603b5592f12cc6832c232413ee0d741b4f36b6321f1f",
     "standard": "1000px",
     "width": 1000
   },
@@ -822,14 +822,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit11_preparer-un-discours-e.pdf": {
-    "pdf_sha256": "543e98325ab967cb23ca461b9361bb3c48cc6055a592a932f629143d8aed8e3b",
-    "png_sha256": "1dfa7007c83070bfdbf3f9429b8f6966035ab99f71409fe5f4a61886cc115ad4",
+    "pdf_sha256": "e41d2fedb7203b95b9ec3c0b439b95383b3d9385584c8cb6876e142c1a2dda21",
+    "png_sha256": "ea8437e3c5a294fbf29558cb957641ae0e085de698f1fcf5844f9e5154535fdf",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit11_preparer-un-discours.pdf": {
-    "pdf_sha256": "dfd7d60bf771f5165c3597f2cd1705b9162fdb62628e765187fcf5b340116251",
-    "png_sha256": "ee5d8d0f97e97f7abc4d29328a3156662ab15ebd509422a8e83ff141f4f9fdbb",
+    "pdf_sha256": "668f9f123584e5b064f849b40c966155c4fdac1a8511f0993657654fa0486474",
+    "png_sha256": "cf97b06f6d2ec37d78c8245e5fce923969bf532275576709374432c8ce435850",
     "standard": "1000px",
     "width": 1000
   },
@@ -1164,26 +1164,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit02_ma-famille-e-teacher.pdf": {
-    "pdf_sha256": "3340df45206b89a5976347f1a28a1244e92f80cec5e1374d7ce85f6796171662",
-    "png_sha256": "dce0432224e19d155b11e8542c56399eb72e71179ac013197a011b017013aea6",
+    "pdf_sha256": "098dfa2688a4aff417fae651d6d1a088ff63b7af55db07a6bfeda8f67898d84b",
+    "png_sha256": "08944c48595da81dd1fb12a8a2c060da805628da522a5913176fdeb1b1c0d23e",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit02_ma-famille-e.pdf": {
-    "pdf_sha256": "013bc9a176185de849fabbb107dfb107465d8709c935651c1ad4d2d6e9bcd18e",
-    "png_sha256": "eaaa7c7a481b31631b60cece669f951d51b5f4fd3ad2e6dca9268cba13243aff",
+    "pdf_sha256": "5822d36d283b6b951ba0514767f9cf9c210f0159e73bc34015d658c5076a6dcd",
+    "png_sha256": "254e15bf7ce406ba03a93d78ea273a3e1a19ff912373379db3d987f3b5db9790",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit02_ma-famille-teacher.pdf": {
-    "pdf_sha256": "2373c68aa5b55cd2f58966be92b0ed66e059cfe0a2c14c2c42f46f92ae37ced0",
-    "png_sha256": "fd072ac5a01a70676d0910521efd1dc4737ace005773c677606d1fae3adc60ad",
+    "pdf_sha256": "cd72a545b59074855f8de87ae4342db8fbf5f421266f5a16d860e1b3e1abe7df",
+    "png_sha256": "1beaf3d4293d60826bfc4975dd242460385b139df2f1156f0def948c4655774d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit02_ma-famille.pdf": {
-    "pdf_sha256": "044c86294167500d9f5f530f3d20938b9ea742bc1c29450c5a47dc308267b14e",
-    "png_sha256": "9eb8084553c5849658dbbce76865d1aa17711cd03c90853b4fa54420a660f5ce",
+    "pdf_sha256": "e3e8613c279c954179e5f3687716e244c001eeb151fa2157f45a44b981573903",
+    "png_sha256": "45278f4f891278dbde84efcebcce5ed6c5234f0ced5c4678d83b87e011950e6b",
     "standard": "1000px",
     "width": 1000
   },
@@ -1896,26 +1896,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-e-teacher.pdf": {
-    "pdf_sha256": "258f16a8ea3127e2f7c88aee589c17323b56a140feae63a6827b5958c0de83b6",
-    "png_sha256": "b29908cbc96b1395b33ee8b323bdb8ea55d0d10dc99b3f1b8cd31dd063ca40e1",
+    "pdf_sha256": "bd018ba18619c27c27f70bff8373903602070d4b13886683fc200e543d2818d0",
+    "png_sha256": "7ffe57aa1133b3d56a61569a8a3c6dab0906a45070fc5dfbab9e629b9c84acb1",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-e.pdf": {
-    "pdf_sha256": "2c69d1e7764f89ebf06560574bcb492cfadfca090084b7e29cb192515296199a",
-    "png_sha256": "4f9cf5bd009a9626091175f2926df1e76e86a36ab860071be23eb07fc705d31b",
+    "pdf_sha256": "cd5674503e37287f85b49e9940693b600cdd25a58be0af2b1bf37b865618cdd6",
+    "png_sha256": "fa337a3ecbe587e55303c58f1c08345d186c8be07b4f0526e1f6c06fd788751f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-teacher.pdf": {
-    "pdf_sha256": "a6a4bf7d4bb6bdabd6b1c2230e92247a1f5803a5378e605608f2db14f6ea43ef",
-    "png_sha256": "31a65c8d054b228e1e412942bc094d041dec912620d534cb67bc01e1845040d1",
+    "pdf_sha256": "6f5a12a4859d2fc3facff38613c56fb244143d896d58b887755ca5f6866d7d45",
+    "png_sha256": "43be2829d7fdb8785e5173ee1090c20f2e0756e2b6a2ad3c0a8e53c47f9ec7fe",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen.pdf": {
-    "pdf_sha256": "352b37749667572e8f65a40346a9c6f42b826a1dbbd6aeae52ccd06b10cb20cb",
-    "png_sha256": "b8e0538d960d41c096f5c9fdfe7a114777bb4ad59afffa83dacf1641dd9bab9d",
+    "pdf_sha256": "f6dd666a661e89bfb7ea7f4c53afa224b81f05dcede06629119b69173d43db30",
+    "png_sha256": "47aba8406e75b7e4695677bc09fc63f803a9826af76946bade3b09b94968ef08",
     "standard": "1000px",
     "width": 1000
   },
@@ -2580,26 +2580,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit11_preparer-un-discours-e-teacher.pdf": {
-    "pdf_sha256": "be4a51237a1333d3778eed251e51542592d2dc0c417c8c8ed1f9451053cb22a5",
-    "png_sha256": "fab9de8f75455fe0aaf2b3f9d1b1fa14c1f606c0490475f9f9f6dfdd288c9105",
+    "pdf_sha256": "d0fdfc0a9af387c3fddf97b5d2ed33c9e68dd02dbf05154689413d3b61da9bdf",
+    "png_sha256": "c5d7f42e377c0256fb62929f41c041d33c6a1802c831cfda0c4f928fe6d69477",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit11_preparer-un-discours-e.pdf": {
-    "pdf_sha256": "4796d56517d214e82cc0b03f8bca51a40231261bb2ade023efb29e1c2d71e35e",
-    "png_sha256": "1b283ad05e4230171c8dc09350f678c0e2ba8f56771d737c1a2f1733be70aaa3",
+    "pdf_sha256": "b0174fa9fcc098e4bb8652bea87c18ec83474a46593a9a2792e7349a2904f9f7",
+    "png_sha256": "aa9f615b482c2af55900b2c38d5f5be85cad62749f90f00154f7246a93c2a870",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit11_preparer-un-discours-teacher.pdf": {
-    "pdf_sha256": "725123a4467a019137728022b1b24f3f0459b6de9edde1f63c8652c450d910a9",
-    "png_sha256": "3da29a8c743c361c448282f6ac7dafca2fd3c8414ab5e18cdfd119d52a4136a1",
+    "pdf_sha256": "a51fae0fe3626b69fc52fce26f065268245b9774946d8b4c52a8c16418a58e39",
+    "png_sha256": "1f997dbb1e69edd263ba128acab874a276466ab09f1718c63821c3acb8d04ca6",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit11_preparer-un-discours.pdf": {
-    "pdf_sha256": "4b822198a0b4b7d8cb77b665ecefea3d10386f01c65a50778f9ea9f1c5159d96",
-    "png_sha256": "cd57ad3df67be50e69a434da9550d38b20d362a5d80186f9d386fa75def25b38",
+    "pdf_sha256": "b1a8c58c12e17d3a01c5346336417dcb0c77fc0ab27a181b63970ac253544370",
+    "png_sha256": "085246199481c42193af95c8fd710044a7ddbe62923433a22e6e3067fb080780",
     "standard": "1000px",
     "width": 1000
   },

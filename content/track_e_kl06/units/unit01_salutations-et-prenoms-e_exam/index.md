@@ -36,7 +36,7 @@ Travaillez individuellement, sauf lorsqu’une tâche indique un échange oral. 
 
 ### Tâche 1 — Vocabulaire (10 points)
 
-Traduisez les dix expressions. Une réponse correcte vaut un point.
+Traduisez les dix expressions en français. Une réponse correcte vaut un point. Pour « Hallo », vous saluez un ami. Pour « Guten Tag », vous saluez votre professeur.
 
 Guten Tag · Guten Abend · Hallo · Auf Wiedersehen · Schönen Tag · Bis bald · Wie heißt du? · Wie alt bist du? · Ich heiße… · Ich bin… Jahre alt.
 
@@ -74,9 +74,15 @@ Critères : six informations (6 points), épellation (2), phrases compréhensibl
 {{< details summary="Corrigé et guide de correction" >}}
 **Tâche 1.** Bonjour; bonsoir; salut; au revoir; bonne journée; à bientôt; comment t’appelles-tu ?; quel âge as-tu ?; je m’appelle…; j’ai… ans.
 
+Pour « Hallo », acceptez aussi « Bonjour » entre amis. Pour la salutation adressée au professeur, « Salut » seul est trop familier dans la situation proposée. Pour le prénom, « Tu t’appelles comment ? » convient également. Ne demandez pas de recopier la formulation du corrigé.
+
 **Tâche 2.** 1) Schmidt; S-C-H-M-I-D-T. 2) Fribourg; Strasbourg. 3) Française; Colmar. 4) Onze ans; onze ans.
 
 **Tâche 3.** Réponse personnelle ou fictive. Pour l’épellation : 2 points si toutes les lettres du nom choisi sont présentes et dans l’ordre; 1 si une seule lettre manque ou est inversée. Pour la langue et l’organisation : 2 si le critère est rempli, 1 s’il l’est partiellement, 0 si le sens ou la consigne n’est pas respecté.
+
+**Exemple pour la tâche 3.** Bonjour ! Je m’appelle Léa Martin et mon prénom s’écrit avec un accent. Dans ma famille, nous sommes quatre. Je suis française et je viens de Lyon. Mon école est à Lyon aussi. Nous sommes en sixième. Mon nom s’épelle M-A-R-T-I-N.
+
+**Comment corriger cet exemple ?** Cinq informations sur six sont présentes. Il manque l’âge. Le nom est bien épelé, les phrases sont compréhensibles et la présentation est organisée. La même omission ne réduit pas la note d’organisation. On obtient donc 5 + 2 + 2 + 2 = 11 sur 12. Pour améliorer le texte, demandez à Léa d’ajouter une phrase sur son âge.
 
 Accordez les points de contenu pour les informations demandées, même si la formulation comporte une erreur mineure qui ne gêne pas le sens. Évaluez la langue séparément; ne retirez pas deux fois le même point. Acceptez les réponses fictives et les variantes correctes.
 

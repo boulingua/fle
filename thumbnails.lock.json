@@ -30,14 +30,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit01_le-monde-du-travail-e.pdf": {
-    "pdf_sha256": "666a4ad5886e42dfcdab66070473e83080b3fb6e32c079d3aaa4529de1fdc1f1",
-    "png_sha256": "ee5cc280f198b3990124f0239af4533f2a9fd8846eae97fc3c12e30553da1f76",
+    "pdf_sha256": "010ec1df5406d15e90f52e094d511e0d275c407f853cc2dc19bf6fa26f5c4197",
+    "png_sha256": "7cdb9f2f6bd6e47156d672d8956c1761333a9e733dd0e005b6ff906a407aa577",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit01_le-monde-du-travail.pdf": {
-    "pdf_sha256": "9fa06e6a7692c51aceb6c3554fd4295f54d8fd0c462b374f2956ccd48ddf3d18",
-    "png_sha256": "8357dbd45de959e7b5edee55ec37b7a73bdb6c25f93131e32fe80b230afdbf62",
+    "pdf_sha256": "6e2437d283c3722067099e047cd22be90090c66b9ee47839a0fd984aeb4b21c8",
+    "png_sha256": "ebf89e764c2af790516da211f352b9a063288d5630330822e2f1043b529fe93d",
     "standard": "1000px",
     "width": 1000
   },
@@ -414,8 +414,8 @@
     "width": 1000
   },
   "static/materials/presentations/unit06_les-transports.pdf": {
-    "pdf_sha256": "b5fbf765776f04ee7f811306b333dfc49928c6f9d825032f6f91f52a9f002cc2",
-    "png_sha256": "da954d6f7039c18202e7c079d72e35ac59f3290f0962e9eb78e018f33edbea4f",
+    "pdf_sha256": "c4a84f3978596844ea762d77d5b822fba499edc460c83fb572726ed3b8191683",
+    "png_sha256": "c8a5fe9da8ed19a8467f986feec805da72534da4fb6ee31da17e969d1286d06d",
     "standard": "1000px",
     "width": 1000
   },
@@ -462,8 +462,8 @@
     "width": 1000
   },
   "static/materials/presentations/unit06_transports-et-mobilite.pdf": {
-    "pdf_sha256": "8b50d3ac3b39fc33d3d0305e48512a057eb60ab7b6c5fed97d7a134a829104fc",
-    "png_sha256": "a28558f54173eddda54e5cf65df84035eced50510f8bf619523a451dc1760cfc",
+    "pdf_sha256": "455e23623cb48399f40210af91d235015996da5ff0267320a512bc7485fe6248",
+    "png_sha256": "671f62bfdcee38bd72e50545cbb83179cfccc3008159547746d2ba599795ba21",
     "standard": "1000px",
     "width": 1000
   },
@@ -480,14 +480,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit07_engagement-citoyen-e.pdf": {
-    "pdf_sha256": "c940ee528c0e73476811fa11201ec8fd61f64d4b0bb6123ded87ea9aa7812516",
-    "png_sha256": "a161573a550394f6c796698f265c1dac500ec43384b2a001e14b8599eb080cf6",
+    "pdf_sha256": "1194ad2583490aa2081518b90060706a6add43e8587a93f3518f55ce786d9b25",
+    "png_sha256": "54893e7a9768e64e5ee437db1425defc643fb64167a81d11eccc1f7a55bd0b59",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit07_engagement-citoyen.pdf": {
-    "pdf_sha256": "76d2cc6221c8ef581de9331047aa44f512120f339e79a3eec08ae6be4ea99c46",
-    "png_sha256": "4e45c243c0f5baa74e49603b5592f12cc6832c232413ee0d741b4f36b6321f1f",
+    "pdf_sha256": "c85262adaf5534bfee80f3d89c98c26b7ade27c91f97eeab696baa8c67d2cefe",
+    "png_sha256": "f39d33ccb1d4f2f73fb95680f61b399826a97d78afdbee728eaad62c3ca2f901",
     "standard": "1000px",
     "width": 1000
   },
@@ -720,14 +720,14 @@
     "width": 1000
   },
   "static/materials/presentations/unit10_consommation-responsable-e.pdf": {
-    "pdf_sha256": "1dfe0b633c36d7c53b65c156b874739f15ab15051eb3bd7694edf17630d84a45",
-    "png_sha256": "d3d75f745631bc74e135fae47405941aff2747e7570d4b3b4e03c871cd6ddefd",
+    "pdf_sha256": "97b782e9fab205fc9733c30bf064991e66b69b92b4d9e3184bbea98df1c9d1c5",
+    "png_sha256": "6296175c32d36cfcef598e4f5094fefa30d4a04e48f6805ca455e377533a35e6",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/unit10_consommation-responsable.pdf": {
-    "pdf_sha256": "99c5cba2712b72b760b7e2d965388edd78d965850f7feb7725dc82ca8a8a3273",
-    "png_sha256": "2aadadce1ea6fd0cbb980d33de8db75cd004d72792b8d897f06e9ffd144e5d42",
+    "pdf_sha256": "748bacd8c78f467ecb4af7458a18971a4015714f266c570f41a4983c66afecf2",
+    "png_sha256": "6f83a6a28c6b4786fd4ecd41ae14a58d591d19ac28c2a22cf269c7c06ed4d824",
     "standard": "1000px",
     "width": 1000
   },
@@ -996,26 +996,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit01_le-monde-du-travail-e-teacher.pdf": {
-    "pdf_sha256": "5565f85aa9970d4236c0b135d189d8ab92e096dc008c461381de8bd1ac1b22d3",
-    "png_sha256": "f6255f2d990537d58b8cd14a39c47677435209d0969b49459b29d5470f0ee77c",
+    "pdf_sha256": "135cb1be7ebc9fbb3923cacb9c49900d4b38f7f3c21ef9cbd8d44439684c1866",
+    "png_sha256": "0074dae90450739de1c14edefbb8e230e76240fbd84e4312a504170d5974a111",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit01_le-monde-du-travail-e.pdf": {
-    "pdf_sha256": "382c471729b0c43f132d6a8d863bdaad70a35c5e5334d38d25040ee4389b774f",
-    "png_sha256": "fd083d9cfd324f62703bcbb3450e8346b0eb82a23e606ee9476d2c05e260b815",
+    "pdf_sha256": "1110f3ab02a9f46ba6f78f5b3d06c44f7e6d4e6fe6afa4441f7d46adde3fb34d",
+    "png_sha256": "021aa49929c8ad63da2506b09fb1eae08b4d60e49e438e91e33fca93cb487082",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit01_le-monde-du-travail-teacher.pdf": {
-    "pdf_sha256": "9cbb98ecbff2e167db2c4ec7c69d07d52e1ed4f8e99b91cb4f05917929481cc4",
-    "png_sha256": "7e96e994ea719fa1fbc6449249f045a95a2a5e23e633f6adbd1fa53ad5d8b24e",
+    "pdf_sha256": "52cb89892ba44d714330685937caade967a15d0c5be906f534408e11a0ff1bdf",
+    "png_sha256": "c01ac1ecb5c4180a00fca5cfee33853b23a21ea60b4886b3d46676deafd23dff",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit01_le-monde-du-travail.pdf": {
-    "pdf_sha256": "f73eea246b793e2e615b12cadf462d65826d01fb4bbab0b7ae15640053cd99f6",
-    "png_sha256": "8b54bc3be6c4c72ea6c3e498195b9deed80a66e8d179b96485773846cd953937",
+    "pdf_sha256": "a7db6617c4f852e437fe9572e8cc95f8183877c7a9cc6e80de20a5ef3105cc7f",
+    "png_sha256": "81d191167c03053337a635501b94bd2b2f9369e53c527e8d9b3e8bcc195c66be",
     "standard": "1000px",
     "width": 1000
   },
@@ -1764,14 +1764,14 @@
     "width": 1000
   },
   "static/materials/worksheets/unit06_les-transports-teacher.pdf": {
-    "pdf_sha256": "82ee307e61e3d546aeae323eda3aaf7190f8b7ceed2b58f963cc14ed5c980c0b",
-    "png_sha256": "13500a52af5299b79499fdb8972cb84a122cc1f8fb89360b7515b7c1057f5cd9",
+    "pdf_sha256": "2f1373b871ff037023a8dd7664e3f9814aeefbc8a349d0ceeabe81264ed38df1",
+    "png_sha256": "45fb3a458bfd00befbb5b7cdec3b11d89c516e898e64b76de92ada9ba7c79add",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit06_les-transports.pdf": {
-    "pdf_sha256": "183890c9c2fbd91cbce92d1f98065dcb932385ed50a0322ea90f3e84d20cc324",
-    "png_sha256": "3d693f9739db2c83e475f2b648e4646293e683eeed9c2f134a403dd702f8b042",
+    "pdf_sha256": "1db953fd0c38e2c143392fa9fdf813214233c5ec1ce685d21d9b28b0da787b0d",
+    "png_sha256": "cb3517ede12f36d48ad292d71ff51a321d45622428982d3128d79bff31923d93",
     "standard": "1000px",
     "width": 1000
   },
@@ -1860,14 +1860,14 @@
     "width": 1000
   },
   "static/materials/worksheets/unit06_transports-et-mobilite-teacher.pdf": {
-    "pdf_sha256": "c9cbc7cc4a9df01d2ebd0de4d9a231d7d09684e54f18b9a1a7aa3c56ca397e21",
-    "png_sha256": "42f66bf2f7f7456395fd37e184f03ed8f94475d2850f8dbd34caa2f00ea73759",
+    "pdf_sha256": "8080986c77d5200b907b72c6bbfbb8642af7ce3f2bca4f5c1fda0fcfe038dec3",
+    "png_sha256": "1d316ae1db4a0fd3fbbf8d8aa1e95a1f47e1b8e82b9b3a70d01309f02fceaea5",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit06_transports-et-mobilite.pdf": {
-    "pdf_sha256": "c0069a17cfb5c76b0da0f458fa53a88c13e5fd85675e886f8eabfa07f5bc57cc",
-    "png_sha256": "666b2141e9da3b627874e2f131802ae5628d6da0318056c7d130d454b41361ab",
+    "pdf_sha256": "e3de5315d744bf785544fbf9aed3237431080e3303747a6e1d23f5e65a3ea801",
+    "png_sha256": "006687eee8871d6f1e333166b9220974a96c13891eb27e83faab2636c6a52282",
     "standard": "1000px",
     "width": 1000
   },
@@ -1896,26 +1896,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-e-teacher.pdf": {
-    "pdf_sha256": "bd018ba18619c27c27f70bff8373903602070d4b13886683fc200e543d2818d0",
-    "png_sha256": "7ffe57aa1133b3d56a61569a8a3c6dab0906a45070fc5dfbab9e629b9c84acb1",
+    "pdf_sha256": "0e4627669ad386fef1ac4a5b92f7b070332fdca4301cfc97463615fc463f6643",
+    "png_sha256": "bbee85c4143a5660b300ca809caa07d9e84b90445a489ee740b31060ebc0ada1",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-e.pdf": {
-    "pdf_sha256": "cd5674503e37287f85b49e9940693b600cdd25a58be0af2b1bf37b865618cdd6",
-    "png_sha256": "fa337a3ecbe587e55303c58f1c08345d186c8be07b4f0526e1f6c06fd788751f",
+    "pdf_sha256": "fd3e6aecf21b9813676f38f25b5e49ee427bdf3c2c9be83c255e8516bc70ace1",
+    "png_sha256": "4b8caa8a12ca5e929fc675e22cb9663e9ec8eddfce48d5a1efd62881f2b30bab",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen-teacher.pdf": {
-    "pdf_sha256": "6f5a12a4859d2fc3facff38613c56fb244143d896d58b887755ca5f6866d7d45",
-    "png_sha256": "43be2829d7fdb8785e5173ee1090c20f2e0756e2b6a2ad3c0a8e53c47f9ec7fe",
+    "pdf_sha256": "024adc87c7bb63d19599ec3b5a4f6d75c9be89cd5d2f8d6f933ce95b5b5f7839",
+    "png_sha256": "51f5acecc1a44c02658d4c4e2208c12d13fc91f987c472127747147370ebcd01",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit07_engagement-citoyen.pdf": {
-    "pdf_sha256": "f6dd666a661e89bfb7ea7f4c53afa224b81f05dcede06629119b69173d43db30",
-    "png_sha256": "47aba8406e75b7e4695677bc09fc63f803a9826af76946bade3b09b94968ef08",
+    "pdf_sha256": "d64dbdeae246ac2849713c1c7fea4d477564d4b89f6f3335f825a679722426a6",
+    "png_sha256": "4531ebbc6a5092d89b80d91c8f4b9593ac93498b8816dde16836544127f3e7df",
     "standard": "1000px",
     "width": 1000
   },
@@ -2376,26 +2376,26 @@
     "width": 1000
   },
   "static/materials/worksheets/unit10_consommation-responsable-e-teacher.pdf": {
-    "pdf_sha256": "f9c2e3a4838aea5d1ce48ec98c110628496b6af3e4639ce230b953d239f25097",
-    "png_sha256": "bbcfb24f6da47dca7836de7efd650d61b889aeab7181830895ca193926db4f22",
+    "pdf_sha256": "672493d6bff806469b530855b11d417abe8059c169d7f44abab96ef1d5d4d289",
+    "png_sha256": "0e00a47f88b98ed5745c59507ee133308a92b623077f412e264c181d4a5d0c53",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit10_consommation-responsable-e.pdf": {
-    "pdf_sha256": "507d9b5e9345500e5539ae55851120873e3cd202a03e3782a11316aa2cea2c1d",
-    "png_sha256": "8f25970d9379210993341cd19d260ece371fe1f9a3eba3fed127a6abfe8f0574",
+    "pdf_sha256": "9a2472d0b2600e5b83491ef8c6a60d8cb4ceeeb73753f0a4bc84eb5152feedaf",
+    "png_sha256": "be9aa01192bbbff6f93d8e42a8b2a052ec452336e4043f23c3e2ea98374f01fe",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit10_consommation-responsable-teacher.pdf": {
-    "pdf_sha256": "cfac5e9002bf61b3620fa2e8a346b13739bceb054dda8368ee4f322db96af6b0",
-    "png_sha256": "90f75ecc807d5b71eb938efd2f58e92e5fe1e078fb7f727b7eef6563eec83247",
+    "pdf_sha256": "36bc00dfcb539fa66818ee6e790612d967fd6ffe39b7adb9c20199cf6c410772",
+    "png_sha256": "7e76e9a4820e33f2f515a52b2ea340cba9ba089bce97147209c7cb924bbfc1a7",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit10_consommation-responsable.pdf": {
-    "pdf_sha256": "0a6a62e686d8cf1406b1665f1228639cdfa4c4a7cc9c449eb83621773b5a648a",
-    "png_sha256": "bb999e0d89a1286cd6a12eb7b78690c6f944709ec6f2dde26dde75f45803c976",
+    "pdf_sha256": "7594f8e3a464f0cafa7686ed4ec5529fcb8245d227ac3cd834822485755daf78",
+    "png_sha256": "565cb6f41e000d6e8ca5f171702a3288276db4ea25687d158c31e71630b4a360",
     "standard": "1000px",
     "width": 1000
   },

@@ -8,6 +8,6 @@ aliases:
   - "/materiel/preview/"
 ---
 
-Toutes les unités du curriculum FLE ont un **diaporama** (.pdf) et une **fiche d'exercices** (.pdf). Cliquez sur un nœud du graphe pour ouvrir l'article ou télécharger le fichier ; utilisez les filtres pour restreindre la sélection ; tapez `/` pour rechercher.
+Chaque unité du curriculum FLE comprend un **diaporama** (.pdf) et une **fiche d'exercices** (.pdf). Utilisez les filtres pour limiter la sélection ou tapez `/` pour lancer une recherche. Cliquez sur un nœud du graphe pour ouvrir l'article ou télécharger le fichier.
 
 Pour une vue purement liste : [Présentations](presentations/) · [Fiches d'exercices](fiches/).

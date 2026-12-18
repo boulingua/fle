@@ -10,4 +10,4 @@ aliases:
   - "/materiel/presentations/index.html"
 ---
 
-Cliquez sur une carte pour ouvrir l'unité, ou sur le bouton pour télécharger directement le diaporama.
+Cliquez sur la carte pour ouvrir l'unité. Le bouton permet de télécharger directement le diaporama.

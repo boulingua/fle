@@ -16,7 +16,7 @@ est sous **MIT** (`LICENSE`).
 
 ## Pourquoi ce site
 
-Le site propose un parcours de français que les apprenants et les équipes enseignantes peuvent réutiliser et adapter. Les correspondances avec le référentiel scolaire régional sont indicatives.
+Les apprenants et les équipes enseignantes peuvent réutiliser et adapter ce parcours de français. Les correspondances proposées avec le référentiel scolaire régional restent indicatives.
 
 ## Ce que ce site n'est pas
 
@@ -41,21 +41,20 @@ S. Le Boulanger — enseignante FLE avec expérience en classes 6
 
 ## Comment le cours est construit
 
-Le site propose 240 unités réparties sur cinq niveaux et deux filières scolaires. Chaque unité
-suit toujours la même forme en cinq étapes : activer les connaissances
-disponibles, apporter la matière nouvelle, s'entraîner, produire, puis
-réfléchir sur ce qui a été appris. Cette régularité est délibérée — elle
-permet à l'élève de savoir où il en est sans avoir à décoder l'organisation
-de chaque nouvelle page.
+Les 240 unités se répartissent entre cinq niveaux et deux filières scolaires.
+Chacune comporte cinq étapes. L’élève mobilise ses connaissances, découvre
+les nouveaux éléments, s’entraîne, produit un travail puis réfléchit à ce
+qu’il a appris. Cette organisation régulière lui permet de se situer dans
+l’unité sans devoir déchiffrer la structure de chaque nouvelle page.
 
 ## Matériels et audio
 
-Les diapositives et les fiches imprimables sont téléchargeables au format
-ouvert, et versionnées avec la page à laquelle elles appartiennent. Lorsqu’ils sont proposés, les
-enregistrements audio du vocabulaire et des dialogues sont produits pour ce
-cours et publiés sous la même licence que le reste du contenu. Rien n'exige
-de compte, d'inscription ni de connexion permanente : une classe sans réseau
-fiable doit pouvoir travailler.
+Les diapositives et les fiches imprimables sont téléchargeables dans un
+format ouvert. Leurs versions sont suivies avec celles de la page
+correspondante. Les éventuels enregistrements du vocabulaire et des dialogues
+sont réalisés pour ce cours et publiés sous la même licence que le reste
+du contenu. Une classe peut travailler sans compte, sans inscription et sans
+connexion permanente, même si le réseau est peu fiable.
 
 ## Réutilisation
 

@@ -6,10 +6,51 @@
    Loaded after the kit's custom.css via hugo.toml customCSS, so it layers
    rather than replaces. */
 
-/* boulingua / FLE design system overrides for hugo-coder.
-   Mirrors the reference site's variable scheme so all four sites share
-   the same visual language. */
+/* Worksheet edition 1.1 uses a bright rule and a darker ink for links.
+   Keep the shared theme switch in control of light, dark and automatic mode. */
+:root body[class] {
+  /* a7-allow: FLE worksheet edition 1.1 print stripe, ink and paper. */
+  --fle-stripe: #F78212;
+  --boulingua-accent: #9D530B;
+  --fle-paper: #FEF0E3;
+  /* a7-allow: FLE worksheet edition 1.1 dark paper and reading colour. */
+  --fle-night: #38291E;
+  --fle-bright: #FFB876;
+  --boulingua-accent-hover: color-mix(in srgb, var(--boulingua-accent) 75%, var(--boulingua-fg));
+  --boulingua-panel-border-hover: var(--boulingua-accent);
+  --boulingua-semantic-note: var(--boulingua-accent);
+}
 
+:root body.colorscheme-dark {
+  --boulingua-accent: var(--fle-bright);
+  --fle-paper: var(--fle-night);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root body.colorscheme-auto {
+    --boulingua-accent: var(--fle-bright);
+    --fle-paper: var(--fle-night);
+  }
+}
+
+body .content a:not(.download-btn, .title-link, .heading-link, .network-card-download, .tag-chip) {
+  color: var(--boulingua-accent);
+}
+
+body .content a:not(.download-btn, .title-link, .heading-link, .network-card-download, .tag-chip):is(:hover, :focus-visible) {
+  color: var(--boulingua-accent-hover);
+}
+
+.navigation {
+  border-block-start: 4px solid var(--fle-stripe);
+}
+
+.card-grid .card,
+.filiere-table thead th,
+.material-links .material-card {
+  background: var(--fle-paper);
+  border-block-start: 3px solid var(--fle-stripe);
+}
 
 .navigation .navigation-title {
   text-transform: lowercase;
@@ -52,7 +93,6 @@
 }
 
 .filiere-table thead th {
-  background: color-mix(in srgb,var(--boulingua-accent) 6%,transparent);
   font-weight: 600;
 }
 

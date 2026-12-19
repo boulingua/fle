@@ -135,3 +135,9 @@ html[data-explanations] main :is(p,li,h1,h2,h3,h4,summary,td,th) {overflow-wrap:
 @media print {
   .explain-bar {display:none}
 }
+
+/* Keep the search status readable against the course's current background. */
+main pagefind-summary {
+  --pf-text-muted: currentColor;
+  --pf-summary-font-size: 1.5rem;
+}

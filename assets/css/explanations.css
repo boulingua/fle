@@ -1,0 +1,120 @@
+/* One compact ruler, in the course palette. Each label is also a target. */
+.explain-bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 4;
+  color: var(--boulingua-fg);
+  background: var(--boulingua-surface);
+  border-block: 1px solid var(--boulingua-border);
+  font-size: 1.55rem;
+  line-height: 1.3;
+}
+.explain-row.container {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:1.6rem;
+  padding-block:.45rem;
+}
+.explain-row label {
+  font:inherit;
+  font-weight:600;
+  margin:0;
+}
+.explain-choices {
+  --offset:calc(50% / var(--choices) - .9rem);
+  flex:0 1 calc(11.8rem * var(--choices));
+  min-inline-size:0;
+}
+.explain-labels {
+  display:grid;
+  grid-template-columns:repeat(var(--choices),minmax(0,1fr));
+  justify-items:stretch;
+  align-items:end;
+}
+.explain-bar button {
+  font:inherit;
+  cursor:pointer;
+  background:transparent;
+  border:0;
+  padding:.25rem .1rem;
+  color:inherit;
+  min-block-size:2.8rem;
+  border-radius:.4rem;
+  margin:0;
+  overflow-wrap:anywhere;
+}
+.explain-labels button:is(:hover,[aria-pressed=true]) {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+.explain-labels button[aria-pressed=true] {
+  font-weight:700;
+  box-shadow:inset 0 -2px var(--boulingua-accent);
+}
+#explain-range {
+  cursor:pointer;
+  display:block;
+  inline-size:calc(100% - 2 * var(--offset));
+  min-inline-size:0;
+  height:2.5rem;
+  padding:0;
+  margin-block:0;
+  margin-inline:var(--offset);
+  accent-color:var(--boulingua-accent);
+  background:transparent;
+  direction:ltr;
+  touch-action:pan-y;
+}
+.explain-info button {
+  width:2.8rem;
+  height:2.8rem;
+  border:1px solid currentColor;
+  border-radius:50%;
+  font-weight:700;
+}
+.explain-info {position:relative}
+#explain-note {
+  position:absolute;
+  z-index:2;
+  inset-inline-end:0;
+  inset-block-start:calc(100% + .8rem);
+  width:min(33rem,80vw);
+  background:var(--boulingua-page-bg);
+  padding:1.5rem;
+  line-height:1.45;
+  border:1px solid var(--boulingua-border);
+  box-shadow:var(--boulingua-panel-shadow);
+  border-radius:.5rem;
+}
+.explain-bar [role=status]:not(:empty) {padding:.6em;text-align:center}
+.explain-bar :focus-visible {outline:2px solid currentColor;outline-offset:1px}
+html:has(.explain-bar) {scroll-padding-block-start:8rem}
+html:is([data-explanations=ar],[data-explanations=fa]) main :is(p,li,h1,h2,h3,h4,summary,th,td,label,output):not(.tl *,blockquote *,[lang=en] *) {
+  direction:rtl;
+  text-align:start;
+  unicode-bidi:isolate;
+}
+html[data-explanations] main :is(p,li,h1,h2,h3,h4,summary,td,th) {overflow-wrap:anywhere}
+@media (max-width: 700px) {
+  .explain-row.container {
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:0;
+    padding:.3rem 1.2rem;
+  }
+  .explain-row label {font-size:1.4rem}
+  .explain-info {grid-row:1;grid-column:2}
+  .explain-choices {grid-column:1/-1}
+  .explain-labels button {font-size:clamp(1.3rem,3.8vw,1.55rem)}
+  html:has(.explain-bar) {scroll-padding-block-start:10rem}
+}
+@media (max-height: 420px) {
+  .explain-row.container {padding-block:0}
+  .explain-row label {font-size:1.3rem}
+  html:has(.explain-bar) {scroll-padding-block-start:9rem}
+}
+@media print {
+  .explain-bar {display:none}
+}

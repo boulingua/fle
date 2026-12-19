@@ -20,6 +20,7 @@ enableRobotsTXT = true
   ordered = false
 
 [params]
+  customJS = ["js/explanations.js"]
   code = "fle"
   license = "CC BY-SA 4.0"
   # Two self-hosted faces, declared rather than preloaded from a forked copy of
@@ -41,7 +42,7 @@ enableRobotsTXT = true
   colorScheme = "auto"
   # The kit supplies tokens.css and custom.css through the module; course.css
   # holds only what is fle's own, and layers on top.
-  customCSS = ["css/tokens.css", "css/custom.css", "css/course.css", "css/network.css"]
+  customCSS = ["css/tokens.css", "css/custom.css", "css/course.css", "css/network.css", "css/explanations.css"]
   repoURL = "https://github.com/boulingua/fle"
   # Short brand label for the top-of-page navbar. Browser title and OG meta
   # continue to use the full `title = "FLE — S. Le Boulanger"`.

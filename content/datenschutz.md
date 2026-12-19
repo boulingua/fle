@@ -221,6 +221,17 @@ Vergütungsansprüche.
 Weitere Informationen:
 <https://www.vgwort.de/datenschutz.html>
 
+### Sprache der Erläuterungen
+
+Wenn Sie den Sprachregler bedienen, speichert diese Seite Ihre Auswahl unter
+`boulingua.explanations.v1` im lokalen Speicher Ihres Browsers, sofern dieser
+verfügbar ist. Die Boulingua-Kursseiten und das Portal unter demselben
+Webursprung verwenden diese Einstellung gemeinsam. Ohne eine gespeicherte
+Auswahl wird Englisch verwendet. Sie können die Auswahl über die Websitedaten
+Ihres Browsers löschen. Der Regler lädt vorab übersetzte Texte von der
+jeweiligen Kursseite. Ihre Eingaben werden dafür an keinen Übersetzungsdienst
+geschickt.
+
 ### GitHub Pages
 
 Diese Website wird auf **GitHub Pages** ausgeliefert (siehe

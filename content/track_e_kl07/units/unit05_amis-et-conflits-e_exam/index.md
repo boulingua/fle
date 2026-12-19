@@ -114,7 +114,7 @@ COD.
 ## Sources
 
 - *Communication non violente (Rosenberg)* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Communication_non_violente_(Rosenberg)>, licence CC BY-SA 4.0.
-- *Médiation par les pairs* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/M%C3%A9diation_par_les_pairs>, licence CC BY-SA 4.0.
+- Réseau Canopé, *La médiation par les pairs : un outil de gestion de conflits qui apaise le climat de classe*, <https://extraclasse.reseau-canope.fr/la-mediation-par-les-pairs-un-outil-de-gestion-de-conflits-qui-apaise-le-climat-de-classe-les-energies-scolaires> (consulté le 19 décembre 2026).
 
 ## Provenance
 

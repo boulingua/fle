@@ -110,7 +110,7 @@ Si l’événement ou la citation est inventé, indiquez « brève fictive »; n
 - « Presse quotidienne régionale » — Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Presse_quotidienne_r%C3%A9gionale — licence CC BY-SA 4.0.
 - « Le Figaro » — Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Le_Figaro — licence CC BY-SA 4.0.
 - « Genre journalistique » — Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Genre_journalistique — licence CC BY-SA 4.0.
-- Bibliothèque nationale de France — *Gallica* (presse numérisée), https://gallica.bnf.fr/ — domaine public / licences ouvertes selon les documents.
+- Bibliothèque nationale de France, *Droit, économie, politique et presse dans Gallica*, <https://www.bnf.fr/fr/droit-economie-politique-et-presse-dans-gallica>. Consulter les conditions de réutilisation de chaque document.
 
 ## Provenance
 

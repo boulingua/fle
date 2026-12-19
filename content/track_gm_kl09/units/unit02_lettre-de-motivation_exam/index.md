@@ -127,7 +127,7 @@ signature) et utilisez **3 formules** apprises. Utilisez des coordonnées fictiv
 ## Sources
 
 - *Lettre de motivation* — Wikipédia, l'encyclopédie libre (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Lettre_de_motivation>, licence CC BY-SA 4.0.
-- *Correspondance (écriture)* — Wikipédia, l'encyclopédie libre (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Correspondance_(%C3%A9criture)>, licence CC BY-SA 4.0.
+- *Correspondance* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Correspondance> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 ## Provenance
 

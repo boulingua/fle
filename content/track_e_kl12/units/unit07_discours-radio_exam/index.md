@@ -99,7 +99,7 @@ B : appliquer les quatre critères 14 points à une chronique réellement pronon
 ## Sources
 
 - *France Inter* — Wikipédia, les contributeurs (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/France_Inter>, licence CC BY-SA 4.0.
-- *Éditorial (presse)* — Wikipédia, les contributeurs (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/%C3%89ditorial_(presse)>, licence CC BY-SA 4.0.
+- *Éditorial* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89ditorial> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - Textes et dialogues : originaux de l'auteur·e (© plateforme FLE), fictifs, sans lien avec Radio France.
 
 ## Provenance

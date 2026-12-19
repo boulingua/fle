@@ -111,7 +111,7 @@ Un correspondant vous demande de décrire les habitudes d’une famille. Transme
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia, contributeurs (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Bise_(salutation)>, licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Ladenschlussgesetz* — Wikipedia, Autorinnen und Autoren (consulté le 21 juillet 2026), <https://de.wikipedia.org/wiki/Ladenschlussgesetz>, licence CC BY-SA 4.0.
 - *OFAJ / DFJW — rencontres et interculturel* — Office franco-allemand pour la Jeunesse (site institutionnel, pour aller plus loin), <https://www.ofaj.org/>.
 

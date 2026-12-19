@@ -259,7 +259,7 @@ Racontez **une anecdote drôle ou surprenante** (réelle ou inventée) en **troi
 
 ## Sources
 
-- *Imparfait en français* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Imparfait_en_français>, licence CC BY-SA 4.0.
+- *Imparfait de l’indicatif en français* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Imparfait_de_l'indicatif_en_fran%C3%A7ais> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Passé composé* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Passé_composé>, licence CC BY-SA 4.0.
 - *Guy de Maupassant* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Guy_de_Maupassant>, licence CC BY-SA 4.0.
 

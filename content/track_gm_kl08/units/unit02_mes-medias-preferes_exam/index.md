@@ -100,7 +100,7 @@ T3. Contenu et argument 4, fréquence/comparaison 3, langue 3. Un média fictif 
 
 - *TV5Monde* — Wikipédia (consulté le 2026-07-21), <https://fr.wikipedia.org/wiki/TV5Monde>, licence CC BY-SA 4.0.
 - *Éducation aux médias et à l'information* — Wikipédia (consulté le 2026-07-21), <https://fr.wikipedia.org/wiki/%C3%89ducation_aux_m%C3%A9dias_et_%C3%A0_l%27information>, licence CC BY-SA 4.0.
-- Pour aller plus loin (liens éditeurs, hors évaluation) : *1 jour, 1 actu* <https://www.1jour1actu.com/> · *Le Monde des ados* <https://www.lemondedesados.fr/>.
+- Pour aller plus loin (hors évaluation), découvrir [*1jour1actu* chez Milan Jeunesse](https://milan-jeunesse.com/mj/jeux-activites/magazines/1jour1actu) et [*Le Monde des ados*](https://www.lemondedesados.fr/).
 
 ## Provenance
 

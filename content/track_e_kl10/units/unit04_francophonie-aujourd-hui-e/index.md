@@ -284,6 +284,6 @@ Cochez ce que vous savez faire.
 
 - « Organisation internationale de la Francophonie » — Wikipédia, l'encyclopédie libre (consulté en 2026), https://fr.wikipedia.org/wiki/Organisation_internationale_de_la_Francophonie — licence CC BY-SA 4.0.
 - « Journée internationale de la Francophonie » — Wikipédia, l'encyclopédie libre (consulté en 2026), https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_de_la_Francophonie — licence CC BY-SA 4.0.
-- « Français dans le monde » — Wikipédia, l'encyclopédie libre (consulté en 2026), https://fr.wikipedia.org/wiki/Fran%C3%A7ais_dans_le_monde — licence CC BY-SA 4.0.
+- *Répartition géographique du français* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/R%C3%A9partition_g%C3%A9ographique_du_fran%C3%A7ais> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Ce support est indépendant et sans affiliation avec l'OIF, TV5MONDE ou tout autre organisme cité. Les textes de lecture sont originaux ; les données factuelles sont paraphrasées à partir des sources ci-dessus.*

@@ -266,6 +266,6 @@ Rédige une **réponse argumentée** pour le/la convaincre du contraire, en **tr
 
 - **Commerce équitable** — Contributeurs de Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Commerce_%C3%A9quitable>, licence CC BY-SA 4.0.
 - **Consommation responsable** — Contributeurs de Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Consommation_responsable>, licence CC BY-SA 4.0.
-- **Fairtrade / Max Havelaar** — Contributeurs de Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Max_Havelaar_(ONG)>, licence CC BY-SA 4.0.
+- *Max Havelaar (association)* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Max_Havelaar_(association)> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Plateforme éducative indépendante, sans affiliation aux organisations, marques ou labels cités.*

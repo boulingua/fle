@@ -120,7 +120,7 @@ billets coûtent à partir de 25 €. Le texte mentionne plus de
 
 - « Cadre européen commun de référence pour les langues » — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Cadre_européen_commun_de_référence_pour_les_langues>, licence CC BY-SA 4.0.
 - « Zeltmusikfestival » — Wikipedia (de) (consulté en 2026), <https://de.wikipedia.org/wiki/Zeltmusikfestival>, licence CC BY-SA 4.0.
-- KMK — Bildungsstandards für die fortgeführte Fremdsprache, Kultusministerkonferenz, <https://www.kmk.org/themen/allgemeinbildende-schulen/bildungsstandards.html> (document officiel, consultation libre).
+- Kultusministerkonferenz (KMK), *Bildungsstandards für die fortgeführte Fremdsprache (Englisch / Französisch) für die Allgemeine Hochschulreife* (2012), <https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf>.
 
 ## Provenance
 

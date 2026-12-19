@@ -163,7 +163,7 @@ Trois procédés typiques de la radio :
 
 ### C. Note culturelle
 
-France Inter est l'une des stations généralistes du groupe public **Radio France** ; elle figure régulièrement parmi les radios les plus écoutées de France et propose, chaque matin, des chroniques et des billets d'humeur au sein de sa matinale. La station porte ce nom depuis les années 1960, dans la continuité des radios publiques françaises d'après-guerre. Dans le journalisme, l'**éditorial** (ou « édito ») désigne un texte où un·e journaliste exprime une **opinion** sur un sujet d'actualité, au nom de la rédaction ou en son nom propre — à distinguer de l'article d'information, qui vise la neutralité. *(Paraphrasé de « France Inter » et « Éditorial (presse) », Wikipédia, CC BY-SA — voir Sources.)*
+France Inter est l'une des stations généralistes du groupe public **Radio France** ; elle figure régulièrement parmi les radios les plus écoutées de France et propose, chaque matin, des chroniques et des billets d'humeur au sein de sa matinale. La station porte ce nom depuis les années 1960, dans la continuité des radios publiques françaises d'après-guerre. Dans le journalisme, l'**éditorial** (ou « édito ») désigne un texte où un·e journaliste exprime une **opinion** sur un sujet d'actualité, au nom de la rédaction ou en son nom propre — à distinguer de l'article d'information, qui vise la neutralité. *(Paraphrasé de « France Inter » et « Éditorial », Wikipédia, CC BY-SA — voir Sources.)*
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Compréhension / repérage (texte B).**
@@ -261,5 +261,5 @@ Enregistrez (ou présentez en direct) **votre propre chronique** sur un sujet de
 ## Sources
 
 - *France Inter* — Wikipédia, les contributeurs (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/France_Inter>, licence CC BY-SA 4.0.
-- *Éditorial (presse)* — Wikipédia, les contributeurs (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/%C3%89ditorial_(presse)>, licence CC BY-SA 4.0.
+- *Éditorial* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89ditorial> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - Textes et dialogues : originaux de l'auteur·e (© plateforme FLE), fictifs, sans lien avec Radio France.

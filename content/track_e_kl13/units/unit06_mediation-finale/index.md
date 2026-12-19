@@ -235,5 +235,5 @@ c) *« Notre professeure a raison. »*
 ## Sources
 
 - « Cadre européen commun de référence pour les langues » — Wikipédia, l'encyclopédie libre (consulté en 2026), <https://fr.wikipedia.org/wiki/Cadre_européen_commun_de_référence_pour_les_langues>, licence CC BY-SA 4.0.
-- « Sprachmittlung » — Wikipedia, die freie Enzyklopädie (consulté en 2026), <https://de.wikipedia.org/wiki/Sprachmittlung>, licence CC BY-SA 4.0.
+- Kultusministerkonferenz (KMK), *Bildungsstandards für die fortgeführte Fremdsprache (Englisch / Französisch) für die Allgemeine Hochschulreife* (2012), section 2.1.5 « Sprachmittlung », p. 15, <https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf#page=15>.
 Références pour les choix lexicaux : [Duden : sensibel](https://www.duden.de/rechtschreibung/sensibel), [Duden : eventuell](https://www.duden.de/rechtschreibung/eventuell_moeglicherweise), [Académie française : éventuellement](https://www.dictionnaire-academie.fr/article/A9E3150).

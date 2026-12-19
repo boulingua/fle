@@ -101,7 +101,7 @@ apprises**, ressenti. Vous pouvez inventer le stage et les coordonnées.
 - *Stage en France* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Stage_en_France>, licence CC BY-SA 4.0.
 - *Séquence d'observation en milieu professionnel pour les élèves de 3e* — éduscol, Ministère de l'Éducation nationale (2024), <https://eduscol.education.fr/623/sequence-d-observation-en-milieu-professionnel-pour-les-eleves-de-3e>, Licence Ouverte / Etalab.
 - *Le stage de 3e* — Ministère de l'Éducation nationale (2024), <https://www.education.gouv.fr/le-stage-de-3e-8192>, Licence Ouverte / Etalab.
-- ONISEP — *Les stages au collège* (orientation), <https://www.onisep.fr/vers-l-emploi/stages-en-entreprises/les-stages-au-college> (référence, non citée).
+- Onisep, *Les stages au collège*, <https://www.onisep.fr/vers-l-emploi/stages-en-entreprises/les-stages-par-niveau-d-etudes/les-stages-au-college> (ressource complémentaire sur l’orientation).
 
 ## Provenance
 

@@ -254,6 +254,6 @@ Coche ce que tu sais faire :
 
 - « Marché » — Wikipédia, l'encyclopédie libre (consulté en 2026), <https://fr.wikipedia.org/wiki/March%C3%A9>, licence CC BY-SA 4.0.
 - « Marché d'intérêt national de Rungis » — Wikipédia, l'encyclopédie libre (consulté en 2026), <https://fr.wikipedia.org/wiki/March%C3%A9_d%27int%C3%A9r%C3%AAt_national_de_Rungis>, licence CC BY-SA 4.0.
-- « Les articles en français » — Wikiversité (consulté en 2026), <https://fr.wikiversity.org/wiki/Les_articles_en_fran%C3%A7ais>, licence CC BY-SA 4.0.
+- *Article (grammaire)* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Article_(grammaire)> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Plateforme éducative indépendante, sans affiliation avec les sources citées.*

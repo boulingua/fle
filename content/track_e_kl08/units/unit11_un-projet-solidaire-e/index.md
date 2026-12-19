@@ -195,9 +195,9 @@ Elle met à l'honneur l'engagement bénévole partout dans le monde
 et invite associations et citoyens à valoriser ce travail non
 rémunéré. En France, le **bénévolat** désigne une activité
 librement choisie, exercée sans rémunération et au bénéfice
-d'autrui — un cadre différent du salariat. *(Paraphrasé
-d'après Wikipédia, articles « Journée internationale des
-volontaires » et « Bénévolat », CC BY-SA.)*
+d'autrui — un cadre différent du salariat. *(Voir la présentation
+des Nations Unies et l’article « Bénévolat » de Wikipédia, sous
+licence CC BY-SA.)*
 
 ## 3. S'entraîner {#practise}
 **Exercice 1 — Compréhension (texte C).** Répondez par une phrase
@@ -321,10 +321,7 @@ le monologue.
 
 ## Sources
 
-- *Journée internationale des volontaires* — Wikipédia (consulté
-  le 21/07/2026),
-  <https://fr.wikipedia.org/wiki/Journée_internationale_des_volontaires>,
-  licence CC BY-SA 4.0.
+- Nations Unies, *Journée internationale des Volontaires*, <https://www.un.org/fr/observances/volunteer-day> (consulté le 19 décembre 2026).
 - *Bénévolat* — Wikipédia (consulté le 21/07/2026),
   <https://fr.wikipedia.org/wiki/Bénévolat>, licence CC BY-SA 4.0.
 

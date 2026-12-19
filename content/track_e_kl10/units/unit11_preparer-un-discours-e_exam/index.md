@@ -118,7 +118,7 @@ Prononcez le discours pendant deux à trois minutes à partir d’une fiche, en 
 
 - « Rhétorique » — Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Rh%C3%A9torique — licence CC BY-SA 4.0.
 - « Anaphore (rhétorique) » — Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Anaphore_(rh%C3%A9torique) — licence CC BY-SA 4.0.
-- Discours francophones du domaine public — Gallica, Bibliothèque nationale de France, https://gallica.bnf.fr/ (ressources pour aller plus loin).
+- Pour aller plus loin, lire le discours de Victor Hugo « Détruire la misère » (9 juillet 1849), publié par l’Assemblée nationale, <https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/victor-hugo-9-juillet-1849>.
 
 *Plateforme indépendante, sans lien d'affiliation avec les éditeurs, institutions ou marques cités.*
 

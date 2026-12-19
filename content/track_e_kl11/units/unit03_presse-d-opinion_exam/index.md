@@ -115,7 +115,7 @@ contre-argument réfuté + 5 connecteurs.
 
 ## Sources
 
-- « Éditorial (presse) » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/%C3%89ditorial_(presse)>, licence CC BY-SA 4.0.
+- *Éditorial* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89ditorial> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - « Liberté de la presse en France » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Libert%C3%A9_de_la_presse_en_France>, licence CC BY-SA 4.0.
 - « Loi du 29 juillet 1881 sur la liberté de la presse » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Loi_du_29_juillet_1881_sur_la_libert%C3%A9_de_la_presse>, licence CC BY-SA 4.0.
 

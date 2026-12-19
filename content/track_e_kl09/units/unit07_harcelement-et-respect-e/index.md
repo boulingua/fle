@@ -174,7 +174,7 @@ En France, le numéro **3018** est un service national d'aide contre le harcèle
 
 En Allemagne, un service comparable existe : la **« Nummer gegen Kummer »** propose une écoute gratuite et anonyme pour les jeunes.
 
-*(Faits paraphrasés à partir des articles « Harcèlement scolaire » et « 3018 » de Wikipédia en français, CC BY-SA — voir Sources. Aucune phrase n'est recopiée.)*
+*(Faits paraphrasés à partir des articles « Harcèlement scolaire » et « e-Enfance » de Wikipédia en français, CC BY-SA — voir Sources. Aucune phrase n'est recopiée.)*
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Compréhension du texte C.**
@@ -272,7 +272,7 @@ c) *Je pourrais m'asseoir avec toi à la récré, si tu veux.*
 ## Sources
 
 - *Harcèlement scolaire* — Wikipédia, l'encyclopédie libre (consulté en 2026). <https://fr.wikipedia.org/wiki/Harc%C3%A8lement_scolaire> — licence CC BY-SA 4.0. (Faits paraphrasés : définition, rôles auteur/victime/témoin, notion de répétition.)
-- *3018 (numéro)* — Wikipédia, l'encyclopédie libre (consulté en 2026). <https://fr.wikipedia.org/wiki/3018_(num%C3%A9ro)> — licence CC BY-SA 4.0. (Faits paraphrasés : service gratuit, confidentiel et anonyme ; retrait de contenus.)
+- *e-Enfance*, section « Mise en service du 3018 » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/E-Enfance#Mise_en_service_du_3018> (consulté le 19 décembre 2026), licence CC BY-SA 4.0. Faits paraphrasés sur la gratuité, la confidentialité et l’anonymat du service et sur le retrait de contenus.
 - *Programme pHARe / Non au harcèlement* — Ministère de l'Éducation nationale (France). <https://www.education.gouv.fr/non-au-harcelement> — page institutionnelle publique (référencée, non citée).
 - *Nummer gegen Kummer* — service d'écoute pour les jeunes (Allemagne). <https://www.nummergegenkummer.de/> — page institutionnelle publique (référencée, non citée).
 

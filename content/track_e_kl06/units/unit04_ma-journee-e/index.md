@@ -262,6 +262,6 @@ Racontez **votre journée** à la classe, en huit phrases, dans l'ordre chronolo
 
 ## Sources
 
-- *Rythme scolaire en France* — Wikipédia, l'encyclopédie libre (consulté le 2026-07-21), https://fr.wikipedia.org/wiki/Rythme_scolaire_en_France — licence CC BY-SA 4.0.
+- *Rythmes scolaires en France* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Rythmes_scolaires_en_France> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Système éducatif français* — Wikipédia, l'encyclopédie libre (consulté le 2026-07-21), https://fr.wikipedia.org/wiki/Syst%C3%A8me_%C3%A9ducatif_fran%C3%A7ais — licence CC BY-SA 4.0.
 - Ressources pédagogiques FLE (parcours autonome, sans affiliation) — TV5MONDE Apprendre, https://apprendre.tv5monde.com/ — lien de référence, contenu non reproduit.

@@ -121,10 +121,7 @@ questions · 5 verbes d'action · 3 futurs simples.
 
 ## Sources
 
-- *Journée internationale des volontaires* — Wikipédia (consulté
-  le 21/07/2026),
-  <https://fr.wikipedia.org/wiki/Journée_internationale_des_volontaires>,
-  licence CC BY-SA 4.0.
+- Nations Unies, *Journée internationale des Volontaires*, <https://www.un.org/fr/observances/volunteer-day> (consulté le 19 décembre 2026).
 - *Bénévolat* — Wikipédia (consulté le 21/07/2026),
   <https://fr.wikipedia.org/wiki/Bénévolat>, licence CC BY-SA 4.0.
 

@@ -282,5 +282,5 @@ Cochez ce que vous savez faire.
 ## Sources
 
 - « R.S.V.P. » — Wikipédia (contributeurs, consulté le 21/07/2026), https://fr.wikipedia.org/wiki/RSVP — licence CC BY-SA 4.0.
-- « Joyeux anniversaire (chanson) » — Wikipédia (contributeurs, consulté le 21/07/2026), https://fr.wikipedia.org/wiki/Joyeux_anniversaire_(chanson) — licence CC BY-SA 4.0.
+- *Joyeux Anniversaire* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Joyeux_Anniversaire> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - « Anniversaire » — Wikipédia (contributeurs, consulté le 21/07/2026), https://fr.wikipedia.org/wiki/Anniversaire — licence CC BY-SA 4.0.

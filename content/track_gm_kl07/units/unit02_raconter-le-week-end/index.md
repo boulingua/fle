@@ -277,6 +277,6 @@ Préparez d'abord une carte mémoire avec quelques mots-clés (samedi / dimanche
 
 - « Passé composé » — Wikipédia, l'encyclopédie libre (contributeurs, consulté en 2026), <https://fr.wikipedia.org/wiki/Pass%C3%A9_compos%C3%A9>, licence CC BY-SA 4.0.
 - « Week-end » — Wikipédia, l'encyclopédie libre (contributeurs, consulté en 2026), <https://fr.wikipedia.org/wiki/Week-end>, licence CC BY-SA 4.0.
-- « Passé composé » — Wikiversité (contributeurs, consulté en 2026), <https://fr.wikiversity.org/wiki/Le_pass%C3%A9_compos%C3%A9>, licence CC BY-SA 4.0.
+- *Passé composé en français* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Pass%C3%A9_compos%C3%A9_en_fran%C3%A7ais> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Ressource pédagogique indépendante, sans affiliation avec les organismes cités. Tous les textes en français sont originaux ; les notes culturelles sont paraphrasées et attribuées.*

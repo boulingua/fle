@@ -150,7 +150,7 @@ Ces conseils décrivent une famille fictive; ils ne constituent pas des règles 
 
 ### D. Note culturelle — « la bise »
 
-La bise est une salutation courante en France : deux joues qui se touchent, souvent avec un léger bruit, mais ce n'est pas un vrai baiser. Le nombre de bises **change selon les régions** : deux, le plus souvent (Paris, Lille, Bordeaux), mais trois dans l'Est et en Provence, et parfois quatre en Haute-Savoie ou en Bretagne. Ce n'est donc pas une règle unique : c'est un bon exemple d'habitude **nuancée**, qui varie d'un endroit à l'autre (d'après *Bise (salutation)*, Wikipédia, CC BY-SA).
+La bise est une salutation courante en France : deux joues qui se touchent, souvent avec un léger bruit, mais ce n'est pas un vrai baiser. Le nombre de bises **change selon les régions** : deux, le plus souvent (Paris, Lille, Bordeaux), mais trois dans l'Est et en Provence, et parfois quatre en Haute-Savoie ou en Bretagne. Ce n'est donc pas une règle unique : c'est un bon exemple d'habitude **nuancée**, qui varie d'un endroit à l'autre (d'après *Baiser*, section « Baiser sur la joue », Wikipédia, CC BY-SA).
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Médiation en français.** Médiez le texte C en **français**, en cinq phrases (~70 mots). Reformulez, ne traduisez pas mot à mot.
@@ -224,6 +224,6 @@ Terminez par une phrase sur ce que cette découverte vous a appris.
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia, les contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Bise_(salutation) — licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Office franco-allemand pour la jeunesse* — Wikipédia, les contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Office_franco-allemand_pour_la_jeunesse — licence CC BY-SA 4.0.
 - OFAJ — Office franco-allemand pour la jeunesse (site institutionnel), https://www.ofaj.org/ — site officiel, cité pour référence.

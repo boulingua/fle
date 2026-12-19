@@ -153,7 +153,7 @@ En cas de doute avec un adulte, choisissez **vous** : c'est plus poli.
 
 ### C. Note culturelle — la bise
 
-En France, entre amis, en famille ou entre jeunes qui se connaissent, on se salue souvent par **la bise** : un léger baiser sur la joue, parfois accompagné d'un petit bruit. Le nombre de bises n'est pas le même partout : selon les régions, on en fait deux, trois ou même quatre, et l'on ne commence pas toujours par la même joue. Entre personnes qui ne se connaissent pas, ou dans un cadre formel (avec un professeur, dans un magasin), on préfère généralement se **serrer la main** ou simplement dire *« Bonjour »*. Il n'y a donc pas de règle unique : mieux vaut observer et suivre l'usage local (d'après *Bise (salutation)*, Wikipédia, CC BY-SA).
+En France, entre amis, en famille ou entre jeunes qui se connaissent, on se salue souvent par **la bise** : un léger baiser sur la joue, parfois accompagné d'un petit bruit. Le nombre de bises n'est pas le même partout : selon les régions, on en fait deux, trois ou même quatre, et l'on ne commence pas toujours par la même joue. Entre personnes qui ne se connaissent pas, ou dans un cadre formel (avec un professeur, dans un magasin), on préfère généralement se **serrer la main** ou simplement dire *« Bonjour »*. Il n'y a donc pas de règle unique : mieux vaut observer et suivre l'usage local (d'après *Baiser*, section « Baiser sur la joue », Wikipédia, CC BY-SA).
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Compréhension écrite (texte B).**
@@ -240,5 +240,5 @@ Jouez une scène de première rencontre au lycée. Chaque élève doit : saluer,
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia, contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Bise_(salutation) — licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Tutoiement et vouvoiement* — Wikipédia, contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Tutoiement_et_vouvoiement — licence CC BY-SA 4.0.

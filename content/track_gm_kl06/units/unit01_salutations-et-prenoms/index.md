@@ -169,7 +169,7 @@ C'est la rentrée. Devant le collège, deux élèves se rencontrent pour la prem
 
 ### E. Note culturelle — *la bise* et *bonjour*
 
-En France, on se salue souvent par *la bise* : on approche la joue et on fait un petit bruit de baiser, une joue puis l'autre. C'est un signe amical, entre familles, ami·e·s et personnes proches. Le nombre de bises change selon les régions — souvent deux, mais parfois une, trois ou quatre. Entre personnes qui ne se connaissent pas, ou dans un cadre plus formel, on préfère se serrer la main et dire *« Bonjour »*. Le choix de *tu* ou de *vous* accompagne ces usages : *vous* marque la politesse et la distance, *tu* la proximité. (D'après Wikipédia, articles *« Bise (salutation) »* et *« Tutoiement et vouvoiement »*, CC BY-SA — voir Sources.)
+En France, on se salue souvent par *la bise* : on approche la joue et on fait un petit bruit de baiser, une joue puis l'autre. C'est un signe amical, entre familles, ami·e·s et personnes proches. Le nombre de bises change selon les régions — souvent deux, mais parfois une, trois ou quatre. Entre personnes qui ne se connaissent pas, ou dans un cadre plus formel, on préfère se serrer la main et dire *« Bonjour »*. Le choix de *tu* ou de *vous* accompagne ces usages : *vous* marque la politesse et la distance, *tu* la proximité. (D'après Wikipédia, articles *« Baiser »* (section « Baiser sur la joue ») et *« Tutoiement et vouvoiement »*, CC BY-SA — voir Sources.)
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Formel ou informel ?** Que dit-on ?
@@ -264,6 +264,6 @@ A arrive dans la classe, B est déjà là. A salue, se présente (prénom + âge
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Bise_(salutation)>, licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Tutoiement et vouvoiement* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Tutoiement_et_vouvoiement>, licence CC BY-SA 4.0.
 - *Apprendre le français* — TV5MONDE (ressource pédagogique gratuite), <https://apprendre.tv5monde.com/>.

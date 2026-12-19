@@ -106,7 +106,7 @@ courriel · 3 infos pratiques · ton amical (*tu*).
 
 ## Sources
 
-- *Zentrum für Kunst und Medien Karlsruhe* — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Zentrum_f%C3%BCr_Kunst_und_Medien>, licence CC BY-SA 4.0.
+- *Centre d’art et de technologie des médias de Karlsruhe* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Centre_d'art_et_de_technologie_des_m%C3%A9dias_de_Karlsruhe> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Cadre européen commun de référence pour les langues* (section médiation) — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Cadre_europ%C3%A9en_commun_de_r%C3%A9f%C3%A9rence_pour_les_langues>, licence CC BY-SA 4.0.
 - *Bildungsplan Baden-Württemberg — Französisch (Sprachmittlung)* — Landesbildungsserver / Kultusministerium BW, <https://www.bildungsplaene-bw.de/>, consulté le 21/07/2026.
 

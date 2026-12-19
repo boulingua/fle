@@ -106,8 +106,8 @@ Commentez cet éditorial original en 350 mots environ : résumé de la thèse, t
 ## Sources
 
 - « Le Monde diplomatique » — Wikipédia (contributeurs), consulté en 2026, <https://fr.wikipedia.org/wiki/Le_Monde_diplomatique>, licence CC BY-SA 4.0.
-- « Éditorial (presse) » — Wikipédia (contributeurs), consulté en 2026, <https://fr.wikipedia.org/wiki/%C3%89ditorial_(presse)>, licence CC BY-SA 4.0.
-- « Modalisation » — Wikipédia (contributeurs), consulté en 2026, <https://fr.wikipedia.org/wiki/Modalisation>, licence CC BY-SA 4.0.
+- *Éditorial* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89ditorial> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
+- *Modalisateur* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Modalisateur> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - Éditorial « Qui paiera pour vous informer ? » — texte original rédigé pour cette unité (2026), aucune source externe.
 
 ## Provenance

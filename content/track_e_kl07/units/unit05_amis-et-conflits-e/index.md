@@ -161,7 +161,7 @@ Notez au tableau **trois mots** qui vous viennent à l'esprit quand vous pensez 
 
 ### D. Note culturelle — parler pour résoudre les conflits
 
-En France comme ailleurs, beaucoup d'établissements scolaires proposent la **médiation par les pairs** : des élèves formés aident d'autres élèves à dialoguer après une dispute, sans juger ni punir. L'idée est d'écouter chacun et de chercher une solution ensemble. Cette approche s'inspire souvent de la **Communication Non Violente** développée par le psychologue Marshall Rosenberg, qui propose de décrire les faits, d'exprimer ses sentiments, de nommer ses besoins, puis de formuler une demande claire — plutôt que d'accuser l'autre. *(Faits paraphrasés d'après Wikipédia, CC BY-SA ; voir Sources.)*
+En France comme ailleurs, beaucoup d'établissements scolaires proposent la **médiation par les pairs** : des élèves formés aident d'autres élèves à dialoguer après une dispute, sans juger ni punir. L'idée est d'écouter chacun et de chercher une solution ensemble. Cette approche s'inspire souvent de la **Communication Non Violente** développée par le psychologue Marshall Rosenberg, qui propose de décrire les faits, d'exprimer ses sentiments, de nommer ses besoins, puis de formuler une demande claire — plutôt que d'accuser l'autre. *(Voir la ressource de Réseau Canopé sur la médiation et l’article de Wikipédia sur la communication non violente, sous licence CC BY-SA.)*
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Compréhension (situation de départ + texte C).**
@@ -253,4 +253,4 @@ Cochez ce que vous savez faire :
 ## Sources
 
 - *Communication non violente (Rosenberg)* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Communication_non_violente_(Rosenberg)>, licence CC BY-SA 4.0.
-- *Médiation par les pairs* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/M%C3%A9diation_par_les_pairs>, licence CC BY-SA 4.0.
+- Réseau Canopé, *La médiation par les pairs : un outil de gestion de conflits qui apaise le climat de classe*, <https://extraclasse.reseau-canope.fr/la-mediation-par-les-pairs-un-outil-de-gestion-de-conflits-qui-apaise-le-climat-de-classe-les-energies-scolaires> (consulté le 19 décembre 2026).

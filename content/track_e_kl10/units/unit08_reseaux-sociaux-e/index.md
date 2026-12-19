@@ -253,5 +253,5 @@ Cochez ce que vous savez faire.
 ## Sources
 
 - *Bulle de filtres* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Bulle_de_filtres>, licence CC BY-SA 4.0.
-- *Théorie de la comparaison sociale* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Comparaison_sociale>, licence CC BY-SA 4.0.
+- *Théorie de la comparaison sociale* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_comparaison_sociale> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *CLEMI — Éducation aux médias et à l'information* (ressource institutionnelle), <https://www.clemi.fr/>.

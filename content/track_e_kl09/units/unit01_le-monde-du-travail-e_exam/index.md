@@ -112,7 +112,7 @@ entreprise = société.
 
 ## Sources
 
-- Stage en entreprise — contributeurs de Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Stage_en_entreprise, licence CC BY-SA 4.0.
+- *Stage en France* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Stage_en_France> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - Onisep — Découvrir les métiers (ressource publique, ministère de l'Éducation nationale), https://www.onisep.fr/decouvrir-les-metiers (référence, non citée).
 - OFAJ — Stages franco-allemands (Office franco-allemand pour la Jeunesse), https://www.ofaj.org (référence, non citée).
 

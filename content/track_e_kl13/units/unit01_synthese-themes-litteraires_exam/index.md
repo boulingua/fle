@@ -48,7 +48,7 @@ Durée indicative : 90 minutes, selon les phases précisées ci-dessous.
 >
 > **Elle peut, ensuite, viser la société.** Victor Hugo, dans la préface des *Misérables* (1862), lie explicitement la littérature à la « damnation sociale » qui frappe les pauvres. Chez lui, écrire, c'est accuser : le roman devient une tribune. À l'image de Hugo, Émile Zola transforme, en 1898, sa colère en acte public avec son article « J'accuse… ! ». La révolte quitte la page et entre dans l'histoire.
 >
-> **Elle peut, enfin, se cacher sous le spleen.** Charles Baudelaire, dans *Les Fleurs du mal* (1857), semble d'abord peindre l'ennui et l'échec. Son albatros, dont « ses ailes de géant l'empêchent de marcher », dit la souffrance du poète incompris. Mais cette mélancolie est déjà une révolte : refuser le monde bourgeois, c'est encore le juger.
+> **Elle peut, enfin, se cacher sous le spleen.** Charles Baudelaire, dans *Les Fleurs du mal* (1857), semble d'abord peindre l'ennui et l'échec. Dans « L’Albatros », ajouté au recueil en 1861, le dernier vers exprime la souffrance du poète incompris. « Ses ailes de géant l’empêchent de marcher. » Mais cette mélancolie est déjà une révolte : refuser le monde bourgeois, c'est encore le juger.
 >
 > **En somme,** un seul thème réunit trois gestes distincts. Rimbaud révolte la **langue** ; Hugo et Zola révoltent la **cité** ; Baudelaire révolte le **regard**. La force d'une synthèse n'est pas d'aligner ces auteurs, mais de montrer ce qui les sépare **à l'intérieur** d'un même mot.
 >
@@ -86,8 +86,8 @@ Durée indicative : 90 minutes, selon les phases précisées ci-dessous.
 
 - *Les Fleurs du mal* (article encyclopédique) — Wikipédia, contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal — licence CC BY-SA 4.0.
 - *Les Misérables* (article encyclopédique) — Wikipédia, contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Les_Misérables — licence CC BY-SA 4.0.
-- *Les Fleurs du mal* — Charles Baudelaire (1857), texte du domaine public, https://gallica.bnf.fr/ — domaine public.
-- *Les Misérables* — Victor Hugo (1862), texte du domaine public, https://gallica.bnf.fr/ — domaine public.
+- Charles Baudelaire, *Les Fleurs du mal*, [édition de 1857](https://fr.wikisource.org/wiki/Les_Fleurs_du_mal/1857) et [« L’Albatros » dans l’édition de 1861](https://fr.wikisource.org/wiki/Les_Fleurs_du_mal/1861/L%E2%80%99Albatros). Textes du domaine public, transcriptions sur Wikisource.
+- Victor Hugo, *Les Misérables* (1862), préface, <https://fr.wikisource.org/wiki/Les_Mis%C3%A9rables>. Texte du domaine public, transcription sur Wikisource.
 - Lettre dite « du voyant » — Arthur Rimbaud (1871), texte du domaine public, https://fr.wikisource.org/ — domaine public.
 - « J'accuse… ! » — Émile Zola, *L'Aurore* (1898), texte du domaine public, https://fr.wikisource.org/ — domaine public.
 

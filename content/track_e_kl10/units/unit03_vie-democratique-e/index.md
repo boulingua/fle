@@ -292,7 +292,7 @@ Cochez ce que vous savez faire :
 
 ## Sources
 
-- Constitution — titre VIII, autorité judiciaire (vérification éditoriale du 31 octobre 2026), <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006095828>.
+- Conseil constitutionnel, *Constitution du 4 octobre 1958*, titre VIII « De l’autorité judiciaire », articles 64 à 66-1, <https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur#titre_viii_de_lautorite_judiciaire>.
 
 
 - « Cinquième République (France) » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)>, licence CC BY-SA 4.0.

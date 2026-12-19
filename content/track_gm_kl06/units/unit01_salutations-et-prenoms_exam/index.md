@@ -99,7 +99,7 @@ Lire le support deux fois. Les noms des personnages identifient les voix; ne pas
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Bise_(salutation)>, licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Tutoiement et vouvoiement* — Wikipédia (consulté en 2026), <https://fr.wikipedia.org/wiki/Tutoiement_et_vouvoiement>, licence CC BY-SA 4.0.
 - *Apprendre le français* — TV5MONDE (ressource pédagogique gratuite), <https://apprendre.tv5monde.com/>.
 

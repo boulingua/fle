@@ -149,7 +149,7 @@ Avec *être* (verbes de déplacement : *aller, arriver, partir, entrer, rester�
 
 En France, un stage en entreprise repose sur une **convention de stage** : un document signé par trois parties — l'élève (ou l'étudiant·e), l'organisme d'accueil et l'établissement scolaire. Cette convention précise notamment les dates, les missions et l'encadrement du·de la stagiaire. Pour les stages de plus de deux mois environ, l'entreprise doit verser une **gratification** minimale. Ces règles protègent les stagiaires et distinguent le stage d'un simple emploi salarié.
 
-*(Faits paraphrasés d'après l'article « Stage en entreprise », Wikipédia en français, CC BY-SA — voir Sources.)*
+*(Faits paraphrasés d'après l'article « Stage en France », Wikipédia en français, CC BY-SA — voir Sources.)*
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Compréhension écrite (texte C).** Réponds par une phrase complète.
@@ -249,6 +249,6 @@ Rédige **ton rapport de stage d'une journée** (réel ou imaginaire). Ton texte
 
 ## Sources
 
-- Stage en entreprise — contributeurs de Wikipédia (consulté en 2026), https://fr.wikipedia.org/wiki/Stage_en_entreprise, licence CC BY-SA 4.0.
+- *Stage en France* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Stage_en_France> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - Onisep — Découvrir les métiers (ressource publique, ministère de l'Éducation nationale), https://www.onisep.fr/decouvrir-les-metiers (référence, non citée).
 - OFAJ — Stages franco-allemands (Office franco-allemand pour la Jeunesse), https://www.ofaj.org (référence, non citée).

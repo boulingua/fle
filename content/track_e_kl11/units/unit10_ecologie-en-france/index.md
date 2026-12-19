@@ -225,4 +225,4 @@ Chaque partenaire défend une position. Votre échange doit contenir : **3 faits
 
 - *Convention citoyenne pour le climat* — Wikipédia (contributeurs), consulté 2026, <https://fr.wikipedia.org/wiki/Convention_citoyenne_pour_le_climat>, licence CC-BY-SA 4.0.
 - *Loi Climat et résilience* — Wikipédia (contributeurs), consulté 2026, <https://fr.wikipedia.org/wiki/Loi_Climat_et_r%C3%A9silience>, licence CC-BY-SA 4.0.
-- *Sortie du nucléaire civil en Allemagne* — Wikipédia (contributeurs), consulté 2026, <https://fr.wikipedia.org/wiki/Sortie_du_nucl%C3%A9aire_civil_en_Allemagne>, licence CC-BY-SA 4.0.
+- *Sortie du nucléaire civil*, section « Allemagne » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Sortie_du_nucl%C3%A9aire_civil#Allemagne> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.

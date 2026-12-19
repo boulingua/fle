@@ -105,7 +105,7 @@ Rédigez une chronique d’environ 150 mots sur un choix de consommation. Prése
 
 ## Sources
 
-- *Label agriculture biologique* — Wikipédia (contributeurs, consulté en 2026), https://fr.wikipedia.org/wiki/Label_agriculture_biologique — licence CC BY-SA 4.0.
+- *Label Agriculture biologique* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Label_Agriculture_biologique> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Commerce équitable* — Wikipédia (contributeurs, consulté en 2026), https://fr.wikipedia.org/wiki/Commerce_équitable — licence CC BY-SA 4.0.
 - Agence Bio (organisme public français), https://www.agencebio.org/ — site institutionnel, consulté à titre de référence (non affilié).
 

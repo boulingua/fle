@@ -248,5 +248,5 @@ Structurez votre exposé : **vie** (dates, parcours, au passé) → **œuvre cl�
 ## Sources
 
 - « George Sand » — Wikipédia (contributeurs), 2026, <https://fr.wikipedia.org/wiki/George_Sand>, licence CC BY-SA 4.0.
-- « Colette » — Wikipédia (contributeurs), 2026, <https://fr.wikipedia.org/wiki/Colette_(écrivaine)>, licence CC BY-SA 4.0.
+- *Colette* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Colette> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Histoire de ma vie* — George Sand (1855), domaine public (autrice morte en 1876), <https://fr.wikisource.org/wiki/Histoire_de_ma_vie_(Sand)>.

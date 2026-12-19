@@ -233,5 +233,5 @@ Rédigez un **billet d'opinion** sur un sujet au choix (uniforme, smartphone dè
 
 ## Sources
 
-- *Interdiction du téléphone portable dans les établissements scolaires en France* — Wikipédia (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Interdiction_du_t%C3%A9l%C3%A9phone_portable_dans_les_%C3%A9tablissements_scolaires_en_France>, licence CC BY-SA 4.0.
+- Service Public, *Peut-on utiliser son téléphone portable au collège ou au lycée ?*, <https://www.service-public.gouv.fr/particuliers/vosdroits/F34038> (consulté le 19 décembre 2026).
 - *Connecteur logique* — Wikipédia (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Connecteur_logique>, licence CC BY-SA 4.0.

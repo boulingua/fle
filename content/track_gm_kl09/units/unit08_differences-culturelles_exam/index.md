@@ -88,7 +88,7 @@ Comparez en 100 mots trois habitudes de deux familles réelles ou fictives. Util
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia, les contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Bise_(salutation) — licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Office franco-allemand pour la jeunesse* — Wikipédia, les contributeurs (consulté en 2026), https://fr.wikipedia.org/wiki/Office_franco-allemand_pour_la_jeunesse — licence CC BY-SA 4.0.
 - OFAJ — Office franco-allemand pour la jeunesse (site institutionnel), https://www.ofaj.org/ — site officiel, cité pour référence.
 

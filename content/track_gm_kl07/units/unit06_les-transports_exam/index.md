@@ -104,7 +104,7 @@ Moyen de transport + durée + ce que vous voyez. Utilisez
 ## Sources
 
 - **TGV** — Wikipédia (contributeurs), consulté en 2026, <https://fr.wikipedia.org/wiki/TGV>, licence CC BY-SA 4.0.
-- **Tramway en France** — Wikipédia (contributeurs), consulté en 2026, <https://fr.wikipedia.org/wiki/Tramway_en_France>, licence CC BY-SA 4.0.
+- *Liste des tramways en France* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Liste_des_tramways_en_France> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Plateforme pédagogique indépendante, sans affiliation à la SNCF ni à aucune autre entreprise mentionnée.*
 

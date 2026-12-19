@@ -158,7 +158,7 @@ Répondez rapidement, à l'oral ou par écrit.
 
 ### D. Note culturelle
 
-En France, la **liberté de la presse** est un principe ancien : la loi du 29 juillet 1881 encadre encore aujourd'hui la publication des journaux et protège l'expression des opinions. La tradition distingue la **presse d'information**, qui vise d'abord à rapporter des faits, et la **presse d'opinion**, qui assume un point de vue éditorial. Dans un journal, l'éditorial est le lieu où la rédaction exprime clairement sa position, généralement signé par un·e responsable de la publication, et nettement séparé des pages d'information. (Paraphrasé d'après Wikipédia, articles « Éditorial (presse) » et « Liberté de la presse en France », CC BY-SA.)
+En France, la **liberté de la presse** est un principe ancien : la loi du 29 juillet 1881 encadre encore aujourd'hui la publication des journaux et protège l'expression des opinions. La tradition distingue la **presse d'information**, qui vise d'abord à rapporter des faits, et la **presse d'opinion**, qui assume un point de vue éditorial. Dans un journal, l'éditorial est le lieu où la rédaction exprime clairement sa position, généralement signé par un·e responsable de la publication, et nettement séparé des pages d'information. (Paraphrasé d'après Wikipédia, articles « Éditorial » et « Liberté de la presse en France », CC BY-SA.)
 
 ## 3. S'entraîner {#practise}
 **Exercice 1 — Analyser l'éditorial-modèle (texte C).**
@@ -250,6 +250,6 @@ Choisissez un éditorial court (le texte C ou un autre fourni par l'enseignant·
 
 ## Sources
 
-- « Éditorial (presse) » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/%C3%89ditorial_(presse)>, licence CC BY-SA 4.0.
+- *Éditorial* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89ditorial> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - « Liberté de la presse en France » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Libert%C3%A9_de_la_presse_en_France>, licence CC BY-SA 4.0.
 - « Loi du 29 juillet 1881 sur la liberté de la presse » — Wikipédia, l'encyclopédie libre (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Loi_du_29_juillet_1881_sur_la_libert%C3%A9_de_la_presse>, licence CC BY-SA 4.0.

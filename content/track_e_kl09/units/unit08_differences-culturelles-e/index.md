@@ -160,7 +160,7 @@ Avant d'apporter du nouveau vocabulaire, mobilisons ce que vous savez déjà.
 
 ### D. Note culturelle — la bise et le repos dominical
 
-**La bise.** Le nombre de bises pour se saluer n'est pas le même partout en France : selon les régions, on en échange de une à quatre, et l'usage varie aussi selon les situations. Il n'existe donc pas de règle unique, ce qui surprend souvent les personnes venues d'ailleurs (d'après *Bise (salutation)*, Wikipédia, CC BY-SA).
+**La bise.** Le nombre de bises pour se saluer n'est pas le même partout en France : selon les régions, on en échange de une à quatre, et l'usage varie aussi selon les situations. Il n'existe donc pas de règle unique, ce qui surprend souvent les personnes venues d'ailleurs (d'après *Baiser*, section « Baiser sur la joue », Wikipédia, CC BY-SA).
 
 **Le repos dominical.** En Allemagne, l'ouverture des commerces est encadrée par la loi (*Ladenschlussgesetz*), et le dimanche est traditionnellement un jour de repos : la plupart des magasins restent fermés, avec seulement quelques exceptions (gares, stations-service, dimanches d'ouverture particuliers). C'est à la fois une habitude sociale et une règle juridique (d'après *Ladenschlussgesetz*, Wikipedia, CC BY-SA).
 
@@ -251,6 +251,6 @@ Vous préparez un court exposé oral pour un·e correspondant·e francophone qui
 
 ## Sources
 
-- *Bise (salutation)* — Wikipédia, contributeurs (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Bise_(salutation)>, licence CC BY-SA 4.0.
+- *Baiser*, section « Baiser sur la joue » — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Baiser#Baiser_sur_la_joue> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 - *Ladenschlussgesetz* — Wikipedia, Autorinnen und Autoren (consulté le 21 juillet 2026), <https://de.wikipedia.org/wiki/Ladenschlussgesetz>, licence CC BY-SA 4.0.
 - *OFAJ / DFJW — rencontres et interculturel* — Office franco-allemand pour la Jeunesse (site institutionnel, pour aller plus loin), <https://www.ofaj.org/>.

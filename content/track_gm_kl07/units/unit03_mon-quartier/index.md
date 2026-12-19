@@ -272,7 +272,7 @@ proposer la variante « itinéraire de 4 étapes » comme tâche de production.
 
 ## Sources
 
-- Code de la consommation — article L122-17 (vérification éditoriale du 31 octobre 2026), <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227163>.
+- *Code de la consommation*, article L122-17 sur les appellations « boulanger » et « boulangerie », Légifrance, <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032227163>.
 
 
 - Wikipédia — « Boulangerie », auteurs de Wikipédia (consulté en 2026),

@@ -165,7 +165,7 @@ Formation : **infinitif + terminaisons** *(-ai, -as, -a, -ons, -ez, -ont)*.
 
 En France, beaucoup de projets solidaires passent par une **association loi de 1901**. C'est un groupement de deux personnes ou plus qui mettent en commun leur activité dans un but **autre que de partager des bénéfices** : elle peut dégager un excédent pour son activité, mais ne doit pas le partager entre ses membres. Ce cadre juridique a été créé par la loi du 1er juillet 1901, à l'époque de Pierre Waldeck-Rousseau (paraphrasé d'après Wikipédia, CC BY-SA).
 
-Chaque année, le **5 décembre**, on célèbre la **Journée internationale des volontaires**. Elle a été instituée par l'Assemblée générale des Nations unies en 1985 (résolution 40/212) pour reconnaître le travail des bénévoles et encourager l'esprit de volontariat aux niveaux local, national et international (paraphrasé d'après l'ONU / Wikipédia, CC BY-SA).
+Chaque année, le **5 décembre**, on célèbre la **Journée internationale des volontaires**. Elle a été instituée par l'Assemblée générale des Nations unies en 1985 (résolution 40/212) pour reconnaître le travail des bénévoles et encourager l'esprit de volontariat aux niveaux local, national et international (voir la présentation des Nations Unies dans les Sources).
 
 ## 3. S'entraîner {#practise}
 **Ex. 1 — Proposer poliment (conditionnel).** Transformez au conditionnel présent.
@@ -264,4 +264,4 @@ Présentez à la classe **un projet solidaire** que vous proposeriez pour votre 
 
 - Association loi de 1901 — Wikipédia (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Association_loi_de_1901>, licence CC BY-SA 4.0.
 - Journée internationale des Volontaires — Nations unies (consulté le 21 juillet 2026), <https://www.un.org/fr/observances/volunteer-day>, contenu ONU (domaine public / usage informatif).
-- Résolution 40/212 de l'Assemblée générale (1985), reprise dans « Journée internationale des volontaires » — Wikipédia, <https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_des_volontaires>, licence CC BY-SA 4.0.
+- Assemblée générale des Nations Unies, résolution 40/212 (1985). Voir *Journée internationale des Volontaires*, <https://www.un.org/fr/observances/volunteer-day> (consulté le 19 décembre 2026).

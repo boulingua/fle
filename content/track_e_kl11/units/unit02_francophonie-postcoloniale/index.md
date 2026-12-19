@@ -266,4 +266,4 @@ Consignes :
 - *Organisation internationale de la Francophonie* — Wikipédia (consulté 2026), <https://fr.wikipedia.org/wiki/Organisation_internationale_de_la_Francophonie>, licence CC BY-SA 4.0.
 - *Négritude* — Wikipédia (consulté 2026), <https://fr.wikipedia.org/wiki/N%C3%A9gritude>, licence CC BY-SA 4.0.
 - *Créolité* — Wikipédia (consulté 2026), <https://fr.wikipedia.org/wiki/Cr%C3%A9olit%C3%A9>, licence CC BY-SA 4.0.
-- *Littérature postcoloniale* — Wikipédia (consulté 2026), <https://fr.wikipedia.org/wiki/Litt%C3%A9rature_postcoloniale>, licence CC BY-SA 4.0.
+- *Études postcoloniales* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/%C3%89tudes_postcoloniales> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.

@@ -265,6 +265,6 @@ Racontez la même histoire **à l'oral**, sans lire votre texte mot à mot (note
 
 - *Autobiographie* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Autobiographie>, licence CC BY-SA 4.0.
 - *Récit de vie* — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/R%C3%A9cit_de_vie>, licence CC BY-SA 4.0.
-- *Imparfait et passé composé* (grammaire) — Wikiversité (consulté le 21/07/2026), <https://fr.wikiversity.org/wiki/Fran%C3%A7ais/Grammaire>, licence CC BY-SA 4.0.
+- *Grammaire française* — contributeurs de Wikipédia, <https://fr.wikipedia.org/wiki/Grammaire_fran%C3%A7aise> (consulté le 19 décembre 2026), licence CC BY-SA 4.0.
 
 *Textes et dialogues : originaux, rédigés pour cette unité. Plateforme sans affiliation aux éditeurs ou aux ressources citées.*

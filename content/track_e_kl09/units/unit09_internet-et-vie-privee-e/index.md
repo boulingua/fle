@@ -262,7 +262,7 @@ Votre dialogue doit contenir :
 
 - **Règlement général sur la protection des données** — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es>, licence CC BY-SA 4.0.
 - **Commission nationale de l'informatique et des libertés** — Wikipédia (consulté le 21/07/2026), <https://fr.wikipedia.org/wiki/Commission_nationale_de_l%27informatique_et_des_libert%C3%A9s>, licence CC BY-SA 4.0.
-- **CNIL — espace jeunes** (référence, non citée) : <https://www.cnil.fr/fr/cnil-direct/jeunes>.
+- CNIL, *Tous ensemble, prudence sur Internet ! Les ressources pour les 11 - 15 ans*, <https://www.cnil.fr/fr/prudence-internet-ressources-11-15-ans> (ressource complémentaire, consultée le 19 décembre 2026).
 - **Internet Sans Crainte** (référence, non citée) : <https://www.internetsanscrainte.fr/>.
 
 *Plateforme éducative indépendante, sans lien d'affiliation avec la CNIL, l'Union européenne ou les sites cités.*

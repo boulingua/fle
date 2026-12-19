@@ -99,7 +99,7 @@ T3. Quatre étapes 4, organisation 2, langue 2, intelligibilité 2. Aucun transf
 
 - Association loi de 1901 — Wikipédia (consulté le 21 juillet 2026), <https://fr.wikipedia.org/wiki/Association_loi_de_1901>, licence CC BY-SA 4.0.
 - Journée internationale des Volontaires — Nations unies (consulté le 21 juillet 2026), <https://www.un.org/fr/observances/volunteer-day>, contenu ONU (domaine public / usage informatif).
-- Résolution 40/212 de l'Assemblée générale (1985), reprise dans « Journée internationale des volontaires » — Wikipédia, <https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_des_volontaires>, licence CC BY-SA 4.0.
+- Assemblée générale des Nations Unies, résolution 40/212 (1985). Voir *Journée internationale des Volontaires*, <https://www.un.org/fr/observances/volunteer-day> (consulté le 19 décembre 2026).
 
 ## Provenance
 

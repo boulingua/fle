@@ -94,17 +94,27 @@ Médiez le dossier allemand fourni en 100 à 140 mots pour un correspondant fran
 
 **Tâche 1.**
 
-1. Schuldenbremse/frein à l’endettement; 2009 (1 + 1).2.0,35%; PIB (1 + 1), simplification historique du dossier, pas exposé du droit actuel.3. Deux parmi climat, infrastructures, numérisation (1 + 1).4. Investir; discipline budgétaire (1 + 1). Aucun économiste ou parti nommé n’est fourni.
+1. *Schuldenbremse* ou *frein à l’endettement*, en 2009 (1 + 1).
+2. 0,35 % du PIB (1 + 1), selon la règle simplifiée de ce dossier historique.
+3. Deux réponses parmi le climat, les infrastructures et la numérisation (1 + 1).
+4. Investir et maintenir la discipline budgétaire (1 + 1).
 
-**Tâche 2.** 1. L’article souligne que des investissements sont nécessaires.2. Certains critiques veulent assouplir la règle.3. D’autres s’opposent à un assouplissement.4. Certaines économistes proposent un compromis. Garder certains/d’autres, ne pas inventer de noms.
+**Tâche 2.**
 
-**Tâche 3.** Frein introduit 2009; seuil 0,35% du PIB présenté dans le dossier; besoins climat/infrastructures/numérique; crainte dette; réforme modérée conciliant investissements et discipline. Il s’agit d’un scénario simplifié antérieur aux réformes 2025, pas du droit actuel. Aucun dossier autoroutier ni fausse attribution UBA/Wissing.
+1. L’article souligne que des investissements sont nécessaires.
+2. Certains critiques veulent assouplir la règle.
+3. D’autres s’opposent à un assouplissement.
+4. Certaines économistes proposent un compromis.
+
+Conservez les formulations « certains » et « d’autres ». Le texte ne nomme aucun économiste ni aucun parti.
+
+**Tâche 3.** Présentez le frein à l’endettement introduit en 2009 et le seuil de 0,35 % du PIB indiqué dans le dossier. Expliquez les besoins d’investissement dans le climat, les infrastructures et le numérique, puis la crainte d’une hausse de la dette. Une réforme modérée pourrait concilier les deux positions. Le dossier décrit le débat avant les réformes de 2025.
 
 {{< /details >}}
 
 ## Sources
 
-- Ministère fédéral des Finances — Schuldenbremse (vérification éditoriale du 31 octobre 2026), <https://www.bundesfinanzministerium.de/Content/DE/Glossareintraege/S/schuldenbremse.html?view=renderHelp>.
+- Deutscher Bundestag, Wissenschaftliche Dienste — *Vergleich zwischen der deutschen und der europäischen Schuldenbremse* (2022), section 2.1, p. 4–5. [Étude en allemand, PDF](https://www.bundestag.de/resource/blob/890344/47f7bacd1045b7796c6568fcbc231862/WD-4-015-22-pdf-data.pdf).
 
 
 - *Schuldenbremse (Deutschland)* — Wikipedia, les contributeurs (consulté 2026), <https://de.wikipedia.org/wiki/Schuldenbremse>, licence CC BY-SA 4.0.

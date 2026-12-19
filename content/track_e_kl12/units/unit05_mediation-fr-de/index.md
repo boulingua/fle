@@ -237,7 +237,7 @@ Votre correspondant·e français·e prépare un exposé et **ne lit pas l'allema
 
 ## Sources
 
-- Ministère fédéral des Finances — Schuldenbremse (vérification éditoriale du 31 octobre 2026), <https://www.bundesfinanzministerium.de/Content/DE/Glossareintraege/S/schuldenbremse.html?view=renderHelp>.
+- Deutscher Bundestag, Wissenschaftliche Dienste — *Vergleich zwischen der deutschen und der europäischen Schuldenbremse* (2022), section 2.1, p. 4–5. [Étude en allemand, PDF](https://www.bundestag.de/resource/blob/890344/47f7bacd1045b7796c6568fcbc231862/WD-4-015-22-pdf-data.pdf).
 
 
 - *Schuldenbremse (Deutschland)* — Wikipedia, les contributeurs (consulté 2026), <https://de.wikipedia.org/wiki/Schuldenbremse>, licence CC BY-SA 4.0.

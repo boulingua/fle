@@ -2,7 +2,7 @@
 // the lesson markup, answer logic, links and form values intact.
 (() => {
   "use strict";
-  const config = {"source": "fr", "course": "fr", "version": "bd845c1fdd", "reference": true, "mixed": false};
+  const config = {"source": "fr", "course": "fr", "version": "ea3b642342", "reference": true, "mixed": false};
   const root = new URL("../", document.currentScript.src);
   const preference = "boulingua.explanations.v1";
   const label = {
@@ -30,7 +30,7 @@
     '<label for="explain-range"></label><div class="explain-choices">' +
     '<div class="explain-labels"></div><input id="explain-range" type="range" min="0" step="1">' +
     '</div><div class="explain-info"><button type="button" aria-expanded="false" aria-controls="explain-note">i</button>' +
-    '<div id="explain-note" hidden></div></div></div><div role="status"></div>';
+    '<div id="explain-note" hidden><span></span><a href="https://boulingua.github.io/website/#course-finder"></a></div></div></div><div role="status"></div>';
   const slider = bar.querySelector("input");
   const caption = bar.querySelector("label");
   const labels = bar.querySelector(".explain-labels");
@@ -80,7 +80,10 @@
       if (!el.lang) el.lang = config.course;
     });
   }
-  const attributes = ["aria-label", "placeholder", "title"];
+  bar.addEventListener("focusout", event => {
+    if (event.relatedTarget && !bar.contains(event.relatedTarget)) closeNote();
+  });
+  const attributes = ["aria-label", "placeholder", "title", "label"];
   const normalize = s => s.replace(/\s+/gu, " ").trim();
   let active = config.source;
   let dictionary = null;
@@ -141,14 +144,20 @@
     if (lang === config.source && !config.mixed) return Promise.resolve(null);
     if (!pending.has(lang)) {
       const file = new URL("explanations/" + lang + "." + config.version + ".json", root);
-      pending.set(lang, fetch(file, {credentials:"omit", mode:"same-origin"})
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 15000);
+      pending.set(lang, fetch(file, {credentials:"omit", mode:"same-origin", signal:controller.signal})
         .then(response => {
           if (!response.ok) throw new Error("Missing dictionary");
           return response.json();
         }).then(data => {
-          if (data.language !== lang || !data.entries) throw new Error("Unexpected language");
+          if (data.language !== lang || !data.entries || Array.isArray(data.entries) ||
+              typeof data.entries !== "object" || Object.keys(data.entries).length === 0 ||
+              Object.values(data.entries).some(v => typeof v !== "string" || !v.trim())) {
+            throw new Error("Invalid explanation catalogue");
+          }
           return data.entries;
-        }));
+        }).finally(() => clearTimeout(timer)));
     }
     return pending.get(lang);
   }
@@ -159,10 +168,17 @@
     slider.value = String(choices.indexOf(lang));
     slider.setAttribute("aria-valuetext", label[lang][0]);
     buttons.forEach((b, i) => b.setAttribute("aria-pressed", String(choices[i] === lang)));
-    help.setAttribute("aria-label", label[lang][1] + " · " + label[lang][0]);
     const language = ["de","fr"].includes(lang) ? lang : "en";
+    help.lang = language;
+    help.setAttribute("aria-label", {
+      en: "How the explanation languages work", de: "Hilfe zur Sprache der Erläuterungen",
+      fr: "Aide sur la langue des explications"
+    }[language]);
     note.lang = language;
-    note.textContent = {
+    note.querySelector("a").textContent = {
+      en: "Find a lesson in any course", de: "Einheit in allen Kursen finden", fr: "Trouver une leçon dans tous les cours"
+    }[language];
+    note.querySelector("span").textContent = {
       en: "Change the language of instructions and explanations. Some translations are provisional. Reading passages and downloads keep their original language. The original page language is ",
       de: "Wechselt die Sprache der Anleitungen und Erklärungen. Einige Übersetzungen sind vorläufig. Lesetexte und Downloads bleiben im Original. Ursprüngliche Seitensprache ist ",
       fr: "Changez la langue des consignes et des explications. Certaines traductions sont provisoires. Les textes à lire et les fichiers restent dans leur langue d’origine. Langue de départ : "
@@ -182,8 +198,14 @@
       if (current !== serial) return;
       display(active);
       bar.removeAttribute("aria-busy");
-      status.lang = "en";
-      status.textContent = "Could not load " + label[lang][0] + ". Please try again.";
+      const errorLanguage = ["de","fr"].includes(active) ? active : "en";
+      status.lang = errorLanguage;
+      const name = label[lang][0];
+      status.textContent = {
+        en: "Could not load " + name + ". Please try again.",
+        de: name + " konnte nicht geladen werden. Bitte erneut versuchen.",
+        fr: "Chargement impossible (" + name + "). Réessayez."
+      }[errorLanguage];
       return;
     }
     if (current !== serial) return;
@@ -192,12 +214,19 @@
     active = lang;
     walk(document.body);
     document.documentElement.lang = lang;
+    if (config.reference) {
+      // Retain the pronunciation language of protected examples after a switch.
+      document.querySelectorAll("article q,article em,article [data-role=key] li,article .table-scroll td").forEach(el => {
+        if (!el.closest("[lang]:not(html)")) el.lang = config.course;
+      });
+    }
     if (legal) main.lang = "de";
     const pair = document.querySelector("#partner");
     if (pair) pair.lang = lang;
     document.documentElement.dataset.explanations = lang;
     bar.removeAttribute("aria-busy");
     observe();
+    document.dispatchEvent(new CustomEvent("boulingua:language", {detail:lang}));
     if (remember) {
       try { localStorage.setItem(preference, index === 3 ? "course" : lang); } catch {}
     }

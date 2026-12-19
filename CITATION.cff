@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Veuillez préciser la leçon, la version et son adresse dans votre référence.
+title: Français langue étrangère
+type: dataset
+authors:
+  - family-names: Le Boulanger
+    given-names: S.
+repository-code: https://github.com/boulingua/fle
+url: https://boulingua.github.io/fle/
+license:
+  - MIT
+  - CC-BY-SA-4.0

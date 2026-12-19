@@ -6,6 +6,8 @@ Sites on the same origin share the browser setting `boulingua.explanations.v1`. 
 
 These are working translations. Text without a matching entry stays as published. Passages marked for study, quotations in blockquotes, legal text and downloaded files keep their source wording. Without JavaScript the authored HTML remains available. A failed language request leaves the last working view in place.
 
+The information button links to the lesson finder for all courses. If a translation file is missing, invalid or takes more than 15 seconds to load, the last available view stays readable. Select the language again to retry.
+
 ## Editing and checking
 
 1. Edit the corresponding files in `static/explanations/`. Each entry maps one source text node, with spaces collapsed, to plain text. Match capitalization and punctuation. Check where a reused phrase occurs before revising it. Use `translate="no"` on new passages that students should study in the original.

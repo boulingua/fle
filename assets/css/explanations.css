@@ -39,7 +39,7 @@
   border:0;
   padding:.25rem .1rem;
   color:inherit;
-  min-block-size:2.8rem;
+  min-block-size:3.2rem;
   border-radius:.4rem;
   margin:0;
   overflow-wrap:anywhere;
@@ -68,8 +68,8 @@
   touch-action:pan-y;
 }
 .explain-info button {
-  width:2.8rem;
-  height:2.8rem;
+  width:3.2rem;
+  height:3.2rem;
   border:1px solid currentColor;
   border-radius:50%;
   font-weight:700;
@@ -87,6 +87,18 @@
   border:1px solid var(--boulingua-border);
   box-shadow:var(--boulingua-panel-shadow);
   border-radius:.5rem;
+}
+#explain-note a {
+  display:block;
+  margin-block-start:.8rem;
+  color:inherit;
+  text-decoration:underline;
+}
+#explain-note {max-block-size:55vh;overflow-y:auto;overscroll-behavior:contain}
+@media (pointer:coarse) {
+  .explain-labels button, .explain-info button {min-block-size:4.4rem}
+  .explain-info button {width:4.4rem}
+  #explain-range {height:4.4rem}
 }
 .explain-bar [role=status]:not(:empty) {padding:.6em;text-align:center}
 .explain-bar :focus-visible {outline:2px solid currentColor;outline-offset:1px}
@@ -110,10 +122,15 @@ html[data-explanations] main :is(p,li,h1,h2,h3,h4,summary,td,th) {overflow-wrap:
   .explain-labels button {font-size:clamp(1.3rem,3.8vw,1.55rem)}
   html:has(.explain-bar) {scroll-padding-block-start:10rem}
 }
+@media (pointer:coarse) and (min-height:421px) {
+  html:has(.explain-bar) {scroll-padding-block-start:15rem}
+}
 @media (max-height: 420px) {
+  .explain-bar {position:relative}
+  #explain-note {max-block-size:48vh}
   .explain-row.container {padding-block:0}
   .explain-row label {font-size:1.3rem}
-  html:has(.explain-bar) {scroll-padding-block-start:9rem}
+  html:has(.explain-bar) {scroll-padding-block-start:1rem}
 }
 @media print {
   .explain-bar {display:none}

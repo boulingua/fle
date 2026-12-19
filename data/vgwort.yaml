@@ -1,7 +1,7 @@
-# VG Wort Zählmarken registry — boulingua/fle (data-file entries).
-# Per-unit marks live in front matter (vgwort_pixel:); these entries
-# cover editorial pages (filière overviews) matched by url. The shared
-# resolver _partials/vgwort/url.html reads both.
+# VG WORT · public identifiers by canonical path.
+# External filing records are kept separately.
+# Keep historical assignments intact when importing further texts.
+
 - url: /a_propos/
   public_id: 1b0fa7ed30714a48b7aa855c4468901b
   pixel_url: https://vg09.met.vgwort.de/na/1b0fa7ed30714a48b7aa855c4468901b
@@ -1940,3 +1940,509 @@
   min_chars: 1800
   author: S. Le Boulanger
   registered_at: unknown-pre-programme
+
+# Public web assignments, 2026-12-19. Dates refer to this registry only.
+- url: /kurs_a1/units/a1-au-rayon-des-fruits/
+  public_id: 45621246f4e44b5b9216b21731fee5ca
+  pixel_url: https://vg09.met.vgwort.de/na/45621246f4e44b5b9216b21731fee5ca
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-deux-places-au-guichet/
+  public_id: 457d611bc1444e75bce1f5c053494d53
+  pixel_url: https://vg09.met.vgwort.de/na/457d611bc1444e75bce1f5c053494d53
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-la-cle-avec-le-ruban/
+  public_id: 458e674805fd4594a27447e2d3b924bd
+  pixel_url: https://vg09.met.vgwort.de/na/458e674805fd4594a27447e2d3b924bd
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-la-soupe-du-jardin/
+  public_id: 459c690c25bd4496a1c9ab4e35d6c9a6
+  pixel_url: https://vg09.met.vgwort.de/na/459c690c25bd4496a1c9ab4e35d6c9a6
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-le-badge-de-farah/
+  public_id: 459d44197ae5438e813f0d137ec48506
+  pixel_url: https://vg09.met.vgwort.de/na/459d44197ae5438e813f0d137ec48506
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-le-pull-a-echanger/
+  public_id: 45b50b2d7a584ef18eff3377e009ac6b
+  pixel_url: https://vg09.met.vgwort.de/na/45b50b2d7a584ef18eff3377e009ac6b
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-le-train-de-midi/
+  public_id: 45d8f54d9c11411f86fdd53961604361
+  pixel_url: https://vg09.met.vgwort.de/na/45d8f54d9c11411f86fdd53961604361
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-un-appel-en-absence/
+  public_id: 45e2765f96694735b20caefe6f0bc69f
+  pixel_url: https://vg09.met.vgwort.de/na/45e2765f96694735b20caefe6f0bc69f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-un-creneau-pour-le-cours/
+  public_id: 45e85df38aa149c5bd8d4d0141e4b486
+  pixel_url: https://vg09.met.vgwort.de/na/45e85df38aa149c5bd8d4d0141e4b486
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-un-diner-dans-la-cour/
+  public_id: 45f1970a6e564eee8945f30aa9c4b124
+  pixel_url: https://vg09.met.vgwort.de/na/45f1970a6e564eee8945f30aa9c4b124
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-un-week-end-a-la-mer/
+  public_id: 460d4a8a89d64cfe83de25c1e4a1d7ab
+  pixel_url: https://vg09.met.vgwort.de/na/460d4a8a89d64cfe83de25c1e4a1d7ab
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a1/units/a1-une-partie-apres-le-travail/
+  public_id: 461f6f83a7d0427895ed30388849ab21
+  pixel_url: https://vg09.met.vgwort.de/na/461f6f83a7d0427895ed30388849ab21
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-lannonce-du-cinema/
+  public_id: 4634a53663f54efa82854e7a5f0c7bad
+  pixel_url: https://vg09.met.vgwort.de/na/4634a53663f54efa82854e7a5f0c7bad
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-le-carnet-de-voyage/
+  public_id: 463ff026b3c84c66a101b0a3d30876e3
+  pixel_url: https://vg09.met.vgwort.de/na/463ff026b3c84c66a101b0a3d30876e3
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-le-rendez-vous-a-distance/
+  public_id: 46443defec2e48ecb4891cce43bfdbf9
+  pixel_url: https://vg09.met.vgwort.de/na/46443defec2e48ecb4891cce43bfdbf9
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-le-rendez-vous-au-pont/
+  public_id: 4648f8e712e3464a904843e93665761c
+  pixel_url: https://vg09.met.vgwort.de/na/4648f8e712e3464a904843e93665761c
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-le-ticket-en-double/
+  public_id: 4672c77e99074a4ab47b16d39202c3a3
+  pixel_url: https://vg09.met.vgwort.de/na/4672c77e99074a4ab47b16d39202c3a3
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-les-gants-de-dimanche/
+  public_id: 46737625e02f45dc8194769eee310365
+  pixel_url: https://vg09.met.vgwort.de/na/46737625e02f45dc8194769eee310365
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-ou-deposer-la-lampe/
+  public_id: 4683af1c25bb4f39aa06a6c07df450bf
+  pixel_url: https://vg09.met.vgwort.de/na/4683af1c25bb4f39aa06a6c07df450bf
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-un-ete-au-bord-du-canal/
+  public_id: 468cb60619234a438f92e73f2d813afd
+  pixel_url: https://vg09.met.vgwort.de/na/468cb60619234a438f92e73f2d813afd
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-un-velo-a-partager/
+  public_id: 468e5d15d7f74896b54e6054ebb269ea
+  pixel_url: https://vg09.met.vgwort.de/na/468e5d15d7f74896b54e6054ebb269ea
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-une-correspondance-a-bale/
+  public_id: 46e8ee6cb7ff45ecba5ddab1b50a0e8f
+  pixel_url: https://vg09.met.vgwort.de/na/46e8ee6cb7ff45ecba5ddab1b50a0e8f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-une-etagere-a-porter/
+  public_id: 46fea71eb3324c60b19d42e8b45cf81c
+  pixel_url: https://vg09.met.vgwort.de/na/46fea71eb3324c60b19d42e8b45cf81c
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_a2/units/a2-une-photo-au-dos-bleu/
+  public_id: 4704cf814a574b1aa9ac46f72f00ca0e
+  pixel_url: https://vg09.met.vgwort.de/na/4704cf814a574b1aa9ac46f72f00ca0e
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-des-semis-sur-le-balcon/
+  public_id: 4705d1bf10c44be6921024212c17ce18
+  pixel_url: https://vg09.met.vgwort.de/na/4705d1bf10c44be6921024212c17ce18
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-devant-la-camera-du-club/
+  public_id: 4712e9c489fb4b65870ecfae2d5cbe2f
+  pixel_url: https://vg09.met.vgwort.de/na/4712e9c489fb4b65870ecfae2d5cbe2f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-la-derniere-page-manque/
+  public_id: 471a758cdd6f4187bfd7fee08b42196d
+  pixel_url: https://vg09.met.vgwort.de/na/471a758cdd6f4187bfd7fee08b42196d
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-la-voix-du-quartier/
+  public_id: 471d7a1c78f14ad8876f8b09d2efd954
+  pixel_url: https://vg09.met.vgwort.de/na/471d7a1c78f14ad8876f8b09d2efd954
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-le-premier-bus-du-matin/
+  public_id: 473639da506f4a98aac2aedc2c23db77
+  pixel_url: https://vg09.met.vgwort.de/na/473639da506f4a98aac2aedc2c23db77
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-le-stage-du-samedi/
+  public_id: 474c90440d2e4b638d1465ac2c4419ec
+  pixel_url: https://vg09.met.vgwort.de/na/474c90440d2e4b638d1465ac2c4419ec
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-partager-la-place-centrale/
+  public_id: 4754f644207149a78518c2b066cb6dd0
+  pixel_url: https://vg09.met.vgwort.de/na/4754f644207149a78518c2b066cb6dd0
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-reparer-ou-remplacer/
+  public_id: 4759ffec1d6344b7b08de5aef374932d
+  pixel_url: https://vg09.met.vgwort.de/na/4759ffec1d6344b7b08de5aef374932d
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-un-message-trop-bref/
+  public_id: 475b6a44b0c346b086762dcb945d854e
+  pixel_url: https://vg09.met.vgwort.de/na/475b6a44b0c346b086762dcb945d854e
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-un-projet-a-defendre/
+  public_id: 476adbd6c5ff447ca88aef8c6dc9db11
+  pixel_url: https://vg09.met.vgwort.de/na/476adbd6c5ff447ca88aef8c6dc9db11
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-une-journee-pour-choisir/
+  public_id: 476d79a2d1f94453bc5d0f7f20abae06
+  pixel_url: https://vg09.met.vgwort.de/na/476d79a2d1f94453bc5d0f7f20abae06
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b1/units/b1-une-visite-a-plusieurs-voix/
+  public_id: 479a7fb4abb5434c9e87dda50188ebc8
+  pixel_url: https://vg09.met.vgwort.de/na/479a7fb4abb5434c9e87dda50188ebc8
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-comparer-deux-enquetes/
+  public_id: 47c0b389e1104ab1a77f157fa63bc894
+  pixel_url: https://vg09.met.vgwort.de/na/47c0b389e1104ab1a77f157fa63bc894
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-la-seance-ouverte/
+  public_id: 47c49c8ea33045aaafdd0cc22b981e21
+  pixel_url: https://vg09.met.vgwort.de/na/47c49c8ea33045aaafdd0cc22b981e21
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-bureau-entre-deux-ecrans/
+  public_id: 47c9207db7df4ab3aca97725a7c2b86c
+  pixel_url: https://vg09.met.vgwort.de/na/47c9207db7df4ab3aca97725a7c2b86c
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-cartel-de-la-sculpture/
+  public_id: 47cfe377192d47e9af99f35864429ec5
+  pixel_url: https://vg09.met.vgwort.de/na/47cfe377192d47e9af99f35864429ec5
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-casier-a-telephones/
+  public_id: 47d63c1e9dab4b158fc2161434a89461
+  pixel_url: https://vg09.met.vgwort.de/na/47d63c1e9dab4b158fc2161434a89461
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-sous-titre-trop-poli/
+  public_id: 47dac7734356449b8ef97f460cc60bec
+  pixel_url: https://vg09.met.vgwort.de/na/47dac7734356449b8ef97f460cc60bec
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-stage-qui-a-pese/
+  public_id: 47df8e6a42f543e19d018d74c25aa7ab
+  pixel_url: https://vg09.met.vgwort.de/na/47df8e6a42f543e19d018d74c25aa7ab
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-le-titre-qui-depasse-les-chiffres/
+  public_id: 47fc48bbafcc405ea1c159031ff0376b
+  pixel_url: https://vg09.met.vgwort.de/na/47fc48bbafcc405ea1c159031ff0376b
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-les-slogans-de-la-rive/
+  public_id: 481c6122a7dc4e6c81c548b3468f95b2
+  pixel_url: https://vg09.met.vgwort.de/na/481c6122a7dc4e6c81c548b3468f95b2
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-qui-gagne-du-temps/
+  public_id: 48266a8235dc43fc85765026a392058f
+  pixel_url: https://vg09.met.vgwort.de/na/48266a8235dc43fc85765026a392058f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-un-graphique-sans-saison/
+  public_id: 48293fc98c114557ae418e695b62f953
+  pixel_url: https://vg09.met.vgwort.de/na/48293fc98c114557ae418e695b62f953
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_b2/units/b2-une-cour-pour-quels-usages/
+  public_id: 482d9877a2774ec7a262696c58f51b40
+  pixel_url: https://vg09.met.vgwort.de/na/482d9877a2774ec7a262696c58f51b40
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-a-qui-appartient-le-souvenir/
+  public_id: 4834dd43b6984f47875bd143681bb81a
+  pixel_url: https://vg09.met.vgwort.de/na/4834dd43b6984f47875bd143681bb81a
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-deux-temoins-et-une-horloge/
+  public_id: 483ec806d03f49c591fb8627c28fc4f6
+  pixel_url: https://vg09.met.vgwort.de/na/483ec806d03f49c591fb8627c28fc4f6
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-expliquer-sans-figer-le-modele/
+  public_id: 484f620a821d46598ca118b2851bc8ac
+  pixel_url: https://vg09.met.vgwort.de/na/484f620a821d46598ca118b2851bc8ac
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-carte-et-le-blanc/
+  public_id: 487e53b3bccc4d999506cca841a3fede
+  pixel_url: https://vg09.met.vgwort.de/na/487e53b3bccc4d999506cca841a3fede
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-citation-en-premiere-page/
+  public_id: 488216590a1240cf801994807439db33
+  pixel_url: https://vg09.met.vgwort.de/na/488216590a1240cf801994807439db33
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-ponctuation-des-jardins/
+  public_id: 488ab51b15a34b53a199f283b8f6b646
+  pixel_url: https://vg09.met.vgwort.de/na/488ab51b15a34b53a199f283b8f6b646
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-promesse-du-guichet-unique/
+  public_id: 48a72346ca214fcc95e757c263a279b9
+  pixel_url: https://vg09.met.vgwort.de/na/48a72346ca214fcc95e757c263a279b9
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-rue-en-deux-recits/
+  public_id: 48acc7d4640b40d28b8b075725ddf1aa
+  pixel_url: https://vg09.met.vgwort.de/na/48acc7d4640b40d28b8b075725ddf1aa
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-la-tonne-introuvable/
+  public_id: 48adb653ae3c4e81a12c69ba3bb56d8f
+  pixel_url: https://vg09.met.vgwort.de/na/48adb653ae3c4e81a12c69ba3bb56d8f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-lautomate-et-lexception/
+  public_id: 48c5e519afdf4a3dbc219f06a65d93b7
+  pixel_url: https://vg09.met.vgwort.de/na/48c5e519afdf4a3dbc219f06a65d93b7
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-peut-on-deleguer-le-doute/
+  public_id: 48cbf2da076647af87a508d4c25dff5b
+  pixel_url: https://vg09.met.vgwort.de/na/48cbf2da076647af87a508d4c25dff5b
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /kurs_c1/units/c1-rendre-visible-le-traducteur/
+  public_id: 48d4a9ed45d74dbda64185f8fb9c95f7
+  pixel_url: https://vg09.met.vgwort.de/na/48d4a9ed45d74dbda64185f8fb9c95f7
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-avant-de-partir/
+  public_id: 48d78968ad6f4d0ab833cefeae31a4ab
+  pixel_url: https://vg09.met.vgwort.de/na/48d78968ad6f4d0ab833cefeae31a4ab
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-en-haut-du-bus/
+  public_id: 48edd3a69b304de7a4d691eafe8f5d47
+  pixel_url: https://vg09.met.vgwort.de/na/48edd3a69b304de7a4d691eafe8f5d47
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-la-photo-mysterieuse/
+  public_id: 48f02242da6f4776a00cc98b7eda8e6f
+  pixel_url: https://vg09.met.vgwort.de/na/48f02242da6f4776a00cc98b7eda8e6f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-la-piece-sans-paroles/
+  public_id: 48f08a3817ea4c0eb3599f97094593b5
+  pixel_url: https://vg09.met.vgwort.de/na/48f08a3817ea4c0eb3599f97094593b5
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-la-une-des-explorateurs/
+  public_id: 48ff48b4c565410d820be4a3644b2ab5
+  pixel_url: https://vg09.met.vgwort.de/na/48ff48b4c565410d820be4a3644b2ab5
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-le-billet-de-lamitie/
+  public_id: 49064d7f3ac347b6a1b99b4097b90d45
+  pixel_url: https://vg09.met.vgwort.de/na/49064d7f3ac347b6a1b99b4097b90d45
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-le-menu-des-aventuriers/
+  public_id: 49203df619b84714a6b7180d9ef65f19
+  pixel_url: https://vg09.met.vgwort.de/na/49203df619b84714a6b7180d9ef65f19
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-le-mot-de-bienvenue/
+  public_id: 492062c5b419408bbb8d553e6dd5568e
+  pixel_url: https://vg09.met.vgwort.de/na/492062c5b419408bbb8d553e6dd5568e
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-les-langues-du-globe/
+  public_id: 49260c98e64b405683e105e099cffd51
+  pixel_url: https://vg09.met.vgwort.de/na/49260c98e64b405683e105e099cffd51
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-les-maisons-jumelles/
+  public_id: 492ad34d9bac4605b39d7281e0501812
+  pixel_url: https://vg09.met.vgwort.de/na/492ad34d9bac4605b39d7281e0501812
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-une-nuit-sous-la-tente/
+  public_id: 493131e8146f4219afe2b9275514d1b6
+  pixel_url: https://vg09.met.vgwort.de/na/493131e8146f4219afe2b9275514d1b6
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_e_kl05/units/e5-une-piste-sonore/
+  public_id: 4943bf7bc9c345ae9bf53a2e5ac10ca0
+  pixel_url: https://vg09.met.vgwort.de/na/4943bf7bc9c345ae9bf53a2e5ac10ca0
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-a-chacun-son-gouter/
+  public_id: 4956102725724dc081db683ee1ea693f
+  pixel_url: https://vg09.met.vgwort.de/na/4956102725724dc081db683ee1ea693f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-la-chambre-a-partager/
+  public_id: 495984bdf8414bfd8a989e746981e473
+  pixel_url: https://vg09.met.vgwort.de/na/495984bdf8414bfd8a989e746981e473
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-la-plante-de-la-classe/
+  public_id: 495cd72ffb21482d81f1bd097c548ef2
+  pixel_url: https://vg09.met.vgwort.de/na/495cd72ffb21482d81f1bd097c548ef2
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-la-pluie-a-la-recre/
+  public_id: 49a5bd5157664158b4a782d74f229cf7
+  pixel_url: https://vg09.met.vgwort.de/na/49a5bd5157664158b4a782d74f229cf7
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-le-cartable-a-pois/
+  public_id: 49b9472811fd4b67858104b2d3600039
+  pixel_url: https://vg09.met.vgwort.de/na/49b9472811fd4b67858104b2d3600039
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-le-petit-spectacle/
+  public_id: 49bba175090044d0a3d7e4854761c370
+  pixel_url: https://vg09.met.vgwort.de/na/49bba175090044d0a3d7e4854761c370
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-le-tresor-du-preau/
+  public_id: 49bc311032034dca85d4592f017b6d2f
+  pixel_url: https://vg09.met.vgwort.de/na/49bc311032034dca85d4592f017b6d2f
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-les-bougies-de-malo/
+  public_id: 49ca597e3fc44a93a42495084c5a9f55
+  pixel_url: https://vg09.met.vgwort.de/na/49ca597e3fc44a93a42495084c5a9f55
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-minou-sous-la-chaise/
+  public_id: 49e95284b2da441e919eb9dd905fa354
+  pixel_url: https://vg09.met.vgwort.de/na/49e95284b2da441e919eb9dd905fa354
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-mon-voisin-de-table/
+  public_id: 49ecb2539dd341f3affdaec700d8b421
+  pixel_url: https://vg09.met.vgwort.de/na/49ecb2539dd341f3affdaec700d8b421
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-un-bonjour-en-mouvement/
+  public_id: 49f87abbb2204b47b5d26fd2c1c748ab
+  pixel_url: https://vg09.met.vgwort.de/na/49f87abbb2204b47b5d26fd2c1c748ab
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'
+- url: /track_gm_kl05/units/gm5-un-jeu-a-deux/
+  public_id: 49ff5056d7544b248f6172d0e3622a3a
+  pixel_url: https://vg09.met.vgwort.de/na/49ff5056d7544b248f6172d0e3622a3a
+  min_chars: 1800
+  author: S. Le Boulanger
+  registered_at: '2026-12-19'

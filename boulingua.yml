@@ -19,7 +19,7 @@ content_model: leaf-bundle
 #
 # A single `slug_style: underscore` here is wrong and destructive: a generator
 # honouring it emits /track_gm_kl06/units/unit01_salutations-et-prenoms/ and
-# orphans 351 registered VG Wort marks in one commit. The underscores are in
+# orphans the registered VG Wort marks in one commit. The underscores are in
 # the SECTION path only.
 #
 # The 312 overrides are load-bearing and must never be "cleaned up" as
@@ -46,7 +46,7 @@ gates:
   curriculum: warn
 
 vgwort:
-  registry: data/vgwort.yaml    # all 351; the 349 front-matter marks moved in at R1.2
+  registry: data/vgwort.yaml
   url_lock: vgwort/url-lock-provisional.csv
 
 # Course/product-specific views; select by layout, independent of URLs.

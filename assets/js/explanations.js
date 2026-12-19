@@ -2,7 +2,7 @@
 // the lesson markup, answer logic, links and form values intact.
 (() => {
   "use strict";
-  const config = {"source": "fr", "course": "fr", "version": "2d5d7c6e02", "reference": true, "mixed": false};
+  const config = {"source": "fr", "course": "fr", "version": "bd845c1fdd", "reference": true, "mixed": false};
   const root = new URL("../", document.currentScript.src);
   const preference = "boulingua.explanations.v1";
   const label = {
@@ -99,6 +99,9 @@
     }
     const token = normalize(item.original);
     const value = dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null;
+    // Lettered fragments are the text to be reassembled.
+    const marker = !key && node.previousSibling;
+    if (marker && marker.nodeName === "STRONG" && /^[A-Z]\.$/.test(marker.textContent)) return;
     const result = value ? item.original.replace(/\S(?:[\s\S]*\S)?/u, () => value) : item.original;
     if (result !== text) {
       if (key) node.setAttribute(key, result);

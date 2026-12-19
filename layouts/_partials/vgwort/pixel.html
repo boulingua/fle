@@ -1,0 +1,19 @@
+{{- $reading := .Permalink -}}
+{{- with (partial "vgwort/url.html" .) -}}
+<noscript data-reading="{{ $reading }}"><img src="{{ . | safeURL }}" width="1" height="1" alt=""
+  loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"
+  aria-hidden="true"
+  style="position:absolute!important;width:1px;height:1px;left:-9999px;top:auto;visibility:hidden"></noscript>
+<script data-reading-load>
+(() => {
+  const n = document.currentScript.previousElementSibling;
+  const t = document.createElement("template");
+  t.innerHTML = n.textContent;
+  const img = t.content.querySelector("img");
+  if (location.protocol === "https:" && location.href.split("#")[0] === n.dataset.reading) {
+    img.referrerPolicy = "no-referrer-when-downgrade";
+  }
+  n.after(img);
+})();
+</script>
+{{- end -}}

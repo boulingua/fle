@@ -1,0 +1,36 @@
+{{- /* Leave the counting request to the body partial. */ -}}
+{{- $code := site.Params.code -}}
+{{- range hugo.Data.accents -}}{{- if eq .code $code -}}
+<style>:root{--boulingua-accent:{{ .accent }};--boulingua-accent-hover:{{ .hover }}}
+@media (prefers-color-scheme:dark){body.colorscheme-auto{--boulingua-accent:{{ .dark }};--boulingua-accent-hover:{{ .dark_hover }}}}
+body.colorscheme-dark{--boulingua-accent:{{ .dark }};--boulingua-accent-hover:{{ .dark_hover }}}</style>
+{{- end -}}{{- end -}}
+{{- $p := .Site.Params.plausible -}}
+
+{{- $tier := site.Params.scriptTier | default "core" }}
+
+{{- if not site.Params.font_preload }}
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ (printf "fonts/source-sans-3-400.%s.woff2" $tier) | relURL }}">
+{{- end }}
+<link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
+{{- if and $p $p.domain }}
+{{- if not $p.src }}{{ errorf "Plausible domain is enabled but params.plausible.src is missing; set the explicit reviewed analytics endpoint" }}{{ end }}
+<script defer data-domain="{{ $p.domain }}" src="{{ $p.src }}"></script>
+<script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+{{- else if and $p $p.src }}
+{{- errorf "params.plausible.src is set without a domain; disable both fields or configure both explicitly" }}
+{{- end }}
+
+{{- with site.Params.font_preload -}}
+  {{- range first 2 . }}
+<link rel="preload" as="font" type="font/woff2" crossorigin href="{{ . | relURL }}">
+  {{- end }}
+  {{- if gt (len .) 2 }}
+    {{- warnf "params.font_preload lists %d fonts; only the first 2 are preloaded (gate C11)" (len .) }}
+  {{- end }}
+{{- end -}}
+
+{{ $access := resources.Get "css/accessibility.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $access.RelPermalink }}">
+{{ $navigation := resources.Get "js/navigation.js" | minify | fingerprint }}
+<script defer src="{{ $navigation.RelPermalink }}"></script>

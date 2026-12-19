@@ -32,7 +32,7 @@ solche Person bestellt.
 
 Diese Website ist ein nicht-kommerzielles, didaktisch motiviertes
 Angebot. Es werden so wenige personenbezogene Daten verarbeitet
-wie technisch möglich. Es kommen keine Tracking-Cookies, keine
+wie technisch möglich. Es kommen keine
 Werbenetzwerke und keine personalisierten Profile zum Einsatz.
 
 ### Hinweis zur verantwortlichen Stelle
@@ -155,12 +155,11 @@ Details zur Verarbeitung durch GitHub:
 
 ### Cookies
 
-Diese Website setzt **keine eigenen Tracking-Cookies**. Es können
-ausschließlich technisch notwendige Cookies (z. B. zur
-Speicherung Ihrer Sprach- oder Theme-Präferenz) gesetzt werden;
-Rechtsgrundlage hierfür ist **§ 25 Abs. 2 Nr. 2 TDDDG**. Es
-werden keine Drittanbieter-Cookies und keine
-Werbe-/Profiling-Cookies gesetzt.
+Diese Website setzt **keine eigenen Tracking-Cookies**. Technisch
+notwendige Cookies können zum Beispiel Ihre Sprach- oder
+Darstellungspräferenz speichern. Rechtsgrundlage hierfür ist
+**§ 25 Abs. 2 Nr. 2 TDDDG**. Hinweise zum möglichen Sitzungs-Cookie
+der VG WORT finden Sie in Abschnitt 4.
 
 ### Kontaktaufnahme per E-Mail
 
@@ -191,35 +190,32 @@ anonymen Reichweitenmessung).
 
 ### VG Wort Zählpixel (Standard)
 
-Auf einzelnen, kennzeichenpflichtig angemeldeten Inhaltsseiten
-wird ein sogenanntes **Zählpixel** der Verwertungsgesellschaft
-WORT eingebunden:
+Bei einzelnen Texten lädt Ihr Browser beim Öffnen der Seite automatisch
+ein unsichtbares Bild (1 × 1 Pixel) von einem Server der
+[Verwertungsgesellschaft WORT (VG WORT)](https://www.vgwort.de/).
+Die Zählmarke in der Bildadresse bezeichnet den jeweiligen Text.
+Die VG WORT zählt die Zugriffe im Rahmen von METIS (Meldung von Texten
+im Internet), um die Vergütung der Autorin zu ermitteln.
 
-**Verwertungsgesellschaft WORT (VG WORT)**\
-Untere Weidenstraße 5\
-81543 München\
-Deutschland\
-<https://www.vgwort.de/>
+Die Anfrage übermittelt technisch bedingt Ihre IP-Adresse. Wenn Sie
+die reguläre HTTPS-Adresse der Seite ohne Abfrageparameter aufrufen,
+kann Ihr Browser bei aktiviertem JavaScript die öffentliche Seitenadresse
+einschließlich des Pfads als Referrer mitsenden. Ein Abschnittsanker
+wird dabei nicht übermittelt. Bei abweichenden Adressen, auch bei
+angehängten Suchparametern, sowie ohne JavaScript wird das Bild ohne
+Referrer angefordert.
 
-Zweck der Einbindung ist die Erfassung statistischer Kennzahlen
-zur Berechnung von Vergütungsansprüchen gemäß § 53 UrhG bzw. im
-Rahmen des METIS-Programms (Meldung von Texten im Internet).
+Die VG WORT beschreibt in ihrer
+[METIS-Dokumentation](https://tom.vgwort.de/Documents/pdfs/dokumentation/metis/DOC_Verlagsmeldung.pdf)
+ein Sitzungs-Cookie oder eine aus Browserangaben gebildete Signatur,
+um wiederholte Zugriffe innerhalb einer Sitzung zu erkennen.
 
-Eingebunden wird ein 1×1-Pixel-Bild, das von einem Server der
-VG Wort geladen wird. **Es werden keine Cookies gesetzt.** Zur
-Erkennung mehrfacher Aufrufe innerhalb einer Sitzung wird die
-IP-Adresse durch VG Wort **mittels SHA-256 gehasht und gekürzt**;
-eine Re-Identifikation einzelner Nutzerinnen und Nutzer ist VG
-Wort nach eigener Auskunft technisch nicht möglich.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Die Autorin hat ein
+berechtigtes Interesse an der ordnungsgemäßen Wahrnehmung ihrer
+urheberrechtlichen Vergütungsansprüche.
 
-Die Verarbeitung erfolgt auf Servern der VG Wort in
-**Deutschland**. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
-DSGVO — berechtigtes Interesse der Autorin an einer
-ordnungsgemäßen Wahrnehmung urheberrechtlicher
-Vergütungsansprüche.
-
-Weitere Informationen:
-<https://www.vgwort.de/datenschutz.html>
+Weitere Informationen finden Sie in den
+[Datenschutzhinweisen der VG WORT](https://www.vgwort.de/datenschutz.html).
 
 ### Sprache der Erläuterungen
 

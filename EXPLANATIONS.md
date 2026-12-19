@@ -13,3 +13,5 @@ The information button links to the lesson finder for all courses. If a translat
 1. Edit the corresponding files in `static/explanations/`. Each entry maps one source text node, with spaces collapsed, to plain text. Match capitalization and punctuation. Check where a reused phrase occurs before revising it. Use `translate="no"` on new passages that students should study in the original.
 2. Run `python3 scripts/check_explanations.py --refresh` after editing and include the renamed files and the updated version in `assets/js/explanations.js` in the same commit. Run the command without the flag to check the files.
 3. Build the site. In a fresh browser profile, check the English view, use the arrow keys and select each language. Open another page and verify the preference. Check a narrow viewport and dark mode. On a lesson, compare the passage before and after switching and test any answer field.
+
+On the search page, check the clear button, input label and result count after switching languages. Keep the query and original text excerpts intact.

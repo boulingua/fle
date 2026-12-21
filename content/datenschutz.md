@@ -188,6 +188,51 @@ einen täglich wechselnden, gesalzenen Hash gezählt. Rechtsgrundlage ist
 Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen,
 anonymen Reichweitenmessung).
 
+### Technische Prüfung der Zählbilder
+
+Um Ladeprobleme zu erkennen, führen wir auf analytics.hellebo.de eine
+eigene Statistik. Ihr Browser meldet, ob das vorhandene VG-WORT-Zählbild
+geladen wurde, ein Fehler auftrat, der Ladevorgang noch offen war oder
+die Seite kein Zählbild enthielt. Die Prüfung löst keinen weiteren Abruf
+bei VG WORT aus. Ob VG WORT einen Zugriff anerkennt, bleibt dabei offen.
+
+Wir speichern für 400 Tage zusammengefasste Zahlen je Seitenkennung und
+Kalendertag nach Berliner Zeit. Wir unterscheiden erkennbare automatische
+Abrufe, ausdrücklich als KI-Dienste gekennzeichnete Abrufe und sonstige
+Browseraufrufe. Ein möglicher Verweis von einem KI-Dienst wird gesondert
+erfasst. Die Einordnung kann ungenau sein.
+
+Für die Übertragung werden IP-Adresse und Browserkennung technisch
+verarbeitet. Der Zähler speichert beides nicht und verwendet weder Cookies
+noch Nutzerkennungen. Die Meldung enthält keine URL-Suchparameter, keine
+vollständige Verweisadresse und keinen Zählmarkencode. Bei aktiviertem
+Do Not Track, Global Privacy Control oder dem lokalen Ausschluss über
+`plausible_ignore` unterbleibt diese Meldung.
+
+### Vérification du chargement de l’image de comptage
+
+Pour repérer les problèmes de chargement, votre navigateur indique à
+analytics.hellebo.de si l’image de comptage de VG WORT a été chargée, si
+le chargement a échoué, s’il était encore en cours ou si la page ne
+contenait aucune image de comptage. Cette vérification ne déclenche
+aucune requête supplémentaire auprès de VG WORT et ne permet pas de
+savoir si VG WORT a retenu la visite.
+
+Nous conservons pendant 400 jours des totaux par identifiant de page et
+par jour civil, à l’heure de Berlin. Nous distinguons les requêtes qui
+semblent automatisées, celles qui se présentent comme provenant d’un
+service d’intelligence artificielle et les autres visites par navigateur.
+Nous relevons séparément si un lien semble provenir d’un service
+d’intelligence artificielle. Ces classifications peuvent être imprécises.
+
+La connexion nécessite le traitement technique de l’adresse IP et des
+informations sur le navigateur. Le compteur ne conserve aucune de ces
+données et n’utilise ni cookies ni identifiants de visiteurs. Le relevé
+ne contient ni paramètres de requête, ni adresse complète de la page
+d’origine, ni code de VG WORT. Votre navigateur n’envoie pas ce relevé si
+Do Not Track, Global Privacy Control ou le réglage local
+`plausible_ignore` est activé.
+
 ### VG Wort Zählpixel (Standard)
 
 Bei einzelnen Texten lädt Ihr Browser beim Öffnen der Seite automatisch

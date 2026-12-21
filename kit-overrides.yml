@@ -5,3 +5,9 @@ overrides:
   - path: layouts/_partials/vgwort/pixel.html
     reason: Share only canonical reading paths and keep the fallback private.
     destination: Shared kit pixel partial after canonical and query URL tests pass.
+  - path: layouts/_partials/float.html
+    reason: Request the approved reading image at the start of the body.
+    destination: Shared kit base template when it provides an early reading slot.
+  - path: layouts/_partials/body/extensions.html
+    reason: Prevent duplicate requests from the end of the body.
+    destination: Shared kit body extension after the reading slot moves.

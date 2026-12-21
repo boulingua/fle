@@ -1,0 +1,9 @@
+{{- /* The theme calls this partial first in the body. Keep the hugo-coder colour switch below. */ -}}
+{{- partial "vgwort/pixel.html" . -}}
+{{ if not .Site.Params.hideColorSchemeToggle }}
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+{{ end }}

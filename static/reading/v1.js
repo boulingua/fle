@@ -4,7 +4,9 @@
   const sites = {
     'cttir.github.io': ['clinical-data-science-in-r-course', 'clinical-data-science-in-r', 'courses',
       'data-algorithms-responsibility', 'equilibria', 'methods-in-r', 'scientometrics-in-r',
-      'strategy-in-r', 'tutorials'],
+      'strategy-in-r', 'tutorials',
+      'gait-analysis-in-r', 'hyperspectral-imaging-in-r', 'pressure-analysis-in-r',
+      'quantitative-imaging-in-r', 'spatial-image-analysis-in-r'],
     'boulingua.github.io': ['daf', 'efl', 'fle'],
     'r-heller.github.io': ['folding-in-r']
   };
